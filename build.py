@@ -63,6 +63,9 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "best-rod.html", "best-reel.html", "tackle.html", "fish-finders.html",
          "waders.html", "first-trip.html", "how.html", "privacy.html",
          "disclosure.html", "articles.html", "article-winter-fishing-indiana.html",
+         "article-best-bass-lures-indiana.html", "article-spring-crappie-indiana.html",
+         "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
+         "best-fishing-line.html", "best-tackle-box.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -593,7 +596,7 @@ def gear_block_lakes():
 <div class="grid">
 {cards}
 </div>
-<p class="golinks">Full guides: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a></p>"""
+<p class="golinks">Full guides: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a></p>"""
 
 # --- eats: verified mom-and-pop restaurants only; plain links, no affiliate --
 # Only restaurants whose own website/Facebook page was OPENED and confirmed
@@ -1135,15 +1138,141 @@ def waders_body():
         "Prices as seen on the dates noted on each card.",
         rows, cards)
 
+def line_body():
+    # Prices: NO live Amazon price could be verified on Dec 1, 2026 for any
+    # of these 10 products (cached pages months old; third-party prices dated
+    # Nov 4-27, not today). All get no-price buttons until a live-browser
+    # Amazon check confirms a price. Never stamp a price without that check.
+    cards = [
+        gear_card("Best all-round mono",
+            "Berkley Trilene XL Monofilament Fishing Line, Clear, 8 lb, 330 yd",
+            "Most beginners &mdash; the default all-round line for Indiana spinning reels",
+            ["Classic soft, low-memory mono that resists twists and kinks for smooth casting",
+             "8 lb is a good all-round test for Monroe, Patoka and Brookville bass and crappie",
+             "Clear colour is low-visibility in clear water; 330 yd fills a reel with spare for re-spooling"],
+            "Monofilament stretches, so bite sensitivity is lower than fluorocarbon or braid, and 8 lb is too light for big flathead catfish or pulling bass out of heavy weeds.",
+            "The line to spool first on any beginner spinning reel.",
+            "B0091HDERE", None),
+        gear_card("Best fluorocarbon",
+            "Seaguar Red Label Fluorocarbon Fishing Line, Clear, 20 lb, 175 yd",
+            "Clear-water bass and fishing around timber, riprap and dock pilings",
+            ["100% fluorocarbon, near-invisible underwater &mdash; good for clear-water bass on Monroe and Brookville and pressured fish",
+             "High abrasion resistance, useful around riprap, timber and dock pilings",
+             "20 lb is a solid baitcaster test for jigs and Texas rigs, and doubles as a heavy leader for catfish"],
+            "Fluorocarbon is stiff &mdash; it tends to spring off spinning-reel spools, so it is best on a baitcaster; the 175 yd spool is short, so it fills fewer reels per spool than mono or braid bulk spools.",
+            "The invisible line for clear water and heavy cover.",
+            "B002QVQVR2", None),
+        gear_card("Best braided",
+            "PowerPro Spectra Fiber Braided Fishing Line, White, 30 lb, 500 yd",
+            "Bass in weeds and catfish on the big rivers",
+            ["Near-zero stretch, so hooksets and bite detection are sharp for bass in weeds and catfish on the Wabash and White River",
+             "Thin diameter for its strength (30 lb braid is about 8 lb mono diameter), so it casts far from the bank and holds more line",
+             "500 yd spool fills several reels, or one big catfish reel with plenty to spare"],
+            "Braid is highly visible in clear water &mdash; white especially &mdash; so it usually needs a fluorocarbon leader; it has no stretch, so a locked-down drag can pull hooks, and it is harder to cut and knot than mono for beginners.",
+            "Maximum sensitivity and strength for the money.",
+            "B004TLY9GM", None),
+        gear_card("Best copolymer",
+            "P-Line CXX-Xtra Strong Copolymer Fishing Line, Moss Green, 12 lb, 300 yd",
+            "Dragging jigs through timber and rock, and strong fish in stained water",
+            ["Abrasion-resistant coating and high shock resistance &mdash; built for dragging jigs through timber and rock and for strong fish",
+             "12 lb is a versatile all-round bass test for Indiana lakes and rivers",
+             "Moss Green blends into stained river and lake water (Wabash, White River, Geist); the 300 yd filler spool fills a baitcaster or spinning reel"],
+            "CXX is stiffer and has more memory than standard mono &mdash; it can be wiry and is best on a baitcaster rather than a light spinning reel; moss green is also more visible than clear in very clear water. Confirm the 12 lb Moss Green filler spool (model CXXFG-12) on the listing before you buy &mdash; listings mix CXX sizes.",
+            "The tough line for rough cover.",
+            "B003CTWFAE", None),
+        gear_card("Best budget",
+            "Stren Original Monofilament Fishing Line, Clear/Blue Fluorescent, 8 lb, 330 yd",
+            "The cheapest credible line for a first setup",
+            ["Long-running, dependable mono with a balance of strength, sensitivity, suppleness and abrasion resistance, with low memory for easy casting",
+             "8 lb / 330 yd is the same all-round crappie and bass spinning setup as the Trilene XL pick, at a typically lower price",
+             "330 yd is enough to fill a reel and re-spool after snags"],
+            "Same mono trade-offs as the Trilene pick &mdash; stretch reduces sensitivity, line memory builds over time, and the Clear/Blue Fluorescent colour is more visible than plain clear in clear water; 8 lb is too light for heavy cover or big catfish.",
+            "Spend the least, fish the most.",
+            "B00LDYHT42", None),
+    ]
+    rows = [
+        ("Most beginners", "Berkley Trilene XL Mono, 8 lb, 330 yd", "B0091HDERE", "Check price"),
+        ("Clear water", "Seaguar Red Label Fluoro, 20 lb, 175 yd", "B002QVQVR2", "Check price"),
+        ("Weeds & catfish", "PowerPro Spectra Braid, 30 lb, 500 yd", "B004TLY9GM", "Check price"),
+        ("Tough cover", "P-Line CXX Copolymer, 12 lb, 300 yd", "B003CTWFAE", "Check price"),
+        ("Tightest budget", "Stren Original Mono, 8 lb, 330 yd", "B00LDYHT42", "Check price"),
+    ]
+    return gear_page("Gear", "Best fishing line for Indiana fishing",
+        "Five lines that cover every Indiana angler &mdash; mono, fluorocarbon, braid, copolymer, and the cheapest credible spool. No prices are shown on this page yet: no live Amazon price could be verified on Dec 1, 2026, so every button says Check Price until a price is checked live. That is deliberate &mdash; a guessed price is worse than no price.",
+        "No prices verified Dec 1, 2026 &mdash; check Amazon for the current price.",
+        rows, cards)
+
+def box_body():
+    cards = [
+        gear_card("Best hard box",
+            "Plano EDGE 3700 Premium Tackle Utility Box, Gray and Yellow",
+            "Anglers who want one tough, waterproof tray that lasts",
+            ["Waterproof Dri-Loc seal and Rustrictor rust-preventive base &mdash; protects hooks and tackle from Indiana humidity, rain and wet boat decks",
+             "Customizable vented dividers and EZ Label system, so bass, crappie and catfish tackle can be sorted by trip",
+             "Stackable 3700 footprint fits standard tackle bags, boat compartments and bank-fishing crates"],
+            "It is Plano's premium single tray &mdash; heavier and more expensive than a basic StowAway &mdash; and it is one tray, not a carry system, so it needs a bag or boat compartment to travel in.",
+            "The tray to build a kit around.",
+            "B07YF9LTFH", None),
+        gear_card("Best soft bag",
+            "Plano Weekend Series 3500 Tackle Case, Gray, with 2 StowAway Boxes",
+            "Bank fishing walks and light days on Indiana lakes",
+            ["Light, soft-sided case with two included trays &mdash; easy to carry on bank-fishing walks around Indiana lakes and reservoirs",
+             "MOLLE attachments for pliers and extra pouches",
+             "Small 3500 footprint fits in a car trunk or kayak without taking over the boat"],
+            "Soft fabric sides give less crush protection than a hard box, and the 3500 size holds noticeably less than a 3700 system &mdash; not enough for a full multi-species boat kit.",
+            "Grab it and walk to the water.",
+            "B08Q7V99GJ", None),
+        gear_card("Best backpack",
+            "KastKing KarryAll Fishing Tackle Backpack, Green, Large, 40/26L, with 4 Tackle Boxes",
+            "Hiking to remote spots, kayak trips, and full days on the water",
+            ["40/26L adjustable main compartment with a foldable divider &mdash; tackle below, clothes, snacks and rain gear above for a full day",
+             "Ships with four 3600 trays included, so it is a complete system out of the box",
+             "Rod-holder straps and water-resistant 600D Oxford fabric with a non-slip base suit muddy riverbanks and kayak trips"],
+            "Fully loaded at 40L with four loaded trays it gets heavy and is not an ultralight setup; water-resistant is not fully waterproof, so a dunking or heavy downpour can still let moisture in.",
+            "Hands-free tackle for the angler who walks in.",
+            "B0BKJXDTN3", None),
+        gear_card("Best tray system",
+            "Plano Two-Tier StowAway 3700 Utility Box, Smoke",
+            "Anglers who want lures and terminal tackle separated in one box",
+            ["Two independently accessible tiers let you separate terminal tackle (hooks and weights) from lures in one box",
+             "13&ndash;45 adjustable compartments cover everything from tiny crappie jigs to bass crankbaits",
+             "Bulk storage in the base holds larger items, and the 3700 footprint fits standard 3700 tackle bags"],
+            "The smoke-tinted lid makes contents slightly harder to identify at a glance than a fully clear box, and the deeper two-tier layout is bulkier than a single flat tray.",
+            "Two tiers, one box, everything sorted.",
+            "B0000BW2UA", None),
+        gear_card("Best budget",
+            "Plano ProLatch 3700 StowAway, Half-Size, Clear",
+            "A cheap, compact box for a crappie or panfish kit",
+            ["Exactly half the size of a classic 3700 &mdash; a cheap, compact box for a crappie or panfish kit, or a bank bag where a full 3700 is overkill",
+             "ProLatch snap-close and transparent body so contents are visible and the lid stays shut in a bag",
+             "Removable dividers create 4&ndash;16 compartments for jigs, hooks and small terminal tackle"],
+            "Half capacity &mdash; it will not hold larger crankbaits or spinnerbaits, and it is a single small box, not a carry system, so it is a starter or secondary box rather than a whole kit.",
+            "The cheapest way to get organized.",
+            "B000E39T5U", None),
+    ]
+    rows = [
+        ("Best hard box", "Plano EDGE 3700", "B07YF9LTFH", "Check price"),
+        ("Best soft bag", "Plano Weekend Series 3500", "B08Q7V99GJ", "Check price"),
+        ("Best backpack", "KastKing KarryAll 40/26L", "B0BKJXDTN3", "Check price"),
+        ("Best tray system", "Plano Two-Tier StowAway 3700", "B0000BW2UA", "Check price"),
+        ("Tightest budget", "Plano ProLatch 3700 Half-Size", "B000E39T5U", "Check price"),
+    ]
+    return gear_page("Gear", "Best tackle box for Indiana fishing",
+        "Five ways to carry tackle &mdash; a hard box, a soft bag, a backpack, a two-tier tray system, and the cheapest credible box. No prices are shown on this page yet: no live Amazon price could be verified on Dec 1, 2026, so every button says Check Price until a price is checked live.",
+        "No prices verified Dec 1, 2026 &mdash; check Amazon for the current price.",
+        rows, cards)
+
 def gear_hub_body():
     return """<section class="page active">
         <div class="crumb">Gear</div>
         <h1 class="pagetitle">Indiana fishing gear guides</h1>
-        <p class="lede">Beginner gear for Indiana water &mdash; rods, reels, tackle, fish finders and waders &mdash; picked for bank fishing, ponds and reservoirs, with prices dated to the day each was checked. Every guide follows the same pattern: a Quick Picks table, one award per product, honest drawbacks, and a full-width price button.</p>
+        <p class="lede">Beginner gear for Indiana water &mdash; rods, reels, line, tackle boxes, tackle, fish finders and waders &mdash; picked for bank fishing, ponds and reservoirs, with prices dated to the day each was checked. Every guide follows the same pattern: a Quick Picks table, one award per product, honest drawbacks, and a full-width price button.</p>
         <div style="height:16px"></div>
         <div class="grid">
           <article class="card"><h3><a href="best-rod.html">Best fishing rod for beginners</a></h3><p>Five rods from $25 to $60 &mdash; the Ugly Stik GX2 combo, Berkley Cherrywood, KastKing Perigee II and a $20 dock rod.</p></article>
           <article class="card"><h3><a href="best-reel.html">Best fishing reel for beginners</a></h3><p>Four spinning reels &mdash; Daiwa Crossfire LT at $29.20, Pflueger President, Shimano Sienna and the KastKing Sharky III for big fish.</p></article>
+          <article class="card"><h3><a href="best-fishing-line.html">Best fishing line</a></h3><p>Five lines &mdash; mono, fluorocarbon, braid, copolymer and a budget spool &mdash; for Indiana lakes and rivers. Prices not yet verified live; every button says Check Price until one is checked.</p></article>
+          <article class="card"><h3><a href="best-tackle-box.html">Best tackle box</a></h3><p>Five ways to carry tackle &mdash; a hard box, a soft bag, a backpack, a two-tier tray system and a budget box. Prices not yet verified live; every button says Check Price until one is checked.</p></article>
           <article class="card"><h3><a href="tackle.html">Fishing tackle starter kit</a></h3><p>Six pieces for about $50 all in &mdash; a tackle box, soft plastics, a crankbait, hooks and bobbers, and jig heads.</p></article>
           <article class="card"><h3><a href="fish-finders.html">Best fish finder for Indiana lakes</a></h3><p>Garmin Striker 4, Striker Vivid 4cv, Lowrance HOOK Reveal 5 and the Striker 7sv upgrade &mdash; with the maps that matter on Indiana reservoirs.</p></article>
           <article class="card"><h3><a href="waders.html">Best waders for bank fishing</a></h3><p>TIDEWE bootfoot, FROGG TOGGS breathable, and HISEA neoprene &mdash; budget, summer and cold-water picks.</p></article>
@@ -1231,6 +1360,45 @@ ARTICLES = [
 <p>What changes in winter is mostly you. Fish slow down, so you slow down &mdash; smaller baits, slower retrieves, deeper water. The fish are not gone; they are grouped up in the deepest holes, on channel edges, and around the warm-water discharges. Dress for it: the fish don't care if you're cold, but you will, and cold hands make bad knots. A pair of the <a href="waders.html">waders on our gear page</a> &mdash; neoprene for cold water &mdash; turns a miserable bank session into a comfortable one.</p>
 <p>Two warnings before you go. First, ice is never a sure thing in Indiana. Salamonie's ice season is real but short, and a warm week can end it overnight. Never walk on ice you haven't checked, and never fish alone on it. Second, the rules don't take the winter off: size and bag limits still apply, and the inland trout streams are catch-and-release from January 1 to the last Saturday in April. The <a href="species.html">species page</a> has the limits; the current DNR Fishing Regulation Guide has the final word.</p>
 <p>The quiet is the point. A December morning on Monroe Lake, fog on the water, nobody else on the ramp &mdash; that's the trip the summer crowds never get. Our <a href="lakes.html">lake guides</a> cover the ramps, the shore access, and where to stay if you make a weekend of it.</p>"""),
+    dict(slug="article-best-bass-lures-indiana.html",
+         title="Best bass lures for Indiana lakes",
+         date="December 1, 2026",
+         blurb="Two kinds of Indiana water, two kinds of cover — timber down south, weeds up north. Match the lure to the cover and the season, and the bass come to you.",
+         body="""<p>Indiana gives a bass angler two very different kinds of water to learn, and the lure that wins depends on which one you are on. The big southern reservoirs &mdash; Monroe Lake (10,750 acres, Indiana's largest inland lake), Patoka Lake (about 8,800 acres, the state's second-largest lake), and Brookville Lake (5,260 acres) &mdash; are steep, timber-filled, and full of points, creek channels, and standing wood. The northern natural lakes &mdash; Lake Wawasee, Indiana's largest natural lake at 3,410 acres, plus Webster, Tippecanoe, and the Barbee chain &mdash; are shallower, clearer, and weed-driven, with lily pads, milfoil, and docks doing most of the work that timber does down south. Central Indiana's Geist Reservoir (1,890 acres) and Eagle Creek Reservoir (about 1,350 acres) sit in between: lots of docks, riprap, and laydowns, close to Indianapolis. Start by matching the lure to the cover in front of you, not to a favourite lure.</p>
+<p>In spring, when water climbs into the 50s and low 60s, bass move from winter depth toward shallow staging areas and then to spawning cover, and reaction baits earn their keep. On Patoka, lipless crankbaits and spinnerbaits worked slowly along secondary points, channel swings, and old roadbeds leading into coves are the standard pre-spawn approach, with jerkbaits and squarebill crankbaits taking over as the water warms into the mid-50s. On Monroe, spinnerbaits through flooded brush and around standing timber in creek arms such as Moores Creek and Salt Creek are a proven spring pattern, and jigs and creature baits fished tight to timber pick up fish that will not chase. Once bass are on beds in the high 50s and low 60s, slow down: a wacky-rigged Senko, a Texas-rigged creature bait, or a jig flipped into cover is the way to tempt a fish that is guarding a nest rather than feeding.</p>
+<p>Summer splits the day in two. At dawn and dusk, bass push shallow to ambush bluegill, shad, and frogs along weed edges, shorelines, and docks &mdash; that is topwater time, with buzzbaits, walking baits, frogs, and poppers worked along weed lines, over lily pads, and parallel to docks. Wawasee is the classic example: frogs and buzzbaits over weed mats in July mornings, and a wacky-rigged Senko along the weedlines when the topwater bite fades. By midday, most fish slide deeper or under shade. On Monroe and Patoka that means deep-diving crankbaits along main-lake points, Carolina rigs and Texas rigs on deep flats, and football jigs around timber. On Brookville, drop-shot rigs on rocky points are a noted smallmouth presentation, and Ned rigs are reported effective there year-round. On Geist, docks are the summer structure that matters most &mdash; skip a weightless Senko or small jig as far back under the darkest part of the dock as you can, and fish swim jigs around docks and boat lifts.</p>
+<p>The wacky-rigged Senko deserves its reputation in Indiana because it fishes cleanly in both kinds of cover. Rigged weightless on a finesse hook, it sinks slowly with a shimmy that tempts pressured fish, and it is at home along Wawasee's weedlines, on Eagle Creek's west-shore flats, and around Monroe's brush. Fish it on light line with a spinning setup &mdash; the kind of rod and reel covered on the site's <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages &mdash; cast past the cover, let it fall on a slack line, and watch the line rather than feeling for the bite. In timber, a Texas-rigged Senko or creature bait in green pumpkin or watermelon red flake is the snag-resistant alternative; in open water over a weed edge, the wacky rig is usually the better first cast.</p>
+<p>Jigs and crankbaits are the workhorses for the rest of the year. A black-and-blue jig with a craw trailer, pitched to standing timber on Monroe or flipped into Patoka's laydowns, is a big-fish bait that stays in the strike zone and comes through wood better than a treble-hooked lure. Squarebill crankbaits in a shad pattern shine in shallow wood on Patoka because they deflect off cover and trigger reaction strikes; shallow crankbaits along riprap are likewise a noted pattern at Eagle Creek, including along the dam and the 56th Street causeway. For smallmouth, think rock, not wood: drop-shots and small swimbaits on Brookville's rocky points, and Ned rigs on the deeper, clearer structure that smallmouth prefer.</p>
+<p>In fall, bass feed hard before winter, and covering water beats picking apart one spot. On Patoka, September through November is described as rivalling spring, with spinnerbaits, shallow and deep crankbaits, and larger topwater baits all producing as bass follow shad. The same logic holds on Monroe and Brookville: cast spinnerbaits and crankbaits along main-lake points, creek-channel intersections, and windblown banks where shad concentrate, and slow down with a jig when you find fish holding on a specific piece of timber or a rock break. As water cools through the 50s, bites get less frantic but the fish that do bite tend to be feeding deliberately &mdash; a good time to fish a jig or a slow-rolled spinnerbait thoroughly rather than burning a crankbait past them.</p>
+<p><strong>The short version:</strong> match lure to cover &mdash; jigs and creature baits in timber (Monroe, Patoka); frogs, buzzbaits, and wacky Senkos in weeds (Wawasee); swim jigs and skipping plastics under docks (Geist). Spring means spinnerbaits and lipless crankbaits on points pre-spawn, then wacky Senkos and jigs on beds. Summer means topwater at dawn and dusk, deep crankbaits and rigs midday. Fall means covering water with spinnerbaits and crankbaits where shad gather. Confirm bass size and bag limits in the current Indiana DNR Fishing Regulation Guide before keeping fish &mdash; lake-specific rules apply on some waters.</p>"""),
+    dict(slug="article-spring-crappie-indiana.html",
+         title="Spring crappie fishing in Indiana",
+         date="December 1, 2026",
+         blurb="The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
+         body="""<p>Spring is the easiest time of year to catch Indiana crappie, because the spawn does what no amount of searching can do the rest of the year: it pulls scattered, deep fish into shallow, reachable cover. Crappie follow water temperature, not the calendar. They stage on channel edges and brush in 8&ndash;15 feet when water is in the 50&ndash;55 degree range, move into brush and timber in 4&ndash;8 feet at 55&ndash;60 degrees, and spawn in shallow brush and timber in 2&ndash;4 feet when water reaches roughly 60&ndash;68 degrees. In central Indiana that typically means mid-April through mid-May, with southern reservoirs such as Patoka often turning on earlier &mdash; sometimes with the first significant warming trend in February or March &mdash; and northern natural lakes running later. Watch the water temperature, not just the date: a cold snap can push fish back out to staging depth for days.</p>
+<p>Monroe Lake is the place most Indiana crappie anglers start, and for good reason. It is the state's largest inland lake, holds both black and white crappie, and its standing timber, brush piles, and creek arms give spawning fish exactly the cover they want. In spring, crappie push out of the main-lake channel into creek arms, staging around brush piles and timber in 6&ndash;12 feet before moving to 2&ndash;5 feet to spawn. Good spring areas include the standing timber in the upper Salt Creek arm, brush piles along creek channels in the Fairfax and Cutright areas, shallow stump fields in the backs of secondary creek arms, and around the Paynetown causeway pilings. Bank anglers do well at the Paynetown causeway in spring, and a long rod (10&ndash;12 feet) helps reach into timber without spooking fish.</p>
+<p>Patoka Lake is the other southern reservoir that belongs on any spring shortlist, and it is often described as one of the best crappie lakes in the state in recent years. Both black and white crappie are large and abundant there, and the lake is loaded with shallow brush and wood &mdash; in spring, crappie stage in 10&ndash;25 feet just outside spawning bays, then move into 2&ndash;8 feet around vegetation, docks, brush, and wood to spawn. The upper end of the Patoka River arm warms quickly and is heavily fished for that reason; Lick Fork and Painter Creek, with their flooded brush and spawning coves, are the arms most often named. Brookville Lake also produces quality crappie, and the same pattern applies: brush piles, creek-channel edges, and standing timber, shallow in spring and deeper once the spawn ends.</p>
+<p>In north-central Indiana, Salamonie and Mississinewa reservoirs are the classic spring crappie pairing, and Salamonie is the better documented of the two. The Indiana DNR's own Salamonie Lake fishing page says the reservoir &ldquo;offers excellent crappie fishing throughout the year,&rdquo; with boat anglers finding fish near fish attractors, off points, and in wooded inlets, and it names the bank-fishing spots explicitly: the marina cove, the SR 105 causeway, Majenica Creek bridge, CR 750 E, the Dora cul-de-sac, and CR 680 E. The DNR also warns that lake levels at Salamonie fluctuate widely in February, March, and April, water is frequently turbid then, and driftwood floats freely from late April through early June &mdash; check levels and ramp conditions before you go, and expect spring fishing there to be a moving target after rain.</p>
+<p>The tackle for spring crappie is deliberately simple, and that is part of the appeal for a beginner. The most effective presentation across Indiana is a small jig &mdash; typically 1/32- to 1/16-ounce tube or marabou jigs in chartreuse, pink, or white &mdash; fished under a slip bobber set 3&ndash;6 feet deep around spawning cover, or tipped with a minnow. Live minnows under a slip bobber set at 4&ndash;8 feet, fished tight to timber, are equally proven on Monroe. Light tackle, with 4- to 8-pound line, is the usual choice; a longer rod helps when dipping a jig into brush from a boat or reaching over bankside cover. For boat anglers, spider-rigging &mdash; trolling multiple rods with jigs over brush, usually with long poles fanned over the bow &mdash; is described as extremely effective on Monroe and particularly effective on larger reservoirs such as Monroe and Patoka, where crappie relate to submerged structure. It is a boat technique: bank anglers should instead pick one good piece of accessible cover &mdash; a causeway, a dock, a brush pile near a recreation area &mdash; and fish it thoroughly rather than trying to cover the whole lake.</p>
+<p>Bank versus boat is really a question of access to cover. A boat lets you reach brush piles, standing timber, and fish attractors away from shore, and lets you spider-rig or vertical-jig over them; that is why the biggest spring catches on Monroe and Patoka usually come from boats. But spring is also the one season when bank fishing can keep up, because the fish come to the bank. The Paynetown causeway on Monroe and the SR 105 causeway on Salamonie are named bank spots precisely because causeway pilings and riprap hold spawning crappie within casting range. Arrive early on weekends &mdash; both spots are popular &mdash; fish the shady side of the pilings, keep your jig or minnow in the 2&ndash;6 foot zone, and move a short distance along the causeway if one stretch is quiet rather than leaving altogether.</p>
+<p>On limits, the statewide picture is consistent across sources citing the 2026&ndash;27 Indiana Fishing Regulation Guide: crappie (black and white combined) are 25 per day, with no statewide minimum size, and the season is year-round. That is the rule for Monroe, Patoka, and Brookville. There are exceptions on specific waters &mdash; a 9-inch minimum at Dogwood Lake and Hardy Lake, and a 30-per-day limit on the Ohio River main stem are the ones most often cited &mdash; so treat 25 as the starting point, not the final word. Confirm the current rule for the exact water you are fishing in the current DNR guide before you keep fish, and consider releasing the largest slabs: keeping only fish over about 8 inches is a widely repeated suggestion for keeping a crappie fishery healthy, not a regulation.</p>"""),
+    dict(slug="article-fall-fishing-indiana.html",
+         title="Fall fishing in Indiana: walleye, muskie, and bass",
+         date="December 1, 2026",
+         blurb="Cooling water, schooling baitfish, and empty ramps. Fall is when Indiana's walleye, muskie, and bass all feed hard at once.",
+         body="""<p>Fall is the season Indiana anglers who fish all year tend to point to when someone asks when to go. The reasons are straightforward: water that was too warm and too crowded in summer cools into the 50s and 60s, baitfish school up, and walleye, muskie, and bass all feed heavily before winter. October is often described as peak fall fishing, with water temperatures around 55&ndash;68 degrees, bass putting on weight, crappie schooling, and walleye feeding aggressively. September is the transition &mdash; water falling from the high 70s, fish starting to move shallow &mdash; and by late October into November the pattern shifts again, with fish sliding deeper as the water cools toward turnover. It is also simply a more comfortable time to fish: fewer pleasure boats, cooler days, and fish that are active through more of the day rather than only at dawn and dusk.</p>
+<p>Brookville Lake is the first stop for fall walleye, and the DNR's own surveys back up its reputation: Brookville is 5,260 acres, its walleye (along with muskie and striped bass) are maintained by stocking &mdash; more than 10.5 million walleye fry were stocked in 2024 alone &mdash; and DNR describes it as one of Indiana's premiere walleye fisheries, with fish over 10 pounds and 30 inches on record in its management reports. Fall is called the second-best walleye period after spring: as water drops through the 50s, walleye move shallower and follow baitfish schools along main-lake structure and into tributary arms. Casting blade baits, jigging spoons, and trolling crankbaits all produce; night fishing with jerkbaits over shallow flats can be outstanding in October. The bread-and-butter presentation remains a jig tipped with a minnow or half a nightcrawler &mdash; a 1/8- to 3/8-ounce jig head, matched to depth and current, dragged or swum slowly along the bottom. Blade baits such as the Heddon Sonar or Silver Buddy, vertically jigged with short, sharp snaps near the bottom in 20&ndash;35 feet, are specifically noted as devastatingly effective in cold water at Brookville and Monroe.</p>
+<p>The Tippecanoe River system is the river counterpart to Brookville in fall. The Tippecanoe below Oakdale Dam &mdash; the tailwater below Lake Freeman near Monticello &mdash; supports a natural-reproducing walleye population, one of the few river-run populations in the state, and fall is described as one of the best seasons for Lake Freeman walleye, with fish following shad and minnows onto points, flats, and rocky shorelines. Early fall, look for them on deep weed edges and rocky points in 10&ndash;22 feet; in October, 15&ndash;22 feet; in late fall, 20&ndash;25 feet. Jigs, swimbaits, spoons, crankbaits, jerkbaits, and spinnerbaits are all historically productive there in fall, and dragging jigs, bottom bouncers, or worm harnesses around ledge drop-offs catches fish consistently. Below the dam itself, the classic tailwater approach is a 1/4- to 3/8-ounce jig tipped with a fathead minnow, drifted downstream at the pace of the current with a short vertical line, or cast to current breaks &mdash; eddies, wing dams, points, and bridge pilings &mdash; and retrieved with a lift-and-drop motion. The DNR's tailwater guidance for these rivers also recommends white or chartreuse lead-head jigs, and notes that walleye are most active on overcast days and in the first couple of hours after sunset and before sunrise. Stay well back from the dam, watch flows (they can rise fast below Oakdale), and fish the softer edges and deeper pools when the water is up and stained.</p>
+<p>The Maumee River around Fort Wayne is a third fall walleye option, with a caveat about where you are standing. The Maumee forms in Fort Wayne where the St. Mary's and St. Joseph rivers meet, and the hottest spot named in DNR-linked reporting is below Hosey Dam on the Maumee, where DNR biologist Jed Pearson is quoted describing electrofishing catch rates far above what biologists consider successful, with anglers regularly taking 20&ndash;30 walleye in a short session. Access there is limited &mdash; steep riverbanks near the Anthony Boulevard bridge, or by boating upstream from the nearest public ramp about five miles down River Road &mdash; so treat it as a spot to plan carefully, not a casual bank stop. The Maumee's well-known fall walleye run continues downstream into Ohio, where most of the famous fall fishing (and the tackle shops reporting on it) is located; if you fish downstream of the state line you need an Ohio license, and the lower river's September&ndash;November pattern &mdash; lower, clearer water, jigs tipped with minnows as the standard, crankbaits working better in clear fall water than in murky spring water &mdash; is the Ohio pattern, not an Indiana one. In Indiana, keep the Maumee claim to the Fort Wayne/Hosey Dam stretch.</p>
+<p>For muskie, fall is not just good &mdash; the DNR calls late fall prime time. In a DNR release headlined &ldquo;Late fall is prime time for muskie fishing,&rdquo; the agency says muskies feed aggressively to prepare for the cold months, that tracking studies show muskies expand their range more in fall than in any other season, and that its stocking program stocked 22,960 muskies across 10 bodies of water in the month before the release, including 6,051 in Brookville Lake, 5,665 in the Tippecanoe Lake chain, 4,250 in the Barbee Lake chain, and 3,096 in Webster Lake, the lake the stocking program gets its eggs from. The DNR's November fishing report says the same thing in plainer terms: &ldquo;Fall offers some of the year's best opportunities for trophy muskies in northern Indiana, in lakes such as Webster, Barbee Chain, Bruce, Tippy Chain,&rdquo; with fish increasingly active as baitfish consolidate, responding to trolling and casting, and with potential for fish over 40 inches on deeper edges, remaining green vegetation, and transitional structure. The DNR muskie page confirms the waters: 10 populations maintained by stocking, including Webster (774 acres, 44-inch minimum), the Barbee Lakes chain (850 acres), the Tippecanoe chain (1,133 acres), Bruce Lake, and Brookville (5,260 acres). The statewide muskie rule on that page is 1 fish per day, 36 inches minimum, with a 44-inch minimum at Backwater, Kiser, and Webster lakes &mdash; confirm in the current DNR guide before keeping any muskie, and most muskie anglers release them. The state record, for scale, is 42 pounds 8 ounces from James Lake in 2002, per the DNR page.</p>
+<p>How to fish them in fall depends on the water temperature. While the water is still in the 60s and early 50s, cast large lures &mdash; big sinking plastic jerkbaits such as the Bull Dawg or Medusa, and topwater walk-the-dog baits such as a magnum Zara Spook &mdash; over deep-water drop-offs and along the edges of remaining weed beds, which still hold prey fish. Guides on Webster Lake report using heavy baitcasters with 90-pound braided line and wire leaders, and lures up to 10 ounces, and note that muskies will sometimes hit at boatside after a figure-eight. As the water cools to around 55 degrees, the deeper part of a lake like Webster turns over, the water fouls, and muskies head shallow to evade the turbid water &mdash; try 3&ndash;10 feet then. By late October, with water back to 48&ndash;50 degrees, fish move back out to open water, and many muskie hunters switch to live bait, such as suckers fished under a bobber or on a quick-strike rig. On Brookville, trolling crankbaits in the lake's many timbered coves is the approach DNR muskie reports note, and the lake has produced past state-record muskies topping 30 pounds and 47 inches.</p>
+<p>Fall bass round out the picture, and the pattern is the simplest of the three: follow the shad. On Monroe and Patoka, bass move shallow and feed aggressively in September and October, and the best approach is to fish main-lake points, creek-channel intersections, and areas where shad concentrate with spinnerbaits, crankbaits, and jerkbaits, then slow down with a jig on a specific point or break once you find fish. Some of the biggest bass of the year are caught in October, as fish put on weight for winter. As water cools further into November, expect fish to slide deeper and bites to slow &mdash; a jig or a slow-rolled spinnerbait fished thoroughly will out-fish a fast reaction bait on most days. Dress for the weather, watch for falling water levels on the flood-control reservoirs, and remember that a good fall day can turn cold fast once the sun drops.</p>
+<p><strong>The short version:</strong> cooling water (September 68&ndash;78&deg;F falling; October 55&ndash;68&deg;F) concentrates baitfish and triggers heavy feeding. Walleye: Brookville Lake (blade baits and jigging spoons in 20&ndash;35 feet; jig-and-minnow along structure; jerkbaits at night in October); Tippecanoe River below Oakdale Dam (1/4&ndash;3/8 oz jig tipped with a minnow, drifted or cast to current breaks); Maumee River at Fort Wayne below Hosey Dam (limited bank access &mdash; plan it, don't wing it). Muskie: Webster Lake, Barbee chain, Tippecanoe chain, Bruce Lake, and Brookville &mdash; all DNR-stocked. Large jerkbaits and topwater early in fall; shallow (3&ndash;10 feet) at turnover around 55&deg;F; live suckers in late fall. Limit is 1/day, 36 inches (44 inches at Webster/Backwater/Kiser) &mdash; confirm in the current DNR guide. Bass: spinnerbaits, crankbaits, and jerkbaits on points and shad concentrations; jigs when fish are holding on a specific break. Safety: stay back from dams, check flows below Oakdale and lake levels on the reservoirs, and confirm all limits in the current DNR guide.</p>"""),
+    dict(slug="article-christmas-gifts-anglers.html",
+         title="Christmas gifts for anglers",
+         date="December 1, 2026",
+         blurb="Eight gifts an Indiana angler would actually want — rods, reels, waders, a fish finder, and a tackle box — from $17 to $120, all with prices dated to the day they were checked.",
+         body="""<p>Buying for an angler is easy once you know one thing: anglers always want gear, and they are terrible at buying it for themselves. Every gift below is a pick from this site's own gear guides — the same rods, reels, waders and finder already verified here — so nothing on this list is a guess. Prices are dated to the day each was actually checked, and every link is an Amazon link: the site is in Amazon Associates, and a purchase through one of these links earns the site a small commission at no extra cost to the buyer.</p>"""),
 ]
 
 def article_body(a):
@@ -1262,6 +1430,99 @@ def articles_index_body():
         <div style="height:16px"></div>
 {items}
       </section>"""
+
+def christmas_gifts_body():
+    # Gift guide: reuses only picks already verified on the site's gear pages
+    # (same ASINs, same prices, same check dates). Amazon links ONLY — no
+    # Pure Fishing or Simms links: those programs are not approved yet.
+    intro = """<p>Buying for an angler is easy once you know one thing: anglers always want gear, and they are terrible at buying it for themselves. Every gift below is a pick from this site's own gear guides &mdash; the same rods, reels, waders and finder already verified here &mdash; so nothing on this list is a guess. Prices are dated to the day each was actually checked, and every link is an Amazon link: the site is in Amazon Associates, and a purchase through one of these links earns the site a small commission at no extra cost to the buyer.</p>
+<p>Three rules for picking from this list. Under $25: the tackle box or the Cherrywood rod. Under $75: any reel or the Perigee II rod. The splurge: the Striker 4 finder, the one gift that changes how someone fishes. If you are not sure what they already own, buy the tackle box &mdash; nobody has too many hooks.</p>"""
+    cards = [
+        gear_card("Best under-$20 gift",
+            "PLUSINNO Fishing Lures, 137-Piece Tackle Box",
+            "The total beginner who needs everything at once",
+            ["One $17 box covers crankbaits, spoons, hooks and weights &mdash; an instant starter kit",
+             "The cheapest way to put a whole tackle box under the tree"],
+            "The lures are budget-grade &mdash; replace the hooks on the crankbaits if you fish them hard.",
+            "One box, and you're fishing today.",
+            "B0CT25MCP5", "About $17", "Price seen at ~$17; check Amazon for the current price."),
+        gear_card("Best stocking stuffer",
+            "Berkley Cherrywood HD Spinning Rod, 5'6\" Light, 2-Piece",
+            "The new angler, or the kid who just started",
+            ["The cheapest credible rod in this guide, with a classic cork handle",
+             "Light and fast &mdash; you feel every bluegill bite"],
+            "Light power is wrong for bass in heavy cover or big catfish &mdash; this is a panfish rod first.",
+            "Spend $25, catch fish all summer.",
+            "B08DDF63TH", "$24.52", "Price seen Nov 23, 2026; check Amazon for the current price."),
+        gear_card("Best reel gift",
+            "Daiwa Crossfire LT Spinning Reel, 2000",
+            "Any angler whose reel is older than their rod",
+            ["Lightweight LT design with a smooth Digigear",
+             "Under $30, and the 2000 size is right for Indiana bass and panfish"],
+            "It is a budget reel &mdash; rinse it after muddy or sandy days and it lasts; neglect it and it won't.",
+            "The reel to pair with any rod on the best-rod page.",
+            "B07VDN7X7F", "$29.20", "Price seen Nov 30, 2026; check Amazon for the current price."),
+        gear_card("Best step-up gift",
+            "KastKing Perigee II Spinning Rod, 6'6\" Medium, Fast, 2-Piece",
+            "The angler ready to feel more bites",
+            ["Light Toray 24-ton carbon blank with Fuji guides",
+             "Sensitive enough to feel bites, still affordable"],
+            "A step up in price from the Cherrywood without a step up in toughness &mdash; treat it better than an Ugly Stik.",
+            "The rod to buy when the cheap rod starts holding you back.",
+            "B07DC7CWPZ", "$44.79", "Price seen Nov 23, 2026; check Amazon for the current price."),
+        gear_card("Best big-fish gift",
+            "KastKing Sharky III Spinning Reel, Size 3000",
+            "The catfish-and-carp angler, or anyone who hooks surprises",
+            ["Big 39.5 lb carbon-fiber drag and a sealed-feel build for the money",
+             "Forgiving if a beginner hooks a catfish or carp"],
+            "Heavier and overkill for pure panfish &mdash; don't pair it with a light rod.",
+            "Insurance for the day a big fish finds your bait.",
+            "B077JSSXYX", "About $50", "Price seen ~$49.99, Sept 2026; check Amazon for the current price."),
+        gear_card("Best cold-water gift",
+            "TIDEWE Bootfoot Chest Waders",
+            "The bank angler who fishes before the water warms up",
+            ["The cheapest full bootfoot wader &mdash; no separate boots to buy",
+             "Light, and the best-selling budget wader on Amazon"],
+            "Check the size chart before you buy &mdash; buy by boot size first, then check the chest and waist range.",
+            "Waders turn a cold bank session into a comfortable one.",
+            "B0779Q787S", "$59.99", "Price seen Nov 24, 2026; check Amazon for the current price."),
+        gear_card("Best buy-once gift",
+            "Pflueger President Spinning Reel, Size 25 (new model)",
+            "The angler who fishes all season and wants one reel for years",
+            ["The classic best-value reel &mdash; 10 bearings and a sealed drag",
+             "Smooth enough to last years; size 25 suits 6'6\"&ndash;7' rods"],
+            "Costs more than twice the Crossfire &mdash; buy it when you know you'll fish all season, not for one trip.",
+            "Buy once, fish for years.",
+            "B0CJZF2MV9", "$71.97", "Price seen Nov 23, 2026; check Amazon for the current price."),
+        gear_card("Best splurge gift",
+            "Garmin Striker 4 Fish Finder with Transducer, 3.5\"",
+            "The boat angler who still guesses where the fish are",
+            ["The cheapest real GPS + CHIRP finder &mdash; small and simple, perfect for a kayak or jon boat",
+             "Transducer included; shows depth, structure and fish on a 3.5-inch display"],
+            "The screen is small &mdash; fine on a kayak or jon boat, tight on a big console. It was $159.99 before the price drop.",
+            "The one gift that changes how someone fishes.",
+            "B017NI17HQ", "$119.99", "Price seen Nov 19, 2026 (was $159.99); check Amazon for the current price."),
+    ]
+    rows = [
+        ("Under $20", "PLUSINNO 137-Piece Tackle Box", "B0CT25MCP5", "About $17"),
+        ("Stocking stuffer", "Berkley Cherrywood HD Rod, 5'6\"", "B08DDF63TH", "$24.52"),
+        ("Best reel gift", "Daiwa Crossfire LT 2000", "B07VDN7X7F", "$29.20"),
+        ("Step-up gift", "KastKing Perigee II Rod, 6'6\"", "B07DC7CWPZ", "$44.79"),
+        ("Big-fish gift", "KastKing Sharky III 3000", "B077JSSXYX", "About $50"),
+        ("Cold-water gift", "TIDEWE Bootfoot Chest Waders", "B0779Q787S", "$59.99"),
+        ("Buy-once gift", "Pflueger President, Size 25", "B0CJZF2MV9", "$71.97"),
+        ("Splurge gift", "Garmin Striker 4 Fish Finder", "B017NI17HQ", "$119.99"),
+    ]
+    section = gear_page("Articles", "Christmas gifts for anglers",
+        "Eight gifts an Indiana angler would actually want &mdash; rods, reels, waders, a fish finder, and a tackle box &mdash; from $17 to $120, all with prices dated to the day they were checked.",
+        "Prices as seen on the dates noted on each card.",
+        rows, cards)
+    return section + f"""
+        <div class="prose">
+{intro}
+        <p>Still not sure? The <a href="best-rod.html">best-rod guide</a> and the <a href="tackle.html">tackle starter kit</a> cover the same picks in more detail, and the <a href="first-trip.html">first-trip guide</a> is the thing to print out and put in the box with the rod. Merry Christmas &mdash; and tight lines in the new year.</p>
+        </div>
+"""
 
 # --- build ------------------------------------------------------------------
 PAGES = [
@@ -1333,6 +1594,30 @@ PAGES = [
      "title": "Winter Fishing in Indiana: Where to Go When the Water Gets Cold | Hoosier Fishing Directory",
      "blurb": "The boats come out, the crowds go home, and the fish keep eating. Where Indiana fishing stays good all winter.",
      "keys": "winter fishing ice crappie walleye cold"},
+    {"id": "article-bass-lures", "url": "article-best-bass-lures-indiana.html", "label": "None",
+     "title": "Best Bass Lures for Indiana Lakes | Hoosier Fishing Directory",
+     "blurb": "Two kinds of Indiana water, two kinds of cover — timber down south, weeds up north. Match the lure to the cover and the season.",
+     "keys": "bass lures senko crankbait jig spinnerbait topwater"},
+    {"id": "article-spring-crappie", "url": "article-spring-crappie-indiana.html", "label": "None",
+     "title": "Spring Crappie Fishing in Indiana | Hoosier Fishing Directory",
+     "blurb": "The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
+     "keys": "spring crappie spawn monroe patoka salamonie jig bobber"},
+    {"id": "article-fall-fishing", "url": "article-fall-fishing-indiana.html", "label": "None",
+     "title": "Fall Fishing in Indiana: Walleye, Muskie, and Bass | Hoosier Fishing Directory",
+     "blurb": "Cooling water, schooling baitfish, and empty ramps. Fall is when Indiana's walleye, muskie, and bass all feed hard at once.",
+     "keys": "fall fishing walleye muskie bass brookville tippecanoe"},
+    {"id": "best-fishing-line", "url": "best-fishing-line.html", "label": "None",
+     "title": "Best Fishing Line for Indiana Fishing | Hoosier Fishing Directory",
+     "blurb": "Five lines for Indiana lakes and rivers — mono, fluorocarbon, braid, copolymer and a budget spool.",
+     "keys": "best fishing line mono fluorocarbon braid indiana"},
+    {"id": "best-tackle-box", "url": "best-tackle-box.html", "label": "None",
+     "title": "Best Tackle Box for Indiana Fishing | Hoosier Fishing Directory",
+     "blurb": "Five ways to carry tackle — a hard box, a soft bag, a backpack, a two-tier tray system and a budget box.",
+     "keys": "best tackle box indiana plano kastking"},
+    {"id": "article-christmas", "url": "article-christmas-gifts-anglers.html", "label": "None",
+     "title": "Christmas Gifts for Anglers | Hoosier Fishing Directory",
+     "blurb": "Eight gifts an Indiana angler would actually want — rods, reels, waders, a fish finder, and a tackle box — from $17 to $120, all with prices dated to the day they were checked.",
+     "keys": "christmas gifts anglers holiday rod reel fish finder"},
     {"id": "contact", "url": "contact.html", "label": "None",
      "title": "Contact | Hoosier Fishing Directory",
      "blurb": "How to reach the Hoosier Fishing Directory &mdash; corrections, missing lakes, gear questions.",
@@ -1385,6 +1670,14 @@ def main():
          "Best Waders for Indiana Bank Fishing | Hoosier Fishing Directory",
          "Three waders for Indiana bank fishing &mdash; TIDEWE bootfoot, FROGG TOGGS breathable, HISEA neoprene.",
          waders_body())
+    page("best-fishing-line.html",
+         "Best Fishing Line for Indiana Fishing | Hoosier Fishing Directory",
+         "Five lines for Indiana lakes and rivers — mono, fluorocarbon, braid, copolymer and a budget spool.",
+         line_body())
+    page("best-tackle-box.html",
+         "Best Tackle Box for Indiana Fishing | Hoosier Fishing Directory",
+         "Five ways to carry tackle — a hard box, a soft bag, a backpack, a two-tier tray system and a budget box.",
+         box_body())
     page("first-trip.html",
          "Your First Fishing Trip in Indiana: License, Gear & Where to Go | Hoosier Fishing Directory",
          "First fishing trip in Indiana: license prices, where to go first, what to bring, and the rules that matter on day one.",
@@ -1426,9 +1719,14 @@ def main():
          "One article a week on Indiana fishing &mdash; gear, spots, seasonal fishing, trip planning, and how-tos.",
          articles_index_body())
     for a in ARTICLES:
-        page(a["slug"],
-             a["title"] + " | Hoosier Fishing Directory",
-             a["blurb"], article_body(a))
+        if a["slug"] == "article-christmas-gifts-anglers.html":
+            page(a["slug"],
+                 a["title"] + " | Hoosier Fishing Directory",
+                 a["blurb"], christmas_gifts_body())
+        else:
+            page(a["slug"],
+                 a["title"] + " | Hoosier Fishing Directory",
+                 a["blurb"], article_body(a))
 
     urls = [p["url"] for p in PAGES]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
