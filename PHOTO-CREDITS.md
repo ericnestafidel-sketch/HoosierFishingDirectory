@@ -1,0 +1,42 @@
+# Hoosier Fishing Directory — Photo Credits
+
+All photos are REAL photographs from Wikimedia Commons (no AI-generated images).
+Local files only — no hotlinking. Files were resized to max 1920px wide for web use;
+originals were full-resolution Commons uploads.
+
+## Hero
+- **monroe-lake-hero.jpg** (1920x744, 373 KB) — Aerial of Monroe Lake, Indiana's largest lake (Oct 2019)
+  - Photographer: Doc Searls — License: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  - Commons: https://commons.wikimedia.org/wiki/File:Monroe_Lake_2019_aerial.jpg
+
+## Lakes & rivers
+- **patoka-lake.jpg** (1920x1280, 195 KB) — Patoka Lake, Indiana's second-largest reservoir
+  - Photographer: Sarah Ewart — License: CC BY-SA 3.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Patoka_Lake,_Indiana_1.JPG
+- **brookville-lake-dam.jpg** (1920x1280, 419 KB) — Brookville Lake Dam, southeastern Indiana, from the overlook to the east
+  - Photographer: Wilson44691 — License: CC0 (public domain)
+  - Commons: https://commons.wikimedia.org/wiki/File:Brookville_Lake_Dam_Indiana.jpg
+- **lake-wawasee.jpg** (1920x1080, 267 KB) — Lake Wawasee public access area, southern tip of the lake
+  - Photographer: Chris Light — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Lake_Wawasee_2694.jpg
+- **eagle-creek-reservoir.jpg** (1920x1082, 366 KB) — Aerial of Eagle Creek Reservoir and Lucas Oil Indianapolis Raceway Park
+  - Photographer: ComplexRational — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Eagle_Creek_Reservoir_and_Lucas_Oil_Indianapolis_Raceway_Park_-_aerial_view.jpg
+- **tippecanoe-river.jpg** (1920x1280, 468 KB) — Tippecanoe River through Norway, Indiana
+  - Photographer: Chris Light — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Tippecanoe_River_(Norway)_5591.jpg
+- **wabash-river.jpg** (1920x1440, 195 KB) — Wabash River, Indiana
+  - Photographer: Ken Lund — License: CC BY-SA 2.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Wabash_River,_Indiana_(7235225562).jpg
+- **sugar-creek-turkey-run.jpg** (1920x1280, 373 KB) — Sugar Creek in Turkey Run State Park, Indiana
+  - Photographer: Daniel Schwen — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Sugar_Creek_Turkey_Run_SP,_IN_1.jpg
+
+## Fishing scene
+- **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
+  - Photographer: Forest Service Photography (USDA) — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg
+
+## Targets with no real photo found
+- None — all 9 targets (hero + 8) found on Wikimedia Commons. No substitutions made.
+  - Note: the first Brookville candidate (Brookville-indiana-from-above.jpg, aerial of the town of Brookville) was NOT used — it shows the town, not clearly the lake. Replaced with the Brookville Lake Dam photo above.

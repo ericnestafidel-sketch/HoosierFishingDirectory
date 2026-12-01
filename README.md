@@ -1,0 +1,117 @@
+# Hoosier Fishing Directory
+
+Indiana fishing in one place: lakes, rivers and creek access, fish species,
+and beginner gear guides. Fourth hands-off directory, same model as Hoosier
+Diamond Directory (baseball), Hoosier Softball Diamond Directory, and
+Hoosier Small-Town Weekends.
+
+Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
+Live: https://hoosier-fishing-directory.vercel.app
+Contact: hoosierdiamonddirectory@gmail.com
+
+## Pages (18 at launch, Dec 1, 2026)
+
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Monroe Lake
+- `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
+  Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
+  Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
+  + "Where to stay" and "Where to eat" blocks where verified (11 lakes have
+  stay blocks; Morse Reservoir stays were not covered in the Dec 1 research
+  pass — follow-up for the daily runs. 9 lakes have eat blocks; Maxinkuckee,
+  Hardy and Lemon have none yet — only search-only restaurant candidates were
+  found for those, and they stay out until their own page is opened.)
+- `rivers.html` — 9 verified rivers/creeks (Wabash, White E/W Fork, Tippecanoe,
+  St. Joseph, Maumee, Sugar Creek, Blue River, Eel River)
+- `species.html` — 10 species with limits (confirm in the current DNR guide)
+- `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
+  `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3)
+- `first-trip.html` — license prices verified from DNR (resident annual $23,
+  nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
+- `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
+- `articles.html` + `article-winter-fishing-indiana.html` (first article)
+- `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
+  `googlee103a23f0f84c2b7.html` (same Search Console token as the other sites)
+
+## Photos
+
+Real Wikimedia Commons photos only, never AI-generated. 9 photos at launch
+(see PHOTO-CREDITS.md): Monroe hero (Doc Searls, CC BY 2.0), Patoka (Sarah
+Ewart, CC BY-SA 3.0), Brookville Dam (Wilson44691, CC0), Wawasee (Chris Light,
+CC BY-SA 4.0), Eagle Creek (ComplexRational, CC BY-SA 4.0), Tippecanoe River
+(Chris Light, CC BY-SA 4.0), Wabash River (Ken Lund, CC BY-SA 2.0), Sugar Creek
+(Daniel Schwen, CC BY-SA 4.0), bank fishing at Tipsaw Lake (USDA Forest
+Service, public domain). Lakes without a verified Commons photo have no photo.
+
+## Money / affiliates (Dec 1, 2026)
+
+- Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
+- Dick's via CJ: PENDING (applied Nov 27, 2026). No Dick's links yet.
+- Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
+  Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
+  Impact support message in the daily-growth checks. Do not claim approval.
+- Tackle Warehouse (Awin), Karl's, Simms, Pure Fishing (CJ), Tackle Direct
+  (Rakuten), Garmin: NOT YET APPLIED. No rates claimed.
+- Booking.com via CJ: PENDING — stay links are plain search links for now.
+- Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
+  Vrbo property links are plain links until converted to tracked Creator Hub
+  links (vrbo.com/affiliate/<code>); conversion needs the dashboard.
+- Restaurants: NO affiliate — plain helpful links only.
+
+## Purchase-link pattern (Dec 1, 2026)
+
+All gear pages built to ~/workspace/hoosier-diamond-link-design-pattern-dec1.md
+from day one: Quick Picks table, full-width navy button with the price in it,
+one award label per product, 2-3 reason bullets + one honest "Keep in mind"
+drawback + "Bottom line". Prices are dated to the day each was actually
+checked (Nov 10-30, 2026) — never stamp a fresh date without a re-check.
+ASINs re-verified name-by-name before publish (see the baseball JUGS/Bownet
+catch: B003NRV8V2 is a net, not JUGS balls).
+
+## Featured spot
+
+Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026).
+The feature rotates when new pages/articles land, not on a fixed date.
+
+## Indexing plan (paced — Google's daily quota is small)
+
+Search Console: add property https://hoosier-fishing-directory.vercel.app/
+(URL-prefix, hoosierdiamonddirectory@gmail.com). Verification file is already
+in the repo root (same per-account token as baseball/softball). Submit sitemap,
+then request indexing 1-2 pages/day in this order:
+1. `/` (home)  2. `/lakes.html`  3. `/rivers.html`  4. `/species.html`
+5. `/best-rod.html`  6. `/best-reel.html`  7. `/tackle.html`
+8. `/fish-finders.html`  9. `/first-trip.html`  10. `/gear.html`
+11. `/waders.html`  12. `/articles.html`
+13. `/article-winter-fishing-indiana.html`  14. `/how.html`
+15. `/about.html`  16. `/contact.html`  17. `/privacy.html`  18. `/disclosure.html`
+Expect indexing to take weeks; the sitemap does most of the work over time.
+
+## AdSense watch
+
+Apply the first time the site qualifies: 15-30+ original pages,
+About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
+Launch has 18 pages — the bar is nearly met on pages, but traffic is ~0, so
+DO NOT apply yet. Watch in the daily runs; apply the moment it clears the
+bar. Flag Eric immediately if identity/payment/tax details are needed.
+Do NOT use baseball's pub ID (pub-5227007751752536) — that is baseball's.
+
+## Daily growth routine
+
+Check fishing Facebook groups for questions and reply helpfully (as the
+Hoosier Fishing Directory Page, never as Eric), post 2-3 Pinterest pins a
+day, publish or improve one page a day. Weekly article run Mondays (rotation:
+gear, spots, seasonal, trip planning, how-tos). Weekly link refresh Fridays
+(re-check approvals, swap newly approved links in, fix stale prices and
+re-date only after a real re-check).
+
+## Sources
+
+Full per-lake/per-river source list: research-report.md in this folder.
+Key sources: Indiana DNR fish surveys and property pages (in.gov), US Army
+Corps, Visit Indiana, DNR license-fees page (updated Sep 4, 2026). Species
+limits are from the 2026-27 Indiana Fishing Regulation Guide as reported by
+multiple sources citing DNR — confirm in the official guide before fishing.
+Conflicts left OUT of the site: Hardy Lake motor rule (DNR sources differ),
+Wawasee/Geist/Morse horsepower claims (secondary sites vs 312 IAC rules),
+Brookville ramp count (10 survey vs 9 property page), Free Fishing Days 2026
+dates (secondary only), stocked-trout waters list (use DNR stocking dashboard).
