@@ -1343,10 +1343,7 @@ PAGES = [
 
 def main():
     home = home_body()
-    # TEMPORARY — AvantLink website-ownership verification (application 1691901, Dec 1, 2026).
-    # DELETE this tag (and this comment) after the verification succeeds — do not leave it in the build.
-    page("index.html", PAGES[0]["title"], PAGES[0]["blurb"], home,
-         extra_head='    <!-- AvantLink verification — remove after approval -->\n    <script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=3c2f318408d9204c564e9d5042d83723b4d2e270"></script>\n')
+    page("index.html", PAGES[0]["title"], PAGES[0]["blurb"], home)
     idx = os.path.join(OUT, "index.html")
     html = read(idx)
     html = html.replace("    </script>\n</body>", "    </script>" + home_script([p for p in PAGES if p["url"] in BUILT]) + "\n</body>", 1)
