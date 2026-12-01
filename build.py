@@ -67,6 +67,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
+         "wawasee-lake.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "contact.html", "about.html"}
 
@@ -334,13 +335,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Monroe Lake">
+        <div class="feature" aria-label="Featured: Lake Wawasee">
           <div>
-            <h2>Featured spot: Monroe Lake</h2>
-            <p><strong>Indiana's largest inland lake</strong> &mdash; 10,750 acres southeast of Bloomington, with crappie, largemouth bass, bluegill, catfish, walleye and hybrid striped bass. Nine or more boat ramps, shore fishing at the Paynetown causeway in spring, and catfish below the dam. If you fish one Indiana lake this year, start here.</p>
+            <h2>Featured spot: Lake Wawasee</h2>
+            <p><strong>Indiana's largest natural lake</strong> &mdash; 3,410 acres near Syracuse, with largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp, and weed-flat fishing all summer. Frogs over the weed mats on July mornings, a wacky Senko along the weedlines when the topwater bite fades.</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="lakes.html" style="text-decoration:none; display:inline-flex; align-items:center;">See all 12 lakes</a>
+            <a class="btn light" href="wawasee-lake.html" style="text-decoration:none; display:inline-flex; align-items:center;">Lake Wawasee guide</a>
           </div>
         </div>
 
@@ -475,12 +476,12 @@ LAKES = [
          src="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Eagle_Creek_Reservoir_2019-Marion-2025-OSR-Angler-3.pdf"),
     dict(name="Lake Wawasee", area="Kosciusko County, near Syracuse and North Webster",
          acres="3,410 acres &mdash; Indiana's largest natural lake",
-         species="Largemouth bass, northern pike, bluegill, redear, yellow perch; also walleye, crappie and smallmouth bass",
-         access="Wawasee state recreation area (north shore) and the Syracuse public launch (south); no launch fee.",
-         shore="Limited &mdash; most shoreline is private. Fish the state recreation area, the Syracuse launch, and Crow Creek.",
+         species="Largemouth bass, northern pike, bluegill, redear, yellow perch; also crappie and smallmouth bass",
+         access="One DNR public access ramp &mdash; 9822 N Turkey Creek Rd, Syracuse; no launch fee.",
+         shore="Limited &mdash; most shoreline is private. Fish the public access site.",
          note="No outboard restriction and no state lake permit required.",
          img="lake-wawasee.jpg", credit="Lake Wawasee public access area, southern tip &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.",
-         src="https://www.indianafishing.guide/guides/lake-wawasee-fishing-guide/"),
+         src="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-LakeWawasee_Kosciusko_ST_2022.pdf"),
     dict(name="Lake Maxinkuckee", area="Marshall County, near Culver",
          acres="1,910 acres, up to 86 ft deep",
          species="Walleye, largemouth & smallmouth bass, bluegill, crappie, yellow perch",
@@ -555,7 +556,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1335,7 +1336,7 @@ DISCLOSURE_PROSE = f"""<p>Last updated: December 1, 2026.</p>
 <h2>How it works</h2>
 <p>Some of the product links on the gear pages &mdash; rods, reels, tackle, fish finders, waders &mdash; are affiliate links. If you click one and buy, the retailer pays this site a small commission at no extra cost to you. The price you pay is the same either way. Picks are chosen first, for fit and value; the link is added second. A link never makes a bad rod a good pick.</p>
 <h2>Current status &mdash; read this before you click</h2>
-<p>As of December 1, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, one AvantLink application &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo links are affiliate links once converted to tracked Creator Hub links, and plain property links until then. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ is pending</strong>, so stay links are plain search links for now and earn nothing. <strong>Pure Fishing and Simms Fishing via AvantLink are next in line</strong>: the AvantLink publisher application was submitted December 1, 2026 and website ownership was verified the same day; merchant applications follow once the account is approved (up to five business days). Their listed program terms are Pure Fishing 10% content / 6% loyalty, 14-day cookie, and Simms 10% headline, 30-day cookie. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct via Rakuten is not yet applied</strong>. This page will be updated when any of that changes.</p>
+<p>As of December 1, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo links are affiliate links once converted to tracked Creator Hub links, and plain property links until then. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ is pending</strong>, so stay links are plain search links for now and earn nothing. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct via Rakuten is not yet applied</strong>. This page will be updated when any of that changes.</p>
 <h2>Featured listings and sponsorships</h2>
 <p>No lake, lodge, restaurant or business currently pays for a featured spot on this site. If one ever does, it will be labeled as featured or sponsored on the listing itself &mdash; a paid spot never reads as an earned recommendation. Restaurants on this site pay nothing and earn the site nothing.</p>
 <h2>Questions</h2>
@@ -1594,6 +1595,27 @@ def brookville_lake_body():
                       "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
                       prose)
 
+def wawasee_lake_body():
+    stays = stay_block("Lake Wawasee", STAY_TOWNS["Lake Wawasee"], STAYS["Lake Wawasee"])
+    eats = eat_block("Lake Wawasee", EATS["Lake Wawasee"])
+    prose = """<img class="spotimg" src="lake-wawasee.jpg" alt="Lake Wawasee public access area, southern tip" /><p class="photocredit">Photo: Lake Wawasee public access area, southern tip &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Kosciusko County, near Syracuse and North Webster. <strong>Size:</strong> 3,410 acres, up to 70 feet deep &mdash; Indiana's largest natural lake. <strong>Species:</strong> largemouth bass, northern pike, bluegill, redear sunfish and yellow perch are the DNR's best-fishing picks; black crappie and smallmouth bass are in the survey sample too. Walleye and muskie were not in the 2022 survey sample, so don't count on them here.</p>
+<h2>Boat ramps</h2>
+<p>One DNR public access ramp &mdash; 9822 N Turkey Creek Rd, Syracuse &mdash; and no launch fee. No special restrictions, no outboard restriction, and no state lake permit required. The DNR's June 2022 survey found a thermocline at 25 feet and aquatic plants growing down to 21 feet &mdash; chara, starry stonewort and coontail dominate &mdash; so much of the lake fishes like a weed flat with a deep basin in the middle.</p>
+<h2>Shore fishing</h2>
+<p>Shore fishing is limited &mdash; most of Wawasee's shoreline is private homes and docks. The public access site is the bank angler's main option. This is a boat lake first: a boat, kayak or canoe opens the weed edges, bays and docks that hold the fish.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> northern pike in the shallow bays, largemouth bass pre-spawn and on beds around the weed edges, bluegill on beds late in the season. The 2022 bass survey found plenty of bass around 14 inches, with bigger fish present in good numbers. <strong>Summer:</strong> the classic Wawasee pattern &mdash; frogs and buzzbaits over weed mats on July mornings, a wacky-rigged Senko along the weedlines when the topwater bite fades; bluegill around docks and weed edges, pike sliding deeper as the water warms. <strong>Fall:</strong> bass and pike feed hard as the water cools; fish the weed edges and points. <strong>Winter:</strong> bluegill and yellow perch under the ice when the lake freezes &mdash; check local ice reports before you go out. Limits: 5 black bass a day combined, 14-inch minimum on lakes; northern pike 3 a day, 24-inch minimum, at most one 30 inches or longer; crappie 25 a day, no size limit; bluegill no statewide bag limit. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>Bring a boat if you can &mdash; Wawasee's fish live on weed edges, in bays and around docks a cast from shore can't reach. Without one, fish the public access site thoroughly and pick the weed edge closest to it. A kayak or canoe is enough to work the shallow bays where the pike and bass live in spring.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + eats + """
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-LakeWawasee_Kosciusko_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Lake Wawasee fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Lake Wawasee fishing guide",
+                      "Indiana's largest natural lake &mdash; 3,410 acres near Syracuse, with largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp, and weed-flat fishing all summer.",
+                      prose)
+
 def wabash_river_body():
     prose = """<img class="spotimg" src="wabash-river.jpg" alt="Wabash River in Indiana" /><p class="photocredit">Photo: Wabash River, Indiana &mdash; Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.</p>
 <h2>At a glance</h2>
@@ -1760,6 +1782,10 @@ PAGES = [
      "title": "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
      "blurb": "Brookville Lake fishing guide &mdash; Indiana's premier walleye lake, 5,260 acres, stocked muskie since 1974, white bass, and a trout fishery below the dam.",
      "keys": "brookville lake fishing guide walleye muskie tailwater trout"},
+    {"id": "wawasee-lake", "url": "wawasee-lake.html", "label": "None",
+     "title": "Lake Wawasee Fishing Guide: Bass, Pike & Panfish on Indiana's Largest Natural Lake | Hoosier Fishing Directory",
+     "blurb": "Lake Wawasee fishing guide &mdash; Indiana's largest natural lake, 3,410 acres near Syracuse, largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp.",
+     "keys": "lake wawasee fishing guide syracuse bass pike bluegill"},
     {"id": "wabash-river", "url": "wabash-river.html", "label": "None",
      "title": "Wabash River Fishing Guide: Trophy Flatheads, Walleye & Smallmouth | Hoosier Fishing Directory",
      "blurb": "Wabash River fishing guide &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, smallmouth in the rocky riffles of the upper river.",
@@ -1844,6 +1870,10 @@ def main():
          "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
          "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
          brookville_lake_body())
+    page("wawasee-lake.html",
+         "Lake Wawasee Fishing Guide: Bass, Pike & Panfish on Indiana's Largest Natural Lake | Hoosier Fishing Directory",
+         "Indiana's largest natural lake &mdash; 3,410 acres near Syracuse, with largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp, and weed-flat fishing all summer.",
+         wawasee_lake_body())
     page("wabash-river.html",
          "Wabash River Fishing Guide: Trophy Flatheads, Walleye & Smallmouth | Hoosier Fishing Directory",
          "Indiana's big catfish river &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, and smallmouth in the rocky riffles of the upper river.",
@@ -1934,9 +1964,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (30, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion)
+## Pages (31, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Monroe Lake
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Lake Wawasee (rotated Dec 1, 2026 — was Monroe)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -1951,7 +1981,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
   `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
-- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html` — deep lake
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
 - `wabash-river.html`, `tippecanoe-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe has an eats line)
@@ -1984,8 +2014,14 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
-- Tackle Warehouse (Awin), Karl's, Simms, Pure Fishing (CJ), Tackle Direct
-  (Rakuten), Garmin: NOT YET APPLIED. No rates claimed.
+- AvantLink: DENIED Dec 1, 2026 (application 1691901 — "website or affiliate
+  model did not appear to be a fit"). Pure Fishing and Simms cannot be applied
+  until an AvantLink account exists; only route offered is a merchant
+  invitation. Re-apply once the site is more established.
+- Tackle Warehouse: NO program found (Awin + AvantLink checked). Karl's:
+  not in Awin, network unverified. Tackle Direct (Rakuten), Garmin: Garmin
+  APPLIED Dec 1 via Awin (2%, 30-day, pending); Tackle Direct not yet applied.
+  No rates claimed beyond the verified Garmin 2%.
 - Booking.com via CJ: PENDING — stay links are plain search links for now.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   Vrbo property links are plain links until converted to tracked Creator Hub
@@ -2004,7 +2040,8 @@ catch: B003NRV8V2 is a net, not JUGS balls).
 
 ## Featured spot
 
-Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026).
+Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
+#2 is Lake Wawasee (Dec 1, 2026 daily run).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2025,6 +2062,7 @@ then request indexing 1-2 pages/day in this order:
 25. `/patoka-lake.html`  26. `/brookville-lake.html`  27. `/wabash-river.html`
 28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
 30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
+31. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

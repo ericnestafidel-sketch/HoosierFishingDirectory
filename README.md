@@ -9,9 +9,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (30, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion)
+## Pages (31, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Monroe Lake
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Lake Wawasee (rotated Dec 1, 2026 — was Monroe)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -26,7 +26,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
   `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
-- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html` — deep lake
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
 - `wabash-river.html`, `tippecanoe-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe has an eats line)
@@ -59,8 +59,14 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
-- Tackle Warehouse (Awin), Karl's, Simms, Pure Fishing (CJ), Tackle Direct
-  (Rakuten), Garmin: NOT YET APPLIED. No rates claimed.
+- AvantLink: DENIED Dec 1, 2026 (application 1691901 — "website or affiliate
+  model did not appear to be a fit"). Pure Fishing and Simms cannot be applied
+  until an AvantLink account exists; only route offered is a merchant
+  invitation. Re-apply once the site is more established.
+- Tackle Warehouse: NO program found (Awin + AvantLink checked). Karl's:
+  not in Awin, network unverified. Tackle Direct (Rakuten), Garmin: Garmin
+  APPLIED Dec 1 via Awin (2%, 30-day, pending); Tackle Direct not yet applied.
+  No rates claimed beyond the verified Garmin 2%.
 - Booking.com via CJ: PENDING — stay links are plain search links for now.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   Vrbo property links are plain links until converted to tracked Creator Hub
@@ -79,7 +85,8 @@ catch: B003NRV8V2 is a net, not JUGS balls).
 
 ## Featured spot
 
-Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026).
+Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
+#2 is Lake Wawasee (Dec 1, 2026 daily run).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -100,6 +107,7 @@ then request indexing 1-2 pages/day in this order:
 25. `/patoka-lake.html`  26. `/brookville-lake.html`  27. `/wabash-river.html`
 28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
 30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
+31. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
