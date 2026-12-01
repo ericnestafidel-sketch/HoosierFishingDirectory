@@ -66,6 +66,8 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-best-bass-lures-indiana.html", "article-spring-crappie-indiana.html",
          "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
          "best-fishing-line.html", "best-tackle-box.html",
+         "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
+         "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -553,6 +555,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
+        <p class="golinks">Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -797,6 +800,7 @@ def rivers_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana rivers &amp; creeks</h1>
         <p class="lede">Nine verified Indiana rivers and creeks &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs &mdash; with the access points, species and seasons that matter. Wade carefully, watch dam releases, and confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
+        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1525,6 +1529,132 @@ def christmas_gifts_body():
 """
 
 # --- build ------------------------------------------------------------------
+# LAKES/RIVERS/STAYS/EATS data above). No new claims, no new prices, no new
+# restaurants. Photos are the site's existing Wikimedia Commons images.
+def monroe_lake_body():
+    stays = stay_block("Monroe Lake", STAY_TOWNS["Monroe Lake"], STAYS["Monroe Lake"])
+    eats = eat_block("Monroe Lake", EATS["Monroe Lake"])
+    prose = """<img class="spotimg" src="monroe-lake-hero.jpg" alt="Aerial view of Monroe Lake, Indiana's largest inland lake" /><p class="photocredit">Photo: Aerial of Monroe Lake, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Monroe &amp; Brown counties, about 10 miles southeast of Bloomington. <strong>Size:</strong> 10,750 acres, up to about 59 feet deep &mdash; Indiana's largest inland lake. <strong>Species:</strong> crappie (black &amp; white), largemouth, spotted and smallmouth bass, bluegill, channel &amp; flathead catfish, walleye and hybrid striped bass &mdash; the last two stocked every year.</p>
+<h2>Boat ramps</h2>
+<p>There are 9&ndash;11 public ramps around the lake. The named ones: Paynetown, Fairfax, Cutright and Allens Creek state recreation areas, Hardin Ridge (Hoosier National Forest), Pine Grove and Moore's Creek. Launch fees: $7 per vehicle at Paynetown and Fairfax, $5 at Hardin Ridge, the others free. There is no outboard restriction on Monroe, but the upper basin above the Salt Creek Causeway is idle-speed only, the shoreline areas and branches are idle, and only the main lower basin is open cruising speed.</p>
+<h2>Shore fishing</h2>
+<p>The Paynetown causeway is the spring crappie hotspot &mdash; when the crappie move shallow, the bank angler can keep up with the boat. The dam area is good for catfish and occasionally walleye. Crooked Creek Ramp and Cutright SRA round out the bank options.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> crappie at the Paynetown causeway and in shallow brush; largemouth bass around the spawn. <strong>Summer:</strong> catfish on summer nights, bluegill around docks and weed edges, bass early and late in the day. <strong>Fall:</strong> bass feed hard as the water cools; walleye and hybrid striped bass are the deeper-water targets. <strong>Winter:</strong> crappie suspend deep over structure. Limits: 5 black bass a day combined, 14-inch minimum on lakes; crappie 25 a day, no size limit; catfish 10 a day combined on lakes. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>Monroe is a big-water lake and a boat opens most of it &mdash; but the Paynetown causeway in spring is one of the few places in Indiana where the bank is genuinely as good as the boat. If you are coming without a boat, fish the causeway in spring, the dam area for catfish, and the SRA shorelines.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + eats + """
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-MonroeLake_Monroe_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Monroe Lake fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Monroe Lake fishing guide",
+                      "Indiana's largest inland lake &mdash; 10,750 acres of crappie, bass, catfish, walleye and hybrid stripers southeast of Bloomington, with 9&ndash;11 ramps and the state's best spring bank fishing at the Paynetown causeway.",
+                      prose)
+
+def patoka_lake_body():
+    stays = stay_block("Patoka Lake", STAY_TOWNS["Patoka Lake"], STAYS["Patoka Lake"])
+    eats = eat_block("Patoka Lake", EATS["Patoka Lake"])
+    prose = """<img class="spotimg" src="patoka-lake.jpg" alt="Patoka Lake, Indiana's second-largest reservoir" /><p class="photocredit">Photo: Patoka Lake &mdash; Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Crawford, Dubois &amp; Orange counties, near French Lick and Jasper. <strong>Size:</strong> 8,800 acres &mdash; Indiana's second-largest reservoir. <strong>Species:</strong> largemouth &amp; spotted bass, crappie, bluegill, channel &amp; flathead catfish; walleye, hybrid striped bass and striped bass stocked every year; the occasional muskie.</p>
+<h2>Boat ramps</h2>
+<p>There are 10 concrete ramps plus 1 unimproved ramp. The named ones: Newton-Stewart (the main ramp, with a marina), Walls, Lick Fork, South Lick Fork, Jackson Creek and Fisherman Camp. Launch fee: $7 per vehicle at Newton-Stewart. A state lake permit is required here &mdash; $25 a year for a motorized boat, $5 for non-motorized. There is no outboard restriction.</p>
+<h2>Shore fishing</h2>
+<p>Shore access is limited &mdash; the DNR records one shore site, and bank access is at the state recreation areas. The marina area fishes well for crappie in spring. Patoka is mostly a boat lake; come with a boat if you can, and fish the SRA banks if you can't.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> crappie in shallow cover and around the marina; largemouth bass around the spawn. <strong>Summer:</strong> catfish on summer nights, bluegill around cover, bass early and late. <strong>Fall:</strong> bass feed hard; walleye and hybrid stripers are the deeper targets. The lake-specific rule that matters here: <strong>15-inch minimum on largemouth bass</strong> &mdash; tighter than the statewide 14-inch lake minimum. Crappie 25 a day, no size limit; catfish 10 a day combined on lakes. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>Bring a boat. Patoka's 8,800 acres and limited bank access mean the boat angler fishes the whole lake and the bank angler fishes the SRA edges. A kayak or small jon boat with a trolling motor is enough for the coves and creek arms.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + eats + """
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Patoka_Lake_2019-Dubois-2024-ST-OSR-Angler-1.pdf" target="_blank" rel="noopener">Indiana DNR Patoka Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Patoka Lake fishing guide",
+                      "Indiana's second-largest reservoir &mdash; 8,800 acres near French Lick, with bass, crappie, catfish, stocked walleye and hybrid stripers, and a lake-specific 15-inch minimum on largemouth bass.",
+                      prose)
+
+def brookville_lake_body():
+    stays = stay_block("Brookville Lake", STAY_TOWNS["Brookville Lake"], STAYS["Brookville Lake"])
+    eats = eat_block("Brookville Lake", EATS["Brookville Lake"])
+    prose = """<img class="spotimg" src="brookville-lake-dam.jpg" alt="Brookville Lake Dam from the east overlook" /><p class="photocredit">Photo: Brookville Lake Dam from the east overlook &mdash; Wilson44691, public domain, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Franklin &amp; Union counties, near Brookville. <strong>Size:</strong> 5,260 acres, up to 82 feet deep. <strong>Species:</strong> walleye (the premier fishery here), white bass, largemouth &amp; smallmouth bass, channel catfish, white crappie; muskie and striped bass stocked every year &mdash; muskie since 1974, with past state records over 30 lb.</p>
+<h2>Boat ramps</h2>
+<p>Around 10 public ramps, including the Mounds and Quakertown state recreation areas and Garr Hill. (The DNR survey counts 10; the property page says 9 &mdash; plan on around 10.) Dunlapsville Road near Quakertown SRA is closed for INDOT work through the 2026 season, so check the route before you haul a boat that way. There is no outboard restriction.</p>
+<h2>Shore fishing</h2>
+<p>Shore fishing at the state recreation areas, and the tailwater below the dam is a noted trout fishery &mdash; rainbow trout and trophy brown trout. The brown trout rule as reported in the current guide: 18-inch minimum, at most 1 brown in the 5-fish trout bag &mdash; verify it in the current DNR guide before you fish the tailwater.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> walleye April&ndash;May, the best window of the year; white bass runs; crappie in shallow cover. <strong>Summer:</strong> catfish at night, bass early and late, white bass schooling on shad. <strong>Fall:</strong> the trophy window &mdash; muskie feed hardest in fall, walleye feed again September&ndash;October, and bass feed up before winter. Walleye limit: 6 a day combined walleye/sauger/saugeye, 14-inch minimum south of SR 26. Muskie: 1 a day, 36-inch minimum. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>A boat is the way to fish the walleye water &mdash; the fish hold on drop-offs and structure a cast can't reach. The bank angler's best play is the SRA shorelines in spring and the dam tailwater for trout, which is a wading and bank fishery.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + eats + """
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Brookville_Lake_2022-Franklin-ST-2024-OSR-Angler-25.pdf" target="_blank" rel="noopener">Indiana DNR Brookville Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Brookville Lake fishing guide",
+                      "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
+                      prose)
+
+def wabash_river_body():
+    prose = """<img class="spotimg" src="wabash-river.jpg" alt="Wabash River in Indiana" /><p class="photocredit">Photo: Wabash River, Indiana &mdash; Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Lafayette to Terre Haute and beyond &mdash; Indiana's big catfish river. <strong>Species:</strong> channel &amp; flathead catfish, smallmouth bass, white bass, walleye, sauger and freshwater drum.</p>
+<h2>Access points</h2>
+<p><strong>Davis Ferry Park, Lafayette</strong> &mdash; the most popular bank spot on the river. A deep hole below the I-65 bridge holds trophy flatheads. <strong>Granville Bridge ramp, West Lafayette</strong> &mdash; the main boat launch on the upper river. <strong>Fairbanks Park, downtown Terre Haute</strong> &mdash; ramp and riverfront trail. <strong>Prophetstown State Park</strong> &mdash; at the Tippecanoe confluence. <strong>Wabash River Conservation Area</strong> (Parke, Vermillion and Vigo counties) &mdash; river access and parking lots; electric motors only on that property. <strong>Roush Lake, Huntington</strong> &mdash; an impounded reach of the river.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> walleye and sauger, the river's best spring game. <strong>Summer:</strong> night fishing for trophy flatheads &mdash; the Wabash is where Indiana's biggest flatheads live, and summer nights are when they feed. <strong>Fall:</strong> smallmouth in the rocky riffles of the upper river, Lafayette to Wabash. Limits on rivers: catfish have no daily limit with a 13-inch minimum, and the trophy rule applies &mdash; at most 1 flathead 35 inches or longer, 1 blue 35 or longer, 1 channel 28 or longer. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>The Wabash is a big river and a boat opens most of it, but Davis Ferry Park is the exception that proves the rule &mdash; a deep hole a cast from the bank, holding fish a boat angler would work hard to find. The upper river's rocky riffles hold smallmouth; the lower river is catfish water. Check river levels before you go &mdash; the Wabash rises and falls fast after rain.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+<p class="meta">Source: <a href="https://secure.in.gov/dnr/fish-and-wildlife/properties/wabash-river-conservation-area" target="_blank" rel="noopener">Indiana DNR Wabash River Conservation Area</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Wabash River fishing guide",
+                      "Indiana's big catfish river &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, and smallmouth in the rocky riffles of the upper river.",
+                      prose)
+
+def tippecanoe_river_body():
+    eats = eat_line(EATS["Tippecanoe River"])
+    prose = """<img class="spotimg" src="tippecanoe-river.jpg" alt="Tippecanoe River through Norway, Indiana" /><p class="photocredit">Photo: Tippecanoe River through Norway, Indiana &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Winamac to Lafayette, about 182 miles &mdash; Indiana's premier smallmouth river. <strong>Species:</strong> smallmouth bass, walleye, white bass, channel catfish and rock bass. The Oakdale and Norway dams create Lake Freeman and Lake Shafer.</p>
+<h2>Access points</h2>
+<p><strong>Tippecanoe River State Park, Winamac</strong> &mdash; the classic upstream access. <strong>Oakdale Dam tailwater, below Monticello</strong> &mdash; the best smallmouth and walleye water on the river. <strong>Norway Dam tailrace</strong> &mdash; walleye water. <strong>Battle Ground</strong>, <strong>Prophetstown State Park</strong> (at the Wabash confluence), <strong>Heron Bay</strong> and the <strong>Delphi</strong> area round out the public access.</p>
+<h2>What bites when</h2>
+<p><strong>September and October are peak smallmouth</strong> &mdash; the best two months on Indiana's best smallmouth river. <strong>Spring:</strong> walleye at the dams. <strong>Summer:</strong> smallmouth in the riffles and runs, white bass, channel catfish. Smallmouth limit: 5 black bass a day combined, and on rivers the 12&ndash;15 inch slot is protected &mdash; no 12&ndash;15 inch fish kept, at most 2 over 15 inches. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Watch the water</h2>
+<p>Water levels below the Oakdale and Norway dams can change rapidly with releases &mdash; check the flows before you wade, and get out of the tailwater if the water starts rising. The river is mostly a wading and small-boat river; the dams are the danger, not the current.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + eats + """
+<p class="meta">Source: Indiana DNR and river guides &mdash; see <a href="rivers.html">Indiana rivers &amp; creeks</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Tippecanoe River fishing guide",
+                      "Indiana's premier smallmouth river &mdash; 182 miles from Winamac to Lafayette, with the best smallmouth and walleye water in the Oakdale Dam tailwater and a September&ndash;October peak.",
+                      prose)
+
+def seasonal_calendar_body():
+    prose = """<h2>When to fish what, in Indiana</h2>
+<p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
+<table class="costs">
+<thead><tr><th>Month</th><th>What's biting</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td><strong>January</strong></td><td>Ice fishing for crappie; winter-run steelhead; inland trout streams are catch-and-release only (Jan 1&ndash;Apr 14)</td><td>Salamonie Lake (late Dec&ndash;late Feb); St. Joseph River and Lake Michigan tributaries</td></tr>
+<tr><td><strong>February</strong></td><td>Ice crappie continues at Salamonie; winter-run steelhead (Oct 15&ndash;Apr 15)</td><td>Salamonie Lake; St. Joseph River, Trail Creek, Little Calumet, Salt Creek</td></tr>
+<tr><td><strong>March</strong></td><td>Walleye run builds, peaking March&ndash;April; winter steelhead still running; crappie staging for the spring spawn</td><td>Maumee River at Hosey Dam; Lake Michigan tributaries; Monroe, Patoka, Salamonie</td></tr>
+<tr><td><strong>April</strong></td><td>Spring walleye (Apr&ndash;May); crappie spawn begins; inland trout streams open 6 a.m. on the last Saturday in April; smallmouth waking up in the rivers</td><td>Brookville, Mississinewa, Maumee, Tippecanoe tailwaters; Brookville tailwater for trout</td></tr>
+<tr><td><strong>May</strong></td><td>Crappie spawn peak in shallow brush; largemouth bass on beds; smallmouth spring peak in the rivers; bluegill spawn begins late in the month</td><td>Monroe, Patoka, Salamonie, Eagle Creek; Sugar Creek, Tippecanoe, White River</td></tr>
+<tr><td><strong>June</strong></td><td>Bluegill spawn through summer; channel catfish on summer nights; smallmouth rivers typically wadeable June&ndash;October</td><td>Statewide lakes and ponds; Wabash and White rivers; Sugar Creek, Tippecanoe</td></tr>
+<tr><td><strong>July</strong></td><td>Summer-run (Skamania) steelhead enter the tributaries (Jul 1&ndash;Mar 31); catfish nights; bluegill all summer; bass on weed edges and docks</td><td>Lake Michigan tributaries; Wabash, Monroe, Patoka; statewide lakes</td></tr>
+<tr><td><strong>August</strong></td><td>Catfish still the night game; bluegill; smallmouth streams run low and clear &mdash; wade quietly, the fish are wary</td><td>Wabash and White rivers; Sugar Creek, Tippecanoe, Blue River</td></tr>
+<tr><td><strong>September</strong></td><td>Peak smallmouth on the Tippecanoe (Sept&ndash;Oct); fall walleye feed begins (Sept&ndash;Oct); muskie fall window opens; fall feed-up on the smallmouth streams</td><td>Tippecanoe River; Brookville, Mississinewa; Sugar Creek, White River</td></tr>
+<tr><td><strong>October</strong></td><td>Tippecanoe smallmouth peak continues; walleye fall feed; muskie best trophy window; winter-run steelhead season opens Oct 15; fall walleye on the Maumee &mdash; a second, less-crowded season</td><td>Tippecanoe River; Brookville; Lake Michigan tributaries; Maumee River</td></tr>
+<tr><td><strong>November</strong></td><td>Muskie fall window; walleye; steelhead &mdash; both runs in the tributaries; crappie moving deep</td><td>Brookville, Patoka; Lake Michigan tributaries; Monroe, Salamonie</td></tr>
+<tr><td><strong>December</strong></td><td>Ice fishing starts late in the month at Salamonie; steelhead; inland trout season runs through Dec 31</td><td>Salamonie Lake; St. Joseph River and Lake Michigan tributaries; Brookville tailwater</td></tr>
+</tbody>
+</table>
+<h2>The rules that don't change with the season</h2>
+<p>Black bass: 5 a day combined, 14-inch minimum on lakes, 12&ndash;15 inch slot protected on rivers (Patoka: 15-inch minimum). Crappie: 25 a day, no size limit statewide, 9-inch minimum at Hardy and Dogwood lakes only. Walleye: 6 a day combined walleye/sauger/saugeye, 14-inch minimum south of SR 26, 16-inch north. Muskie: 1 a day, 36-inch minimum. Trout &amp; salmon aggregate: 5 a day, 14-inch minimum, trout/salmon stamp required. Possession limit statewide is twice the daily bag. A fishing license is required at 18+ &mdash; resident annual $23, nonresident $60, 1-day $10/$15 &mdash; see <a href="first-trip.html">your first trip</a> for the full list.</p>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="articles.html">Articles</a></p>"""
+    return prose_page("When to fish", "Indiana fishing seasons: what bites, month by month",
+                      "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
+                      prose)
+
 PAGES = [
     {"id": "home", "url": "index.html", "label": "Home",
      "title": "Hoosier Fishing Directory | Indiana Fishing Lakes, Rivers & Gear",
@@ -1618,6 +1748,30 @@ PAGES = [
      "title": "Christmas Gifts for Anglers | Hoosier Fishing Directory",
      "blurb": "Eight gifts an Indiana angler would actually want — rods, reels, waders, a fish finder, and a tackle box — from $17 to $120, all with prices dated to the day they were checked.",
      "keys": "christmas gifts anglers holiday rod reel fish finder"},
+    {"id": "monroe-lake", "url": "monroe-lake.html", "label": "None",
+     "title": "Monroe Lake Fishing Guide: Ramps, Species & Shore Access | Hoosier Fishing Directory",
+     "blurb": "Monroe Lake fishing guide &mdash; Indiana's largest inland lake, 10,750 acres, crappie, bass, catfish, walleye and hybrid stripers, 9&ndash;11 ramps and the Paynetown causeway in spring.",
+     "keys": "monroe lake fishing guide paynetown causeway crappie"},
+    {"id": "patoka-lake", "url": "patoka-lake.html", "label": "None",
+     "title": "Patoka Lake Fishing Guide: Ramps, Species & the 15-Inch Bass Rule | Hoosier Fishing Directory",
+     "blurb": "Patoka Lake fishing guide &mdash; Indiana's second-largest reservoir, 8,800 acres, bass, crappie, catfish, stocked walleye and hybrid stripers, 10 concrete ramps.",
+     "keys": "patoka lake fishing guide french lick newton-stewart"},
+    {"id": "brookville-lake", "url": "brookville-lake.html", "label": "None",
+     "title": "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
+     "blurb": "Brookville Lake fishing guide &mdash; Indiana's premier walleye lake, 5,260 acres, stocked muskie since 1974, white bass, and a trout fishery below the dam.",
+     "keys": "brookville lake fishing guide walleye muskie tailwater trout"},
+    {"id": "wabash-river", "url": "wabash-river.html", "label": "None",
+     "title": "Wabash River Fishing Guide: Trophy Flatheads, Walleye & Smallmouth | Hoosier Fishing Directory",
+     "blurb": "Wabash River fishing guide &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, smallmouth in the rocky riffles of the upper river.",
+     "keys": "wabash river fishing guide davis ferry flathead catfish"},
+    {"id": "tippecanoe-river", "url": "tippecanoe-river.html", "label": "None",
+     "title": "Tippecanoe River Fishing Guide: Smallmouth, Walleye & Dam Tailwaters | Hoosier Fishing Directory",
+     "blurb": "Tippecanoe River fishing guide &mdash; Indiana's premier smallmouth river, 182 miles, Oakdale Dam tailwater, September&ndash;October smallmouth peak.",
+     "keys": "tippecanoe river fishing guide smallmouth oakdale dam"},
+    {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
+     "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
+     "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
+     "keys": "fishing seasons indiana calendar month by month walleye crappie steelhead"},
     {"id": "contact", "url": "contact.html", "label": "None",
      "title": "Contact | Hoosier Fishing Directory",
      "blurb": "How to reach the Hoosier Fishing Directory &mdash; corrections, missing lakes, gear questions.",
@@ -1678,6 +1832,30 @@ def main():
          "Best Tackle Box for Indiana Fishing | Hoosier Fishing Directory",
          "Five ways to carry tackle — a hard box, a soft bag, a backpack, a two-tier tray system and a budget box.",
          box_body())
+    page("monroe-lake.html",
+         "Monroe Lake Fishing Guide: Ramps, Species & Shore Access | Hoosier Fishing Directory",
+         "Indiana's largest inland lake &mdash; 10,750 acres of crappie, bass, catfish, walleye and hybrid stripers southeast of Bloomington, with 9&ndash;11 ramps and the state's best spring bank fishing at the Paynetown causeway.",
+         monroe_lake_body())
+    page("patoka-lake.html",
+         "Patoka Lake Fishing Guide: Ramps, Species & the 15-Inch Bass Rule | Hoosier Fishing Directory",
+         "Indiana's second-largest reservoir &mdash; 8,800 acres near French Lick, with bass, crappie, catfish, stocked walleye and hybrid stripers, and a lake-specific 15-inch minimum on largemouth bass.",
+         patoka_lake_body())
+    page("brookville-lake.html",
+         "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
+         "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
+         brookville_lake_body())
+    page("wabash-river.html",
+         "Wabash River Fishing Guide: Trophy Flatheads, Walleye & Smallmouth | Hoosier Fishing Directory",
+         "Indiana's big catfish river &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, and smallmouth in the rocky riffles of the upper river.",
+         wabash_river_body())
+    page("tippecanoe-river.html",
+         "Tippecanoe River Fishing Guide: Smallmouth, Walleye & Dam Tailwaters | Hoosier Fishing Directory",
+         "Indiana's premier smallmouth river &mdash; 182 miles from Winamac to Lafayette, with the best smallmouth and walleye water in the Oakdale Dam tailwater and a September&ndash;October peak.",
+         tippecanoe_river_body())
+    page("seasonal-species-calendar.html",
+         "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
+         "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
+         seasonal_calendar_body())
     page("first-trip.html",
          "Your First Fishing Trip in Indiana: License, Gear & Where to Go | Hoosier Fishing Directory",
          "First fishing trip in Indiana: license prices, where to go first, what to bring, and the rules that matter on day one.",
@@ -1756,7 +1934,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (18 at launch, Dec 1, 2026)
+## Pages (30, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Monroe Lake
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -1771,11 +1949,21 @@ Contact: hoosierdiamonddirectory@gmail.com
   St. Joseph, Maumee, Sugar Creek, Blue River, Eel River)
 - `species.html` — 10 species with limits (confirm in the current DNR guide)
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
-  `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3)
+  `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
+  `best-fishing-line.html` (5), `best-tackle-box.html` (5)
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html` — deep lake
+  guides (ramps, species by season, shore access, stays & eats, gear links)
+- `wabash-river.html`, `tippecanoe-river.html` — deep river guides (access
+  points, species by season, hazards, gear links; Tippecanoe has an eats line)
+- `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
-- `articles.html` + `article-winter-fishing-indiana.html` (first article)
+- `articles.html` + articles: `article-winter-fishing-indiana.html`,
+  `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
+  `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`
+  (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
+  stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
   `googlee103a23f0f84c2b7.html` (same Search Console token as the other sites)
 
@@ -1831,13 +2019,19 @@ then request indexing 1-2 pages/day in this order:
 11. `/waders.html`  12. `/articles.html`
 13. `/article-winter-fishing-indiana.html`  14. `/how.html`
 15. `/about.html`  16. `/contact.html`  17. `/privacy.html`  18. `/disclosure.html`
+19. `/best-fishing-line.html`  20. `/best-tackle-box.html`
+21. `/article-best-bass-lures-indiana.html`  22. `/article-spring-crappie-indiana.html`
+23. `/article-fall-fishing-indiana.html`  24. `/monroe-lake.html`
+25. `/patoka-lake.html`  26. `/brookville-lake.html`  27. `/wabash-river.html`
+28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
+30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
 
 Apply the first time the site qualifies: 15-30+ original pages,
 About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
-Launch has 18 pages — the bar is nearly met on pages, but traffic is ~0, so
+The site now has 30 pages — the page bar is met, but traffic is ~0, so
 DO NOT apply yet. Watch in the daily runs; apply the moment it clears the
 bar. Flag Eric immediately if identity/payment/tax details are needed.
 Do NOT use baseball's pub ID (pub-5227007751752536) — that is baseball's.

@@ -9,7 +9,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (18 at launch, Dec 1, 2026)
+## Pages (30, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Monroe Lake
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -24,11 +24,21 @@ Contact: hoosierdiamonddirectory@gmail.com
   St. Joseph, Maumee, Sugar Creek, Blue River, Eel River)
 - `species.html` — 10 species with limits (confirm in the current DNR guide)
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
-  `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3)
+  `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
+  `best-fishing-line.html` (5), `best-tackle-box.html` (5)
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html` — deep lake
+  guides (ramps, species by season, shore access, stays & eats, gear links)
+- `wabash-river.html`, `tippecanoe-river.html` — deep river guides (access
+  points, species by season, hazards, gear links; Tippecanoe has an eats line)
+- `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
-- `articles.html` + `article-winter-fishing-indiana.html` (first article)
+- `articles.html` + articles: `article-winter-fishing-indiana.html`,
+  `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
+  `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`
+  (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
+  stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
   `googlee103a23f0f84c2b7.html` (same Search Console token as the other sites)
 
@@ -84,13 +94,19 @@ then request indexing 1-2 pages/day in this order:
 11. `/waders.html`  12. `/articles.html`
 13. `/article-winter-fishing-indiana.html`  14. `/how.html`
 15. `/about.html`  16. `/contact.html`  17. `/privacy.html`  18. `/disclosure.html`
+19. `/best-fishing-line.html`  20. `/best-tackle-box.html`
+21. `/article-best-bass-lures-indiana.html`  22. `/article-spring-crappie-indiana.html`
+23. `/article-fall-fishing-indiana.html`  24. `/monroe-lake.html`
+25. `/patoka-lake.html`  26. `/brookville-lake.html`  27. `/wabash-river.html`
+28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
+30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
 
 Apply the first time the site qualifies: 15-30+ original pages,
 About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
-Launch has 18 pages — the bar is nearly met on pages, but traffic is ~0, so
+The site now has 30 pages — the page bar is met, but traffic is ~0, so
 DO NOT apply yet. Watch in the daily runs; apply the moment it clears the
 bar. Flag Eric immediately if identity/payment/tax details are needed.
 Do NOT use baseball's pub ID (pub-5227007751752536) — that is baseball's.
