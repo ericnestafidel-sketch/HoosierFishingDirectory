@@ -24,3 +24,17 @@ Facebook search matches a searcher's query against the Page name, username, Abou
 
 ## Site consistency
 The site's about.html should carry the same first-line phrasing as the Page About, so search signals match across the site and the Page.
+
+---
+
+## Page status — Dec 1, 2026 ~00:54 (CREATED)
+
+- Page URL: https://www.facebook.com/profile.php?id=61596753075732
+- Page ID: 1495343976986623
+- Verified live: Bio/Intro exactly the first line above; category Sports & recreation + Fishing Spot secondary; website + email set; 4 services saved; Reviews ON (0 reviews); search-engine linking ON; 0 followers.
+- The 255-char Bio is the ONLY About text field — no longer description field exists, so the full 150–300 word About cannot go on the Page. Keywords must live in POSTS (front-load "Indiana fishing" in every post's first line).
+- STILL OPEN:
+  - Username NOT claimed — Facebook: "You're currently unable to choose a username" (young-Page eligibility, same as baseball). Retry weekly on MONDAYS only.
+  - Cover/profile photo NOT set — Facebook temp-blocked photo uploads during creation ("going too fast"). Retry the Monroe Lake hero (monroe-lake-hero.jpg) as COVER photo once the block has lifted (wait at least a day; if blocked again, stop and report). Profile picture stays default grey "H" until a real logo exists — do not invent a logo.
+  - Groups NOT joined yet — join Indiana fishing groups as the Page.
+- Caution: Facebook's Settings pages repeatedly default to a different directory Page (Hoosier Diamond / Small-Town Weekends) on reload — always verify the acting profile (heading + avatar) before every change.
