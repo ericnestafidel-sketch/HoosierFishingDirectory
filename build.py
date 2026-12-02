@@ -4,6 +4,7 @@
 Copies the proven Hoosier Diamond / Softball Directory template (inline CSS,
 sticky navy header, light theme) and assembles fishing pages. Run: python3 build.py
 """
+import json
 import os
 
 HDD = "/home/hatch/workspace/hoosier-diamond-directory"
@@ -52,6 +53,7 @@ NAV = [
     ("index.html", "Home"),
     ("lakes.html", "Lakes"),
     ("rivers.html", "Rivers & Creeks"),
+    ("find-a-spot.html", "Find a Spot"),
     ("species.html", "Fish Species"),
     ("gear.html", "Gear"),
     ("first-trip.html", "First Trip"),
@@ -70,7 +72,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "wawasee-lake.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "maxinkuckee-lake.html", "geist-reservoir.html", "white-river.html",
-         "st-joseph-river.html",
+         "st-joseph-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -98,7 +100,25 @@ FOOTER = f"""<footer class="site">
       </div>
     </footer>"""
 
-def page(filename, title, description, body, extra_head=""):
+def json_ld(filename, title, description, faq=None):
+    """Structured data (Dec 2, 2026): WebPage on every page; FAQPage when the
+    page carries an FAQ block. Built with json.dumps so quotes stay valid."""
+    page_data = {"@context": "https://schema.org", "@type": "WebPage",
+                 "name": title, "description": description,
+                 "url": f"{DOMAIN}/{filename}",
+                 "isPartOf": {"@type": "WebSite", "name": SITE, "url": DOMAIN + "/"}}
+    out = ['<script type="application/ld+json">' + json.dumps(page_data) + '</script>']
+    if faq:
+        faq_data = {"@context": "https://schema.org", "@type": "FAQPage",
+                    "mainEntity": [{"@type": "Question", "name": q,
+                                    "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                   for q, a in faq]}
+        out.append('<script type="application/ld+json">' + json.dumps(faq_data) + '</script>')
+    return "\n    ".join(out)
+
+
+def page(filename, title, description, body, extra_head="", faq=None):
+    schema = json_ld(filename, title, description, faq)
     html = f"""<!doctype html>
 <html lang="en">
   <head>
@@ -114,6 +134,7 @@ def page(filename, title, description, body, extra_head=""):
     <meta property="og:type" content="website" />
     <meta property="og:url" content="{DOMAIN}/{filename}" />
     <meta property="og:image" content="{DOMAIN}/monroe-lake-hero.jpg" />
+    {schema}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -329,6 +350,8 @@ def home_body():
         <div class="quicklinks" aria-label="Popular searches">
           <span>Popular:</span>
           <a href="lakes.html">Lakes</a>
+          <a href="best-fishing-lakes-indiana.html">Best lakes</a>
+          <a href="find-a-spot.html">Find a spot</a>
           <a href="rivers.html">Rivers</a>
           <a href="species.html">Walleye</a>
           <a href="best-rod.html">Best rod</a>
@@ -558,7 +581,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1797,6 +1820,14 @@ PAGES = [
      "title": "Indiana Fishing Lakes: 12 Verified Lakes with Ramps & Species | Hoosier Fishing Directory",
      "blurb": "Twelve verified Indiana fishing lakes &mdash; Monroe, Patoka, Brookville, Geist, Eagle Creek, Wawasee and more &mdash; with species, boat ramps, shore access and places to stay.",
      "keys": "lakes monroe patoka brookville geist eagle creek wawasee"},
+    {"id": "best-lakes", "url": "best-fishing-lakes-indiana.html", "label": "None",
+     "title": "Best Fishing Lakes in Indiana, Ranked: 12 Verified Lakes | Hoosier Fishing Directory",
+     "blurb": "The 12 Indiana fishing lakes this directory has verified, ranked by size, species, access and shore fishing — with a comparison table and answers to the questions anglers actually ask.",
+     "keys": "best lakes indiana ranked monroe patoka brookville walleye crappie"},
+    {"id": "find-a-spot", "url": "find-a-spot.html", "label": "Find a Spot",
+     "title": "Find Your Fishing Spot in Indiana: Filter by Fish, Region & Access | Hoosier Fishing Directory",
+     "blurb": "Find where to fish in Indiana — filter 12 lakes and 9 rivers by species, region, boat or shore access, and nearby city. No account, no map app.",
+     "keys": "find fishing spot near me indianapolis fort wayne south bend walleye crappie shore"},
     {"id": "rivers", "url": "rivers.html", "label": "Rivers & Creeks",
      "title": "Indiana Rivers & Creeks for Fishing: Wabash, White, Tippecanoe & More | Hoosier Fishing Directory",
      "blurb": "Nine verified Indiana rivers and creeks for fishing &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs.",
@@ -1931,6 +1962,253 @@ PAGES = [
      "keys": "contact email"},
 ]
 
+def plan_trip_block():
+    """'Plan your trip' block (Dec 2, 2026, from competitor research: the
+    DNR-link checklist every lake-guide site runs). Same block on all ten
+    deep guides; all four DNR/license links verified live Dec 2, 2026."""
+    return """<h2>Plan your trip</h2>
+<p>Before you go: check the <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fishing-reports" target="_blank" rel="noopener">Indiana DNR fishing reports</a> for the latest conditions, look up the lake on the <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-depth-maps" target="_blank" rel="noopener">DNR depth-map archive</a>, and confirm size and bag limits in the current <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing" target="_blank" rel="noopener">DNR fishing guide</a>. Licenses ($23 resident annual, $60 nonresident) are sold at <a href="https://gooutdoorsin.com/" target="_blank" rel="noopener">gooutdoorsin.com</a>, and stocking history is in the <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fish-stocking" target="_blank" rel="noopener">DNR stocking database</a>.</p>
+<p class="meta">Checked Dec 2, 2026. DNR links were live on that date; reports and stocking change through the season.</p>"""
+
+
+def add_plan_trip(filename):
+    """Inject the Plan Your Trip block into a built deep-guide page, right
+    before its Source line. Runs after page() writes the file; the file is
+    regenerated clean on every build, so this never double-inserts."""
+    p = os.path.join(OUT, filename)
+    html = read(p)
+    marker = '<p class="meta">Source'
+    if marker in html and "Plan your trip" not in html:
+        html = html.replace(marker, plan_trip_block() + "\n" + marker, 1)
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(html)
+        print("plan-trip added to", filename)
+
+
+# --- finder data: 12 lakes + 9 rivers, tags from the verified LAKES/RIVERS ---
+# kind, region (North/Central/South), species tags, access tags, nearby cities.
+FINDER_SPOTS = [
+    ("Monroe Lake", "monroe-lake.html", "Lake", "South",
+     ["bass", "crappie", "walleye", "catfish", "bluegill"], ["boat", "shore"], ["Bloomington"]),
+    ("Patoka Lake", "patoka-lake.html", "Lake", "South",
+     ["bass", "crappie", "walleye", "catfish", "bluegill", "muskie"], ["boat", "shore"], []),
+    ("Brookville Lake", "brookville-lake.html", "Lake", "South",
+     ["walleye", "bass", "catfish", "muskie", "crappie"], ["boat", "shore"], []),
+    ("Lake Wawasee", "wawasee-lake.html", "Lake", "North",
+     ["bass", "pike", "bluegill", "crappie", "perch"], ["boat", "shore"], []),
+    ("Geist Reservoir", "geist-reservoir.html", "Lake", "Central",
+     ["bass", "crappie", "catfish", "bluegill"], ["boat", "shore"], ["Indianapolis"]),
+    ("Eagle Creek Reservoir", "lakes.html", "Lake", "Central",
+     ["crappie", "catfish", "bass", "bluegill"], ["boat", "shore"], ["Indianapolis"]),
+    ("Lake Maxinkuckee", "maxinkuckee-lake.html", "Lake", "North",
+     ["walleye", "bass", "bluegill", "crappie", "perch"], ["boat", "shore"], []),
+    ("Morse Reservoir", "lakes.html", "Lake", "Central",
+     ["bass", "crappie", "catfish", "bluegill", "walleye"], ["boat", "shore"], ["Indianapolis"]),
+    ("Salamonie Lake", "lakes.html", "Lake", "North",
+     ["crappie", "catfish", "walleye", "bass", "bluegill"], ["boat", "shore"], []),
+    ("Mississinewa Lake", "lakes.html", "Lake", "North",
+     ["crappie", "bluegill", "bass", "catfish", "walleye"], ["boat", "shore"], []),
+    ("Lake Lemon", "lakes.html", "Lake", "South",
+     ["bass", "bluegill", "crappie", "catfish"], ["boat", "shore"], ["Bloomington"]),
+    ("Hardy Lake", "lakes.html", "Lake", "South",
+     ["bass", "crappie", "bluegill", "muskie"], ["boat", "shore"], []),
+    ("Wabash River", "wabash-river.html", "River", "South",
+     ["catfish", "bass", "walleye"], ["boat", "shore"], ["Lafayette"]),
+    ("White River, East Fork", "white-river.html", "River", "South",
+     ["bass", "catfish", "walleye"], ["boat", "shore", "wade"], []),
+    ("White River, West Fork", "white-river.html", "River", "Central",
+     ["bass", "catfish"], ["boat", "shore", "wade"], ["Indianapolis"]),
+    ("Tippecanoe River", "tippecanoe-river.html", "River", "Central",
+     ["bass", "walleye", "catfish"], ["boat", "shore", "wade"], ["Lafayette"]),
+    ("St. Joseph River", "st-joseph-river.html", "River", "North",
+     ["trout", "bass", "walleye", "pike", "muskie"], ["boat", "shore", "wade"], ["South Bend"]),
+    ("Maumee River", "rivers.html", "River", "North",
+     ["walleye", "bass", "catfish"], ["boat", "shore"], ["Fort Wayne"]),
+    ("Sugar Creek", "rivers.html", "River", "Central",
+     ["bass", "catfish"], ["shore", "wade"], ["Lafayette"]),
+    ("Blue River", "rivers.html", "River", "South",
+     ["bass", "catfish"], ["shore", "wade"], []),
+    ("Eel River (northern)", "rivers.html", "River", "North",
+     ["bass", "catfish", "pike"], ["boat", "shore", "wade"], ["Fort Wayne"]),
+]
+
+
+def find_spot_body():
+    spots_json = json.dumps([
+        {"name": n, "url": u, "kind": k, "region": r, "species": s,
+         "access": a, "near": c}
+        for n, u, k, r, s, a, c in FINDER_SPOTS])
+    return f"""<section class="page active">
+        <div class="crumb">Where to fish</div>
+        <h1 class="pagetitle">Find your fishing spot in Indiana</h1>
+        <p class="lede">Pick a fish, a part of the state, or a city &mdash; the list below filters to the lakes and rivers in this directory that match. All 21 waters are verified against Indiana DNR surveys or property pages. No account, no map app, no sign-up: just the answer.</p>
+        <style>
+          .fbtn {{ display:inline-block; padding:8px 12px; margin:0 6px 6px 0; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink); font-weight:700; font-size:.9rem; cursor:pointer; }}
+          .fbtn.on {{ background:var(--navy); color:#f3efe3; border-color:var(--navy); }}
+          .fgroup {{ margin-bottom:14px; }}
+          .fgroup b {{ display:block; margin-bottom:6px; }}
+          .fcard {{ border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; background:var(--surface); }}
+          .fcard h3 {{ margin:0 0 4px; font-size:1.05rem; }}
+          .fcard p {{ margin:0 0 4px; font-size:.92rem; }}
+        </style>
+        <div class="fgroup"><b>What do you want to catch?</b>
+          <button class="fbtn on" data-group="species" data-value="all">Any fish</button>
+          <button class="fbtn" data-group="species" data-value="bass">Bass</button>
+          <button class="fbtn" data-group="species" data-value="crappie">Crappie</button>
+          <button class="fbtn" data-group="species" data-value="walleye">Walleye</button>
+          <button class="fbtn" data-group="species" data-value="catfish">Catfish</button>
+          <button class="fbtn" data-group="species" data-value="bluegill">Bluegill</button>
+          <button class="fbtn" data-group="species" data-value="muskie">Muskie</button>
+          <button class="fbtn" data-group="species" data-value="pike">Pike</button>
+          <button class="fbtn" data-group="species" data-value="trout">Trout &amp; steelhead</button>
+          <button class="fbtn" data-group="species" data-value="perch">Perch</button>
+        </div>
+        <div class="fgroup"><b>Which part of Indiana?</b>
+          <button class="fbtn on" data-group="region" data-value="all">Anywhere</button>
+          <button class="fbtn" data-group="region" data-value="North">North</button>
+          <button class="fbtn" data-group="region" data-value="Central">Central</button>
+          <button class="fbtn" data-group="region" data-value="South">South</button>
+        </div>
+        <div class="fgroup"><b>How are you fishing?</b>
+          <button class="fbtn on" data-group="access" data-value="all">Any way</button>
+          <button class="fbtn" data-group="access" data-value="boat">Boat ramp</button>
+          <button class="fbtn" data-group="access" data-value="shore">From shore</button>
+          <button class="fbtn" data-group="access" data-value="wade">Wading</button>
+        </div>
+        <div class="fgroup"><b>Near a city?</b>
+          <button class="fbtn on" data-group="near" data-value="all">Anywhere</button>
+          <button class="fbtn" data-group="near" data-value="Indianapolis">Indianapolis</button>
+          <button class="fbtn" data-group="near" data-value="Fort Wayne">Fort Wayne</button>
+          <button class="fbtn" data-group="near" data-value="South Bend">South Bend</button>
+          <button class="fbtn" data-group="near" data-value="Bloomington">Bloomington</button>
+          <button class="fbtn" data-group="near" data-value="Lafayette">Lafayette</button>
+        </div>
+        <p id="fcount"></p>
+        <div id="flist"></div>
+        <script>
+          var SPOTS = {spots_json};
+          var F = {{species: "all", region: "all", access: "all", near: "all"}};
+          var LABELS = {{bass: "Bass", crappie: "Crappie", walleye: "Walleye", catfish: "Catfish", bluegill: "Bluegill", muskie: "Muskie", pike: "Pike", trout: "Trout & steelhead", perch: "Perch"}};
+          function render() {{
+            var out = SPOTS.filter(function (s) {{
+              return (F.species === "all" || s.species.indexOf(F.species) !== -1)
+                && (F.region === "all" || s.region === F.region)
+                && (F.access === "all" || s.access.indexOf(F.access) !== -1)
+                && (F.near === "all" || s.near.indexOf(F.near) !== -1);
+            }});
+            document.getElementById("fcount").innerHTML = "<strong>" + out.length + " of " + SPOTS.length + " waters match.</strong>";
+            document.getElementById("flist").innerHTML = out.map(function (s) {{
+              return '<article class="fcard"><h3><a href="' + s.url + '">' + s.name + '</a></h3>'
+                + '<p class="meta">' + s.kind + ' &middot; ' + s.region + ' Indiana</p>'
+                + '<p><strong>Fish:</strong> ' + s.species.map(function (t) {{ return LABELS[t] || t; }}).join(", ") + '.</p>'
+                + '<p><strong>Access:</strong> ' + s.access.join(", ") + '.</p></article>';
+            }}).join("") || "<p>No waters match that combination &mdash; try widening one filter.</p>";
+          }}
+          document.querySelectorAll(".fbtn").forEach(function (b) {{
+            b.addEventListener("click", function () {{
+              var g = b.getAttribute("data-group");
+              F[g] = b.getAttribute("data-value");
+              document.querySelectorAll('.fbtn[data-group="' + g + '"]').forEach(function (x) {{ x.classList.remove("on"); }});
+              b.classList.add("on");
+              render();
+            }});
+          }});
+          render();
+        </script>
+        <h2>How the filters work</h2>
+        <p>Species tags come from the DNR surveys and property pages behind each listing &mdash; if a lake is tagged walleye, walleye are stocked or surveyed there, not just rumored. Region is by county: north is roughly the top third of the state, central the middle, south the bottom. &ldquo;Near a city&rdquo; means within about a 30-minute drive. Waters without their own deep guide link to the lakes or rivers hub, where their full card lives.</p>
+        <p class="golinks">Or browse them all: <a href="lakes.html">All 12 lakes</a> &middot; <a href="rivers.html">All 9 rivers &amp; creeks</a> &middot; <a href="best-fishing-lakes-indiana.html">Best lakes, ranked</a> &middot; <a href="species.html">Fish species &amp; limits</a></p>
+      </section>"""
+
+
+BEST_LAKES_FAQ = [
+    ("What is the best fishing lake in Indiana?",
+     "Monroe Lake. At 10,750 acres it is Indiana's largest inland lake, with the most species and the most boat ramps, plus the Paynetown causeway for spring crappie from the bank. But the best lake depends on what you want to catch: Brookville for walleye, Eagle Creek for crappie near Indianapolis, Wawasee for northern pike."),
+    ("What is the best lake in Indiana for crappie?",
+     "Monroe Lake in spring at the Paynetown causeway, Eagle Creek Reservoir (one of the state's best white crappie lakes), and Salamonie Lake, where white crappie bite well year-round, including through the ice."),
+    ("What is the best fishing lake near Indianapolis?",
+     "Geist Reservoir and Eagle Creek Reservoir are both in the Indianapolis area, and Morse Reservoir is about 20 miles north near Noblesville. All three have boat ramps and shore access."),
+    ("Which Indiana lake is best for fishing from shore, without a boat?",
+     "Monroe Lake. The Paynetown causeway in spring is one of the few places in Indiana where bank fishing is genuinely as good as fishing from a boat. Eagle Creek Reservoir also has a fishing pier and extensive bank access inside Eagle Creek Park."),
+    ("Do I need a license or permit to fish an Indiana lake?",
+     "Yes, an Indiana fishing license: $23 a year for residents, $60 for nonresidents, $10 for a one-day resident license. Some lakes also require a state lake permit ($25 annual / $5 daily). Buy a license at gooutdoorsin.com and confirm limits in the current DNR Fishing Regulation Guide."),
+]
+
+
+def best_lakes_body():
+    ranks = [
+        (1, "Monroe Lake", "monroe-lake.html", "10,750 acres", "9–11 ramps",
+         "Everything — and the best first trip",
+         "Indiana's largest inland lake, with the most species (crappie, bass, catfish, walleye, hybrid stripers) and the most ramps. The Paynetown causeway is the state's best spring bank fishing for crappie."),
+        (2, "Patoka Lake", "patoka-lake.html", "8,800 acres", "10 concrete + 1",
+         "Big-water bass and multi-species days",
+         "Indiana's second-largest reservoir, near French Lick. Bass, crappie and catfish, with walleye, hybrid and striped bass stocked every year. Note the lake-specific 15-inch minimum on largemouth bass."),
+        (3, "Brookville Lake", "brookville-lake.html", "5,260 acres", "~10 ramps",
+         "Walleye — and muskie",
+         "Indiana's premier walleye lake, up to 82 feet deep. Muskie have been stocked since 1974 (past state records over 30 lb came from here), and the tailwater below the dam is a trout fishery."),
+        (4, "Lake Wawasee", "wawasee-lake.html", "3,410 acres", "1 ramp",
+         "Northern pike in a natural lake",
+         "Indiana's largest natural lake, near Syracuse. Largemouth bass, northern pike, bluegill, redear and yellow perch. One DNR ramp, no launch fee; most shoreline is private, so fish the public access site."),
+        (5, "Geist Reservoir", "geist-reservoir.html", "1,890 acres", "3 ramps",
+         "Fishing close to Indianapolis",
+         "In Fishers / northeast Indianapolis. Largemouth bass, crappie, bluegill, channel catfish and white bass, with a marina, a waterfront park and a ramp. Open horsepower, with idle zones at the causeway and bridges."),
+        (6, "Eagle Creek Reservoir", "lakes.html", "1,350 acres", "1 ramp + car-top",
+         "Crappie near Indianapolis — and bank fishing",
+         "One of the state's best white crappie lakes, inside Eagle Creek Park in Indianapolis. Channel catfish, bass and bluegill too. A fishing pier plus extensive bank access; 10 hp limit."),
+        (7, "Lake Maxinkuckee", "maxinkuckee-lake.html", "1,910 acres", "1 ramp",
+         "Walleye in a natural lake",
+         "Near Culver, up to 86 feet deep. Walleye (18,540 fingerlings stocked in October 2026), bass, bluegill, crappie and perch. One DNR ramp with a fishing pier, courtesy dock and restrooms; no fee."),
+        (8, "Salamonie Lake", "lakes.html", "2,855 acres", "5 ramps",
+         "Crappie year-round — and ice fishing",
+         "White crappie are excellent here all year, including through the ice from late December to late February. Channel catfish, walleye stocked annually, white bass, bass, bluegill and redear."),
+        (9, "Mississinewa Lake", "lakes.html", "3,180 acres", "4 SRAs",
+         "Crappie numbers and spring tailwater walleye",
+         "White crappie are the most abundant fish here (to 13.4 inches), plus bluegill, bass and channel catfish; walleye and saugeye are stocked. The tailwater below the dam is strong for spring walleye and saugeye."),
+        (10, "Morse Reservoir", "lakes.html", "1,500 acres", "Marina + parks",
+         "A big multi-species lake near Indianapolis",
+         "About 20 miles north of Indianapolis, near Noblesville, with ~35 miles of shoreline. Bass, crappie, bluegill, catfish, hybrid stripers, walleye and white bass. Marina, park and beach access."),
+        (11, "Lake Lemon", "lakes.html", "1,650 acres", "2 ramps",
+         "A quieter lake near Bloomington",
+         "About 10 miles northeast of Bloomington, averaging 10 feet deep. Largemouth and yellow bass, bluegill, crappie and channel and flathead catfish. A launch permit is required at each ramp."),
+        (12, "Hardy Lake", "lakes.html", "741 acres", "4 ramps",
+         "Redear and a small-lake day",
+         "The smallest state-managed reservoir, near Scottsburg. Largemouth bass, black crappie, bluegill and redear (which grow best here); hybrid and striped bass stocked annually, plus tiger muskie. Note the 9-inch minimum on crappie."),
+    ]
+    tiers = [(1, 5, "The top 5"), (6, 10, "Also excellent"), (11, 12, "Smaller, but worth it")]
+    parts = []
+    for lo, hi, label in tiers:
+        parts.append(f"<h2>{label}</h2>")
+        for rank, name, url, acres, ramps, best, text in ranks:
+            if lo <= rank <= hi:
+                parts.append(f"""<article class="card">
+          <h3>{rank}. <a href="{url}">{name}</a></h3>
+          <p class="meta">{acres} &middot; {ramps}</p>
+          <p><strong>Best for:</strong> {best}.</p>
+          <p>{text}</p>
+        </article>""")
+    rows = "".join(
+        f"<tr><td>{rank}</td><td><a href=\"{url}\">{name}</a></td><td>{acres}</td>"
+        f"<td>{best}</td><td>{ramps}</td></tr>"
+        for rank, name, url, acres, ramps, best, _ in ranks)
+    faqs = "".join(
+        f"<h3>{q}</h3><p>{a}</p>" for q, a in BEST_LAKES_FAQ)
+    return f"""<section class="page active">
+        <div class="crumb">Where to fish</div>
+        <h1 class="pagetitle">Best fishing lakes in Indiana, ranked</h1>
+        <p class="lede">The 12 lakes this directory has verified against Indiana DNR surveys and property pages &mdash; ranked by size, species, access and shore fishing, not by rumor. This is not every lake in Indiana; it is every lake we have checked well enough to stand behind. Rankings are ours, the facts are the DNR's.</p>
+        <h2>At a glance</h2>
+        <table class="costs">
+        <thead><tr><th>#</th><th>Lake</th><th>Size</th><th>Best for</th><th>Ramps</th></tr></thead>
+        <tbody>{rows}</tbody>
+        </table>
+        {''.join(parts)}
+        <h2>Questions anglers actually ask</h2>
+        {faqs}
+        <p class="golinks">Find your own match: <a href="find-a-spot.html">Find a fishing spot</a> &middot; <a href="lakes.html">All 12 lakes</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="seasonal-species-calendar.html">What bites when</a></p>
+        <p class="meta">Rankings checked Dec 2, 2026. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
+      </section>"""
+
+
 def main():
     home = home_body()
     page("index.html", PAGES[0]["title"], PAGES[0]["blurb"], home)
@@ -1949,6 +2227,14 @@ def main():
          "Indiana Rivers & Creeks for Fishing: Wabash, White, Tippecanoe & More | Hoosier Fishing Directory",
          "Nine verified Indiana rivers and creeks for fishing &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs.",
          rivers_body())
+    page("best-fishing-lakes-indiana.html",
+         "Best Fishing Lakes in Indiana, Ranked: 12 Verified Lakes | Hoosier Fishing Directory",
+         "The 12 Indiana fishing lakes this directory has verified, ranked by size, species, access and shore fishing — with a comparison table and answers to the questions anglers actually ask.",
+         best_lakes_body(), faq=BEST_LAKES_FAQ)
+    page("find-a-spot.html",
+         "Find Your Fishing Spot in Indiana: Filter by Fish, Region & Access | Hoosier Fishing Directory",
+         "Find where to fish in Indiana — filter 12 lakes and 9 rivers by species, region, boat or shore access, and nearby city. No account, no map app.",
+         find_spot_body())
     page("species.html",
          "Indiana Fish Species: Bass, Crappie, Walleye, Catfish, Muskie & More | Hoosier Fishing Directory",
          "Ten Indiana fish species &mdash; where they live, when they bite, how to catch them, and the size and bag limits.",
@@ -2079,6 +2365,12 @@ def main():
                  a["title"] + " | Hoosier Fishing Directory",
                  a["blurb"], article_body(a))
 
+    for g in ["monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
+              "wawasee-lake.html", "maxinkuckee-lake.html", "geist-reservoir.html",
+              "wabash-river.html", "tippecanoe-river.html", "white-river.html",
+              "st-joseph-river.html"]:
+        add_plan_trip(g)
+
     urls = [p["url"] for p in PAGES]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -2107,7 +2399,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (35, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026)
+## Pages (37, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: St. Joseph River (rotated Dec 2, 2026 — was Lake Wawasee)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -2224,6 +2516,8 @@ then request indexing 1-2 pages/day in this order:
 33. `/geist-reservoir.html` (new Dec 2, 2026)
 34. `/white-river.html` (new Dec 2, 2026)
 35. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
+36. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
+37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

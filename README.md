@@ -9,7 +9,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (35, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026)
+## Pages (37, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: St. Joseph River (rotated Dec 2, 2026 — was Lake Wawasee)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -126,6 +126,8 @@ then request indexing 1-2 pages/day in this order:
 33. `/geist-reservoir.html` (new Dec 2, 2026)
 34. `/white-river.html` (new Dec 2, 2026)
 35. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
+36. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
+37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
