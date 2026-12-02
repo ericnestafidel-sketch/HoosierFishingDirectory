@@ -818,53 +818,78 @@ SPECIES = [
     dict(name="Largemouth bass", where="Monroe, Patoka, Geist, Morse, Wawasee, Maxinkuckee, Hardy, Lake Lemon",
          when="Best in spring and fall, around weed edges, laydowns and docks.",
          how="Texas-rigged soft plastics, jigs, topwater at dawn, crankbaits along riprap.",
-         limit="5/day combined black bass, 14-inch minimum on lakes. Rivers: slot &mdash; no 12&ndash;15 in fish kept, max 2 over 15 in. Patoka Lake: 15-inch minimum."),
+         limit="5/day combined black bass, 14-inch minimum on lakes. Rivers: slot &mdash; no 12&ndash;15 in fish kept, max 2 over 15 in. Patoka Lake: 15-inch minimum.",
+         baits=[("Gary Yamamoto Senko", "B00144FPPG", "Texas- or wacky-rigged around weed edges and laydowns"),
+                ("YUM Dinger 5-inch", "B086TNYTF3", "the same stick-worm job for less"),
+                ("Strike King KVD 1.5 Squarebill", "B00N4ODA4M", "deflects off riprap and timber")]),
     dict(name="Smallmouth bass", where="Sugar Creek, Tippecanoe River, White River (both forks), Blue River, Eel River, St. Joseph River, Maumee River; lakes Monroe, Brookville, Wawasee, Maxinkuckee",
          when="Best in spring and fall; September&ndash;October is peak on the Tippecanoe.",
          how="Small jigs, tube baits, crankbaits and topwater in current; wade the riffles and fish the seams.",
-         limit="Same combined black-bass limit as largemouth: 5/day, 14-inch minimum on lakes."),
+         limit="Same combined black-bass limit as largemouth: 5/day, 14-inch minimum on lakes.",
+         baits=[("Strike King KVD 1.5 Squarebill", "B00N4ODA4M", "a small crankbait that deflects off rock in current"),
+                ("Gary Yamamoto Senko", "B00144FPPG", "wacky-rigged in clear river pools")]),
     dict(name="Crappie", where="Salamonie (the best in the state), Mississinewa, Monroe, Eagle Creek, Patoka, Hardy",
          when="Best during the spring spawn in shallow brush; winter ice fishing at Salamonie from late December to late February.",
          how="Small jigs under a bobber, minnows, spider-rigging from a boat over brush piles.",
-         limit="25/day, no size limit statewide; 9-inch minimum at Dogwood and Hardy lakes only."),
+         limit="25/day, no size limit statewide; 9-inch minimum at Dogwood and Hardy lakes only.",
+         baits=[("Lanmoon crappie jig heads", "B0CDWDV44K", "pair with a small soft-plastic body under a bobber"),
+                ("PLUSINNO 137-piece lure kit", "B0CT25MCP5", "its small jigs and spoons cover brush piles")]),
     dict(name="Bluegill", where="Statewide &mdash; Monroe, Patoka, Wawasee, Hardy (redear grow best there)",
          when="Best from the late-spring spawn through summer.",
          how="Worms and crickets under a bobber; tiny jigs and flies. The perfect first fish for kids.",
-         limit="No statewide bag limit; no size limit (some lakes excepted)."),
+         limit="No statewide bag limit; no size limit (some lakes excepted).",
+         baits=[("Lanmoon crappie jig heads", "B0CDWDV44K", "tiny jigs under a bobber"),
+                ("PLUSINNO 137-piece lure kit", "B0CT25MCP5", "small spinners and jigs sized for panfish mouths")]),
     dict(name="Channel catfish", where="Wabash River, White River, Monroe, Patoka, Mississinewa, Salamonie, Eagle Creek, Lake Lemon",
          when="Best on summer nights.",
          how="Cut bait, chicken liver and stinkbaits on the bottom near deep holes and dam tailwaters.",
-         limit="Lakes: 10/day combined channel/blue/flathead, no minimum. Rivers: no limit, 13-inch minimum. Trophy rule both: max 1 blue 35 in+, 1 flathead 35 in+, 1 channel 28 in+."),
+         limit="Lakes: 10/day combined channel/blue/flathead, no minimum. Rivers: no limit, 13-inch minimum. Trophy rule both: max 1 blue 35 in+, 1 flathead 35 in+, 1 channel 28 in+.",
+         baits=[("Circle hooks, 5/0 to 10/0", "B0CPFNL4QC", "cut bait or chicken liver on a 5/0 on the bottom near deep holes — the hook sets itself")]),
     dict(name="Flathead catfish", where="Wabash River (Davis Ferry), East Fork White River from Brownstown to Shoals (20&ndash;40+ lb fish, Williams Dam), Monroe, Patoka",
          when="Best on summer nights.",
          how="Live bait &mdash; bluegill or shad &mdash; fished tight to logjams and deep holes.",
-         limit="Same as channel catfish: lakes 10/day combined, rivers no limit with a 13-inch minimum, trophy rule applies."),
+         limit="Same as channel catfish: lakes 10/day combined, rivers no limit with a 13-inch minimum, trophy rule applies.",
+         baits=[("Circle hooks, 5/0 to 10/0", "B0CPFNL4QC", "live bluegill or shad on a big 8/0, tight to logjams and deep holes")]),
     dict(name="Walleye", where="Brookville (the premier fishery), Mississinewa, Maumee River (Hosey Dam), Tippecanoe tailwaters, Salamonie tailwater, Wawasee, Maxinkuckee, Monroe & Patoka (stocked)",
          when="Best in spring (April&ndash;May) and fall (September&ndash;October); the Maumee run peaks March&ndash;April.",
          how="Jigs tipped with minnows, blade baits, and trolling crankbaits along drop-offs and dam tailwaters.",
-         limit="6/day combined walleye/sauger/saugeye; 14-inch minimum south of SR 26, 16-inch minimum north. Sauger/saugeye: no statewide size limit."),
+         limit="6/day combined walleye/sauger/saugeye; 14-inch minimum south of SR 26, 16-inch minimum north. Sauger/saugeye: no statewide size limit.",
+         baits=[("PLUSINNO 137-piece lure kit", "B0CT25MCP5", "its jigs tipped with a minnow are the standard river presentation")]),
     dict(name="Muskie", where="Brookville (stocked since 1974; past state records over 30 lb), Patoka (periodic stocking), Webster Lake; Eagle Creek stocking suspended 2019",
          when="Best in fall.",
          how="Big bucktails, jerkbaits and topwater; figure-eight at the boat. Bring a big net and long pliers.",
-         limit="1/day, 36-inch minimum (44 inches at Backwater, Kiser and Webster lakes)."),
+         limit="1/day, 36-inch minimum (44 inches at Backwater, Kiser and Webster lakes).",
+         baits=[("Mepps Musky Killer bucktail", None, "the standard big bucktail, plus jerkbaits and topwater — figure-eight at the boat")]),
     dict(name="Stocked trout (inland)", where="Brookville tailwater (rainbow and trophy brown trout below the dam) and many DNR-stocked lakes and ponds statewide",
          when="Inland streams: open 6 a.m. on the last Saturday in April through December 31; catch-and-release January 1 to April 14.",
          how="Small spinners, spoons, and flies; light line in clear tailwater.",
-         limit="5/day, 7-inch minimum (verify in the current guide); Brookville brown trout 18-inch minimum, max 1 brown in the bag."),
+         limit="5/day, 7-inch minimum (verify in the current guide); Brookville brown trout 18-inch minimum, max 1 brown in the bag.",
+         baits=[("Mepps Aglia Plain Treble, 1/6 oz, copper", "B0000AUWQT", "a small inline spinner for clear tailwater")]),
     dict(name="Steelhead", where="St. Joseph River, Trail Creek (Michigan City), East Branch Little Calumet River, Salt Creek",
          when="Skamania summer-run July 1 to March 31; Michigan-strain winter-run October 15 to April 15 &mdash; nearly a 12-month fishery.",
          how="Spawn sacs, spinners and flies in the tributaries; single hook and artificial lure only in the special-regulation stretches.",
-         limit="Trout & salmon aggregate 5/day, max 3 lake trout, 14-inch minimum; a trout/salmon stamp is required. Special tributary rules apply &mdash; no spears, gigs, gaffs, bowfishing or snag hooks; fish must be hooked in the mouth."),
+         limit="Trout & salmon aggregate 5/day, max 3 lake trout, 14-inch minimum; a trout/salmon stamp is required. Special tributary rules apply &mdash; no spears, gigs, gaffs, bowfishing or snag hooks; fish must be hooked in the mouth.",
+         baits=[("Mepps Aglia Size 5", "B000AL37JY", "a big inline spinner for tributary runs")]),
 ]
 
 def species_body():
     cards = ""
     for S in SPECIES:
+        bait = ""
+        if S.get("baits"):
+            parts = []
+            for label, asin, why in S["baits"]:
+                if asin:
+                    parts.append(f'<a href="{amz(asin)}" target="_blank" rel="noopener sponsored">{label}</a> &mdash; {why}')
+                else:
+                    parts.append(f'{label} &mdash; {why}')
+            bait = f'<p><strong>Best bait &amp; lures:</strong> {"; ".join(parts)}.</p>'
         cards += f"""<article class="card">
           <h3>{S["name"]}</h3>
           <p><strong>Where:</strong> {S["where"]}.</p>
           <p><strong>When:</strong> {S["when"]}</p>
           <p><strong>How:</strong> {S["how"]}</p>
+          {bait}
           <p><strong>Limit:</strong> {S["limit"]}</p>
         </article>
 """
