@@ -3,19 +3,24 @@
 Page: Hoosier Fishing Directory — https://www.facebook.com/profile.php?id=61596753075732 (Page ID 1495343976986623).
 All joins/posts are AS THE PAGE, never as Eric. Group posting rule: at most ONE original post per group per 15 days, only where the group's rules allow links. Replies to people's questions have no cadence limit.
 
-## Status — Dec 1, 2026
-Facebook temporarily blocked the new Page from joining any group ("You Can't Use This Feature Right Now" — rate limit on speed/quantity; no end time given; still blocked after a 5-minute wait). Same young-Page block as the cover-photo upload. **Retry joins Dec 2, 2026 or later, one at a time** — do not spam attempts, it can extend the limit. "Groups you've joined" verified empty Dec 1.
+## Status — Dec 2, 2026 (daily growth run — all 5 joins retried, NO throttle)
+Facebook's Dec 1 block is gone. All five groups joined or pending as the Page; no posts made in any group on joining.
 
-## Groups to join (researched Dec 1 — rules checked, none bar a directory Page)
+## Groups joined (Dec 2, 2026)
 | Group | URL / ID | Size | Type | Status |
 |---|---|---|---|---|
-| Indiana Catfishing | https://www.facebook.com/groups/541600549278734/ (541600549278734) | 40.1K, ~8 posts/day | Public | Join blocked Dec 1 — retry Dec 2 |
-| Indiana crappie fishing | https://www.facebook.com/groups/143031229699953/ (143031229699953) | 45.2K, 2 new posts Dec 1 | Public | Join blocked Dec 1 — retry Dec 2 |
-| Indiana Bass Fishing | https://www.facebook.com/groups/567727124136428/ (567727124136428) | 14K | Private | Not attempted — retry Dec 2 (pending admin approval expected) |
-| Indiana Fishing - Creek, River & Lake Reports | https://www.facebook.com/groups/1148223282567185/ (1148223282567185) | 10K | Public | Not attempted — retry Dec 2 |
-| Fishing Northeast Indiana | https://www.facebook.com/groups/533605530622028/ (533605530622028) | 1.5K | Public | Not attempted — retry Dec 2 |
+| Indiana Catfishing | https://www.facebook.com/groups/541600549278734/ (541600549278734) | 40.1K, ~8 posts/day | Public | JOINED Dec 2 |
+| Indiana crappie fishing | https://www.facebook.com/groups/143031229699953/ (143031229699953) | 45.2K, 2 new posts Dec 1 | Public | JOINED Dec 2; participation request pending admin approval (answered "Crappie", "Indiana") |
+| Indiana Bass Fishing | https://www.facebook.com/groups/567727124136428/ (567727124136428) | 14K | Private | JOIN REQUEST PENDING admin approval; membership questions answered as the Page |
+| Indiana Fishing - Creek, River & Lake Reports | https://www.facebook.com/groups/1148223282567185/ (1148223282567185) | 10K | Public | JOINED Dec 2; participation request pending admin approval (agreed to rules) |
+| Fishing Northeast Indiana | https://www.facebook.com/groups/533605530622028/ (533605530622028) | 1.5K | Public | JOINED Dec 2 |
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
+
+## Comments/questions checked Dec 2, 2026
+- Page's only post (Dec 1 Christmas gifts): no comments.
+- Only genuine recent question: Marlena Pierce's Nov 30 comment in Indiana Catfishing — "Is it safe to eat catfish out of the White River?" — already answered by members Dec 1 (Tommy Lowe, Tom Heck, Thor Bailey); no reply sent. The White River guide already carries the Marion County consumption-advisory line.
+- Not answered (not directory questions): a jig-count guessing game in the crappie group; an appreciative comment on a Dec 1 smallmouth post in Creek, River & Lake Reports; a Nov 25 sale post in Northeast Indiana; Bass Fishing highlights 3–7 months old, already answered.
 
 ## Alternates (not attempted Dec 1 — possible later)
 Indiana Fly Fishing (Private, 4.7K), Indiana River Fishing (Private, 8.2K), indiana hoosier fishing (Private, 4.7K), Indiana Kayak Anglers (Public, 6.2K), Indiana Fishing Tournaments (Public, 5.6K), Northern Indiana Fishing Buddies (Public, 679).

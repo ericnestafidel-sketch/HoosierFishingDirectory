@@ -33,8 +33,11 @@ The site's about.html should carry the same first-line phrasing as the Page Abou
 - Page ID: 1495343976986623
 - Verified live: Bio/Intro exactly the first line above; category Sports & recreation + Fishing Spot secondary; website + email set; 4 services saved; Reviews ON (0 reviews); search-engine linking ON; 0 followers.
 - The 255-char Bio is the ONLY About text field — no longer description field exists, so the full 150–300 word About cannot go on the Page. Keywords must live in POSTS (front-load "Indiana fishing" in every post's first line).
+
+## Page status — Dec 2, 2026 (daily growth run)
+
+- Groups JOINED as the Page Dec 2 (no throttle): Indiana Catfishing (joined), Indiana crappie fishing (joined; participation request pending admin approval), Indiana Bass Fishing (join request pending admin approval; membership questions answered as the Page), Indiana Fishing - Creek, River & Lake Reports (joined; participation request pending admin approval), Fishing Northeast Indiana (joined). No original posts made in any group. Page's only post (Dec 1 Christmas gifts) has no comments; no unanswered member questions needed a reply — the one genuine question (White River catfish safety, Nov 30) was already answered by members Dec 1.
 - STILL OPEN:
-  - Username NOT claimed — Facebook: "You're currently unable to choose a username" (young-Page eligibility, same as baseball). Retry weekly on MONDAYS only.
-  - Cover/profile photo NOT set — Facebook temp-blocked photo uploads during creation ("going too fast"). Retry the Monroe Lake hero (monroe-lake-hero.jpg) as COVER photo once the block has lifted (wait at least a day; if blocked again, stop and report). Profile picture stays default grey "H" until a real logo exists — do not invent a logo.
-  - Groups NOT joined yet — join Indiana fishing groups as the Page.
+  - Username NOT claimed — retry Dec 2 FAILED with the same "You're currently unable to choose a username." Retries back to MONDAYS only (next: Mon Dec 7, 2026).
+  - Cover photo NOT set — Dec 2 retry did NOT hit the Dec 1 temp-block, but the upload failed for a tooling reason: the browser found no cover-specific file input and the file got routed to Facebook's Reel creator ("Video upload failed" — a JPG is not a video). Two attempts, both mis-routed; drafts closed without posting. Needs a human file-picker upload (Eric, or a different browser route) — do not keep retrying the same way. Profile picture stays default grey "H" until a real logo exists — do not invent a logo.
 - Caution: Facebook's Settings pages repeatedly default to a different directory Page (Hoosier Diamond / Small-Town Weekends) on reload — always verify the acting profile (heading + avatar) before every change.
