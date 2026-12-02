@@ -31,6 +31,15 @@ originals were full-resolution Commons uploads.
 - **sugar-creek-turkey-run.jpg** (1920x1280, 373 KB) — Sugar Creek in Turkey Run State Park, Indiana
   - Photographer: Daniel Schwen — License: CC BY-SA 4.0
   - Commons: https://commons.wikimedia.org/wiki/File:Sugar_Creek_Turkey_Run_SP,_IN_1.jpg
+- **lake-maxinkuckee.jpg** (1920x730, 299 KB) — Lake Maxinkuckee public access site, Culver
+  - Photographer: Chris Light — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Public_Access_(Lake_Max)_panoarama.jpg
+- **geist-reservoir.jpg** (1920x1280, 690 KB) — Aerial of Geist Reservoir and Fishers, Indiana
+  - Photographer: Carol M. Highsmith — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Aerial_view_of_Geist_Reservoir_and_surrounding_housing_developments_in_Indianapolis_suburb_of_Fishers,_Indiana.jpg
+- **white-river.jpg** (1920x1440, 383 KB) — White River West Fork in Indianapolis
+  - Photographer: IndyTaylor — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:White_River_West_Fork_Indianapolis.jpg
 
 ## Fishing scene
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
@@ -38,5 +47,5 @@ originals were full-resolution Commons uploads.
   - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg
 
 ## Targets with no real photo found
-- None — all 9 targets (hero + 8) found on Wikimedia Commons. No substitutions made.
+- None — all 12 targets (hero + 11) found on Wikimedia Commons. No substitutions made.
   - Note: the first Brookville candidate (Brookville-indiana-from-above.jpg, aerial of the town of Brookville) was NOT used — it shows the town, not clearly the lake. Replaced with the Brookville Lake Dam photo above.

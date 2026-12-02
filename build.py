@@ -11,7 +11,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-01"
+TODAY = "2026-12-02"
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -69,6 +69,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
+         "maxinkuckee-lake.html", "geist-reservoir.html", "white-river.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -464,7 +465,7 @@ LAKES = [
          access="Geist Marina (Olio Rd), Geist Waterfront Park, and the Fall Creek Rd ramp.",
          shore="The 96th St causeway riprap and the dam area are the best bank spots.",
          note="Owned by Citizens Energy Group. Open horsepower, with idle zones at the Olio Rd causeway, Fall Creek Rd bridge, Devil's Elbow, the Sailing Club harbor, Cocktail Cove, and within 300 ft of the spillway.",
-         img=None, credit=None,
+         img="geist-reservoir.jpg", credit="Aerial of Geist Reservoir and Fishers &mdash; Carol M. Highsmith, public domain, via Wikimedia Commons.",
          src="https://www.in.gov/nrc/files/Item_8_NRC_July_2024.pdf"),
     dict(name="Eagle Creek Reservoir", area="Marion County, Indianapolis (Eagle Creek Park)",
          acres="1,350 acres, up to 45 ft deep",
@@ -488,7 +489,7 @@ LAKES = [
          access="One DNR-mapped ramp &mdash; the Tri-County Fish & Wildlife Area ramp, concrete with a fishing pier, courtesy dock and restrooms; no fee.",
          shore="The fishing pier at the ramp; most of the rest of the shoreline is private.",
          note="Walleye were stocked in October 2026 (18,540 fingerlings). Natural lake, no permit required.",
-         img=None, credit=None,
+         img="lake-maxinkuckee.jpg", credit="Lake Maxinkuckee public access site &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.",
          src="https://statefishingspots.com/indiana/lakes/lake-maxinkuckee/"),
     dict(name="Morse Reservoir", area="Hamilton County, near Cicero and Noblesville, ~20 mi N of Indianapolis",
          acres="1,500 acres, ~35 mi of shoreline",
@@ -556,7 +557,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -741,7 +742,7 @@ RIVERS = [
          species="Smallmouth bass (12&ndash;16 in average, to 4 lb), channel & flathead catfish",
          access="Broad Ripple and downtown Indianapolis (White River Greenway, Riverside Park, White River State Park); Martinsville to Spencer (prime smallmouth; Gosport); Spencer Public Fishing Site (SR 43/46); ramps at Burnett Landing, Elnora, Gosport, Henderson Bridge, Spencer and Worthington; Southwestway Park; Potter's Bridge Park at Noblesville.",
          seasonal="Typically wadeable June to October; smallmouth peak in spring and fall. Fish consumption advisories are in effect for parts of the Marion County stretch &mdash; check the DNR advisory before keeping fish there.",
-         img=None, credit=None,
+         img="white-river.jpg", credit="White River West Fork in Indianapolis &mdash; IndyTaylor, CC BY-SA 4.0, via Wikimedia Commons.",
          src="https://www.indianafishing.guide/guides/white-river-fishing-indiana/"),
     dict(name="Tippecanoe River", area="Winamac to Lafayette, ~182 mi",
          species="Smallmouth bass (Indiana's premier smallmouth river), walleye, white bass, channel catfish, rock bass",
@@ -801,7 +802,7 @@ def rivers_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana rivers &amp; creeks</h1>
         <p class="lede">Nine verified Indiana rivers and creeks &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs &mdash; with the access points, species and seasons that matter. Wade carefully, watch dam releases, and confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1650,6 +1651,70 @@ def tippecanoe_river_body():
                       "Indiana's premier smallmouth river &mdash; 182 miles from Winamac to Lafayette, with the best smallmouth and walleye water in the Oakdale Dam tailwater and a September&ndash;October peak.",
                       prose)
 
+def maxinkuckee_lake_body():
+    stays = stay_block("Lake Maxinkuckee", STAY_TOWNS["Lake Maxinkuckee"], STAYS["Lake Maxinkuckee"])
+    prose = """<img class="spotimg" src="lake-maxinkuckee.jpg" alt="Lake Maxinkuckee public access site" /><p class="photocredit">Photo: Lake Maxinkuckee public access site &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Marshall County, near Culver &mdash; the town sits on the northwest shore, Culver Academies on the northeast shore. <strong>Size:</strong> 1,910 acres, up to 86 feet deep &mdash; Indiana's second-largest natural lake (Wawasee is the largest). <strong>Species:</strong> walleye, largemouth &amp; smallmouth bass, bluegill, crappie, yellow perch and rock bass. A clear-water lake &mdash; the DNR's 2020 survey measured 12 feet of August water clarity &mdash; so fish it in low light.</p>
+<h2>Boat ramps</h2>
+<p>One DNR public access ramp &mdash; the Tri-County Fish &amp; Wildlife Area ramp on the southwest shore: concrete, with a fishing pier, courtesy dock and restrooms, and no launch fee. Parking is limited to the roadside area, so arrive early on summer weekends. No state lake permit is required here &mdash; Maxinkuckee is a natural lake, not a state-managed reservoir.</p>
+<h2>Shore fishing</h2>
+<p>The fishing pier at the ramp is the bank angler's main spot, and Culver Park on the north shore gives more bank access. Most of the rest of the shoreline is private homes and the academy grounds, so the pier and the park are the places to fish without a boat.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> walleye move shallow to spawn &mdash; the DNR's April 2019 trap-net survey caught 405 walleyes, up from 110 in 2012, with most fish 14&ndash;16 inches and 46 percent of legal length; smallmouth and largemouth bass around the spawn, and rock bass &mdash; the 2019 survey found &ldquo;a ton of stud rock bass over 12 inches.&rdquo; <strong>Summer:</strong> clear water and bright sun push fish deep or into the weeds &mdash; fish early and late, on light line. Bluegill and yellow perch around the weed edges. <strong>Fall:</strong> the walleye stocking goes in &mdash; 18,540 fingerlings in 2026, averaging 6.2 inches, per the DNR stocking dashboard &mdash; and bass and walleye feed up as the water cools. <strong>Winter:</strong> ice fishing happens here in cold winters &mdash; never walk on ice you haven't checked, and check local ice reports first. Limits: walleye 6 a day combined walleye/sauger/saugeye, 16-inch minimum north of SR 26 (Marshall County is north of it); black bass 5 a day combined, 14-inch minimum on lakes; crappie 25 a day, no size limit. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>A boat opens the deep, clear middle of the lake where the walleye live most of the year &mdash; but the pier and Culver Park keep the bank angler in the game, especially in spring when the walleye come shallow. A kayak or canoe is enough to work the weed edges and shallow bays.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + """
+<p class="meta">Sources: <a href="https://lakemax.org/wp-content/uploads/2020/06/2007-Indiana-DNR-Fish-Management-Report.pdf" target="_blank" rel="noopener">Indiana DNR Lake Maxinkuckee Fish Management Report (2007)</a> &middot; DNR fish stocking dashboard, 2026 walleye stocking. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Lake Maxinkuckee fishing guide",
+                      "Indiana's second-largest natural lake &mdash; 1,910 acres near Culver, up to 86 feet deep, with a growing walleye fishery, smallmouth and largemouth bass, and one free public ramp.",
+                      prose)
+
+def geist_reservoir_body():
+    stays = stay_block("Geist Reservoir", STAY_TOWNS["Geist Reservoir"], STAYS["Geist Reservoir"])
+    eats = eat_block("Geist Reservoir", EATS["Geist Reservoir"])
+    prose = """<img class="spotimg" src="geist-reservoir.jpg" alt="Aerial view of Geist Reservoir and Fishers, Indiana" /><p class="photocredit">Photo: Aerial of Geist Reservoir and Fishers &mdash; Carol M. Highsmith, public domain, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Hamilton, Marion &amp; Hancock counties, on the northeast side of Indianapolis at Fishers. <strong>Size:</strong> 1,890 acres, up to about 38 feet deep &mdash; a water-supply reservoir on Fall Creek, owned by Citizens Energy Group. <strong>Species:</strong> largemouth bass (the draw here), crappie, bluegill, redear, channel catfish (20-pound-plus fish are caught regularly), white bass; smallmouth bass, walleye and flathead catfish turn up too. Bass tournaments run almost every summer weekend.</p>
+<h2>Boat ramps</h2>
+<p><strong>Geist Marina</strong> (11695 Fall Creek Rd, Indianapolis) &mdash; the full-service marina and the main motorized launch, with pontoon rentals, fuel and slips; the marina does not publish a launch price, so none is listed here. <strong>Fall Creek Rd ramp</strong>, at the north end &mdash; a public ramp with parking, giving access to the upper lake and the Mud Creek arm, prime crappie and white bass water. <strong>Geist Waterfront Park</strong> (10811 Olio Rd, Fishers) &mdash; the only public parcel on the lake, 70 acres, opened in 2023; its launch is non-motorized only (kayaks, canoes, paddle boards), open dawn to dusk. Beach-season parking is free for Fishers residents; non-residents pay $25 per vehicle during peak hours (1&ndash;6 p.m. Saturdays and Sundays, plus Memorial Day, Independence Day and Labor Day in 2026).</p>
+<h2>Shore fishing</h2>
+<p>The 96th Street causeway riprap is the best bank spot on the lake, and the dam area fishes well too. The Fall Creek Trail at the dam (public parking near 10053 Fall Creek Rd) gives bank access along the wellfield. Most of the rest of the shoreline is private homes and docks.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> crappie around the bridges and brush piles; largemouth bass pre-spawn and on beds. <strong>Summer:</strong> the dock pattern &mdash; Geist has hundreds of private docks, the number-one bass habitat on the lake. Skip a weightless Senko or a small jig as far back under the darkest part of a dock as you can. Fish early: Geist is one of the busiest recreational boating lakes in Indiana, and the no-wake zones near the causeways, bridges and dam are the calm water. <strong>Fall:</strong> bass feed up as the water cools; crappie school on the brush. Limits: Geist is not on the state's special bass-lake list, so the statewide lake rule applies &mdash; 5 black bass a day combined, 14-inch minimum; crappie 25 a day, no size limit; catfish 10 a day combined on lakes. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>A boat &mdash; or a kayak launched at Waterfront Park &mdash; opens the docks, coves and points where Geist's bass live. Without one, fish the 96th Street causeway and the dam area, and pick the calm water early in the day before the pleasure boats get going.</p>
+<p><strong>Motor rules:</strong> open horsepower, with idle-speed (no-wake) zones per 312 IAC 5-9-2: east of the Olio Rd causeway, south of the Fall Creek Rd bridge, Devil's Elbow, the Indianapolis Sailing Club harbor, Cocktail Cove, and within 300 feet of the dam spillway.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + eats + """
+<p class="meta">Sources: <a href="https://www.in.gov/nrc/files/Item_8_NRC_July_2024.pdf" target="_blank" rel="noopener">Indiana Natural Resources Commission, July 2024 (312 IAC motor rules)</a> &middot; <a href="https://www.indianafishing.guide/guides/geist-reservoir-fishing-guide/" target="_blank" rel="noopener">Geist Reservoir fishing guide</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Geist Reservoir fishing guide",
+                      "Indianapolis's metro bass lake &mdash; 1,890 acres at Fishers, with dock bass, tournament weekends, crappie around the bridges, and catfish over 20 pounds.",
+                      prose)
+
+def white_river_body():
+    eats = eat_block("White River", EATS["White River, West Fork"])
+    prose = """<img class="spotimg" src="white-river.jpg" alt="White River West Fork in Indianapolis" /><p class="photocredit">Photo: White River West Fork in Indianapolis &mdash; IndyTaylor, CC BY-SA 4.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> the West Fork runs Muncie, Anderson, Noblesville, Indianapolis, Martinsville and Spencer; the East Fork runs Columbus, Brownstown, Bedford and Shoals; the two meet near Shoals and flow on as the White River. <strong>Length:</strong> 362 miles of river in all. <strong>Species:</strong> smallmouth bass (the main draw), channel &amp; flathead catfish, white bass, rock bass, walleye in the tailwaters and freshwater drum; the East Fork adds spotted bass, longnose gar and sauger.</p>
+<h2>Access points &mdash; West Fork</h2>
+<p><strong>Potter's Bridge Park canoe launch, Noblesville</strong> (19401 Allisonville Rd) and <strong>Riverwood Canoe Landing</strong> (20814 Riverwood Ave); the <strong>SR 19 boat ramp</strong> south of Forest Park; <strong>Hazel Landing Park, Carmel</strong> (10601 Hazel Dell Pkwy); <strong>Broad Ripple Park boat ramp</strong> (1550 Broad Ripple Ave) and the <strong>Indianapolis Art Center canoe launch</strong> (820 E 67th St); <strong>Ravenswood Overlook</strong>; the <strong>Riverside Park boat ramp</strong>; <strong>White River State Park</strong> shoreline downtown; <strong>Southwestway Park</strong>; <strong>Martinsville to Spencer</strong> &mdash; the prime smallmouth water, with access at Gosport; the <strong>Spencer Public Fishing Site</strong> (SR 43/46, with a launch ramp); and ramps at <strong>Burnett Landing, Elnora, Henderson Bridge, Spencer and Worthington</strong>.</p>
+<h2>Access points &mdash; East Fork</h2>
+<p><strong>Columbus</strong>, where the Driftwood and Flatrock rivers meet to form the East Fork; <strong>Brownstown</strong> and <strong>Medora</strong>; the <strong>Bedford riverfront</strong>; the <strong>Williams Dam Public Fishing Area</strong> southwest of Bedford in Lawrence County &mdash; 37 acres with a fishing platform and two boat ramps, free public access, and one of the best stretches in the whole White River system; and <strong>Shoals</strong>, where the forks meet.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> smallmouth as the water warms; white bass spawning runs; walleye in the tailwaters. <strong>Summer:</strong> smallmouth on crayfish patterns and topwater, and summer nights for flatheads &mdash; on the lower East Fork, 20-pound-plus flatheads are routine and 40-pound-plus fish are caught every season. The West Fork is typically wadeable June to October. <strong>Fall:</strong> the smallmouth feed-up, and Williams Dam is at its best. <strong>Winter:</strong> smallmouth in their wintering pools, fished slowly; walleye and sauger below the dams. Limits on rivers: black bass 5 a day combined, with the 12&ndash;15 inch slot protected &mdash; no 12&ndash;15 inch fish kept, at most 2 over 15 inches; catfish have no daily limit on rivers, with a 13-inch minimum and the trophy rule (at most 1 flathead 35 inches or longer, 1 blue 35 or longer, 1 channel 28 or longer). Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Watch the water</h2>
+<p>The White River rises and falls fast after rain &mdash; check flows before you wade, and get out if the water starts coming up. Fish consumption advisories are in effect for parts of the Marion County stretch &mdash; check the current DNR advisory before keeping fish there.</p>
+<h2>Boat vs bank</h2>
+<p>The West Fork through Indianapolis is Indiana's most accessible smallmouth river &mdash; bank access at nearly every bridge crossing and miles of greenway, so you can catch smallmouth on a lunch break. A kayak or canoe opens the Martinsville&ndash;Spencer float, and a boat opens the lower East Fork, which is big catfish water.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + eats + """
+<p class="meta">Sources: <a href="https://www.indianafishing.guide/lakes/white-river/" target="_blank" rel="noopener">White River fishing guide</a> &middot; <a href="https://events.in.gov/event/dnr_williams_dam_campground_to_close" target="_blank" rel="noopener">Indiana DNR Williams Dam Public Fishing Area</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "White River fishing guide",
+                      "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
+                      prose)
+
 def seasonal_calendar_body():
     prose = """<h2>When to fish what, in Indiana</h2>
 <p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
@@ -1794,6 +1859,18 @@ PAGES = [
      "title": "Tippecanoe River Fishing Guide: Smallmouth, Walleye & Dam Tailwaters | Hoosier Fishing Directory",
      "blurb": "Tippecanoe River fishing guide &mdash; Indiana's premier smallmouth river, 182 miles, Oakdale Dam tailwater, September&ndash;October smallmouth peak.",
      "keys": "tippecanoe river fishing guide smallmouth oakdale dam"},
+    {"id": "maxinkuckee-lake", "url": "maxinkuckee-lake.html", "label": "None",
+     "title": "Lake Maxinkuckee Fishing Guide: Walleye, Bass & One Free Ramp | Hoosier Fishing Directory",
+     "blurb": "Lake Maxinkuckee fishing guide &mdash; Indiana's second-largest natural lake, 1,910 acres near Culver, up to 86 feet deep, a growing walleye fishery and one free public ramp.",
+     "keys": "lake maxinkuckee fishing guide culver walleye bass"},
+    {"id": "geist-reservoir", "url": "geist-reservoir.html", "label": "None",
+     "title": "Geist Reservoir Fishing Guide: Bass, Crappie & Docks near Indianapolis | Hoosier Fishing Directory",
+     "blurb": "Geist Reservoir fishing guide &mdash; 1,890 acres at Fishers, dock bass, crappie around the bridges, catfish over 20 pounds, and the marina and Waterfront Park ramps.",
+     "keys": "geist reservoir fishing guide fishers indianapolis bass docks"},
+    {"id": "white-river", "url": "white-river.html", "label": "None",
+     "title": "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
+     "blurb": "White River fishing guide &mdash; 362 miles of smallmouth water through Indianapolis, Williams Dam on the East Fork, and trophy flatheads on summer nights.",
+     "keys": "white river fishing guide smallmouth williams dam indianapolis catfish"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -1882,6 +1959,18 @@ def main():
          "Tippecanoe River Fishing Guide: Smallmouth, Walleye & Dam Tailwaters | Hoosier Fishing Directory",
          "Indiana's premier smallmouth river &mdash; 182 miles from Winamac to Lafayette, with the best smallmouth and walleye water in the Oakdale Dam tailwater and a September&ndash;October peak.",
          tippecanoe_river_body())
+    page("maxinkuckee-lake.html",
+         "Lake Maxinkuckee Fishing Guide: Walleye, Bass & One Free Ramp | Hoosier Fishing Directory",
+         "Indiana's second-largest natural lake &mdash; 1,910 acres near Culver, up to 86 feet deep, with a growing walleye fishery, smallmouth and largemouth bass, and one free public ramp.",
+         maxinkuckee_lake_body())
+    page("geist-reservoir.html",
+         "Geist Reservoir Fishing Guide: Bass, Crappie & Docks near Indianapolis | Hoosier Fishing Directory",
+         "Indianapolis's metro bass lake &mdash; 1,890 acres at Fishers, with dock bass, tournament weekends, crappie around the bridges, and catfish over 20 pounds.",
+         geist_reservoir_body())
+    page("white-river.html",
+         "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
+         "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
+         white_river_body())
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -1964,7 +2053,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (31, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run)
+## Pages (34, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +3 guides Dec 2, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Lake Wawasee (rotated Dec 1, 2026 — was Monroe)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -1981,10 +2070,10 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
   `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
-- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html` — deep lake
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
-- `wabash-river.html`, `tippecanoe-river.html` — deep river guides (access
-  points, species by season, hazards, gear links; Tippecanoe has an eats line)
+- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html` — deep river guides (access
+  points, species by season, hazards, gear links; Tippecanoe and White River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
@@ -2063,6 +2152,9 @@ then request indexing 1-2 pages/day in this order:
 28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
 30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
 31. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
+32. `/maxinkuckee-lake.html` (new Dec 2, 2026)
+33. `/geist-reservoir.html` (new Dec 2, 2026)
+34. `/white-river.html` (new Dec 2, 2026)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

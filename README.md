@@ -9,7 +9,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (31, Dec 1, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run)
+## Pages (34, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +3 guides Dec 2, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Lake Wawasee (rotated Dec 1, 2026 — was Monroe)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -26,10 +26,10 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
   `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
-- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html` — deep lake
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
-- `wabash-river.html`, `tippecanoe-river.html` — deep river guides (access
-  points, species by season, hazards, gear links; Tippecanoe has an eats line)
+- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html` — deep river guides (access
+  points, species by season, hazards, gear links; Tippecanoe and White River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
@@ -108,6 +108,9 @@ then request indexing 1-2 pages/day in this order:
 28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
 30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
 31. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
+32. `/maxinkuckee-lake.html` (new Dec 2, 2026)
+33. `/geist-reservoir.html` (new Dec 2, 2026)
+34. `/white-river.html` (new Dec 2, 2026)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
