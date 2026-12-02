@@ -70,6 +70,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "wawasee-lake.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "maxinkuckee-lake.html", "geist-reservoir.html", "white-river.html",
+         "st-joseph-river.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -336,13 +337,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Lake Wawasee">
+        <div class="feature" aria-label="Featured: St. Joseph River">
           <div>
-            <h2>Featured spot: Lake Wawasee</h2>
-            <p><strong>Indiana's largest natural lake</strong> &mdash; 3,410 acres near Syracuse, with largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp, and weed-flat fishing all summer. Frogs over the weed mats on July mornings, a wacky Senko along the weedlines when the topwater bite fades.</p>
+            <h2>Featured spot: St. Joseph River</h2>
+            <p><strong>Indiana's Lake Michigan steelhead river</strong> &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries from May to October. Float spawn under a bobber at the East Race at first light in October, or fish tube jigs for smallmouth along the Mishawaka Riverwalk in summer.</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="wawasee-lake.html" style="text-decoration:none; display:inline-flex; align-items:center;">Lake Wawasee guide</a>
+            <a class="btn light" href="st-joseph-river.html" style="text-decoration:none; display:inline-flex; align-items:center;">St. Joseph River guide</a>
           </div>
         </div>
 
@@ -802,7 +803,7 @@ def rivers_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana rivers &amp; creeks</h1>
         <p class="lede">Nine verified Indiana rivers and creeks &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs &mdash; with the access points, species and seasons that matter. Wade carefully, watch dam releases, and confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1740,6 +1741,26 @@ def white_river_body():
                       "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
                       prose)
 
+def st_joseph_river_body():
+    eats = eat_block("St. Joseph River", EATS["St. Joseph River"])
+    prose = """<img class="spotimg" src="st-joseph-river.jpg" alt="St. Joseph River at Mishawaka, Indiana" /><p class="photocredit">Photo: St. Joseph River at Mishawaka, with the river flowing from Osceola &mdash; Tysto, public domain, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> the St. Joseph River through South Bend and Mishawaka, St. Joseph County &mdash; a Lake Michigan tributary and Indiana's steelhead river. <strong>Species:</strong> steelhead, Chinook &amp; coho salmon, smallmouth bass (the main warm-water draw), walleye, northern pike, muskie, channel catfish, rock bass and white bass. Fish ladders open the lower 63 miles to migrating fish, and the DNR counts fish on camera at the South Bend fish ladder.</p>
+<h2>Access points</h2>
+<p><strong>East Race Waterway, downtown South Bend</strong> &mdash; a man-made whitewater channel paralleling the river through downtown, and one of the most concentrated salmon and steelhead fisheries in Indiana in fall and spring. Public sidewalks run along the whole channel; fish from the rocks. The dam at the south end concentrates fish &mdash; show up at first light during the October&ndash;November Chinook run. <strong>Twin Branch Dam, Mishawaka</strong> &mdash; the upstream barrier for migrating salmon and steelhead, so fish stack up below it. Bank access from the Mishawaka Riverwalk and the Central Park Boat Launch; parking is free at Central Park. <strong>Riverside Trail (Mishawaka/Granger)</strong> &mdash; walking access to runs and pools for smallmouth, walleye, channel catfish, rock bass and white bass. <strong>Riverside Park, Mishawaka</strong> &mdash; direct river access with bank fishing that is reliable for smallmouth year-round. <strong>St. Patrick's County Park</strong> &mdash; public shoreline north of South Bend on the upper reach. <strong>Leeper Park, South Bend</strong> &mdash; a popular bank-fishing spot. <strong>Central Park (South Bend) boat launch</strong> &mdash; put in for the roughly 9.5-mile float to the Northwest South Bend take-out.</p>
+<h2>What bites when</h2>
+<p><strong>Fall:</strong> Chinook salmon late September&ndash;November, coho October&ndash;December; steelhead push in from October with peaks in November and again March&ndash;April. <strong>Winter &amp; spring:</strong> steelhead nearly year-round &mdash; Skamania summer-run steelhead July 1&ndash;March 31 and Michigan-strain winter-run October 15&ndash;April 15. <strong>Summer:</strong> smallmouth May&ndash;September on streamers, poppers and crawdad imitations; walleye below Twin Branch Dam year-round, white bass schools in summer, pike and muskie on big streamers. Limits that matter here: trout &amp; salmon aggregate 5 a day, at most 3 lake trout, 14-inch minimum, and a trout/salmon stamp ($11) is required. Walleye: 6 a day combined walleye/sauger/saugeye, 16-inch minimum north of SR 26. Black bass: 5 a day combined, with the 12&ndash;15 inch slot protected on rivers. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Rules &amp; the state line</h2>
+<p>The St. Joseph crosses Indiana and Michigan &mdash; Indiana stops at the state line near Niles, MI, and a Michigan license does not cover Indiana water. An Indiana license is required for any Indiana water if you are 18 or older. In the special-regulation tributary stretches: single hook or single artificial lure only; no spears, gigs, gaffs, bowfishing or snag hooks; fish must be hooked in the mouth. Most tributaries run through private property &mdash; get the landowner's permission before you fish from a private bank. Some bridges and riverwalk areas are posted against fishing; follow the signage.</p>
+<h2>Boat vs bank</h2>
+<p>This is a big, dam-regulated river and mostly a boat river &mdash; mid-river wading is generally unsafe because of the depth and flow, so wade only the shoreline margins and shallow inside bends. The bank angler's best water is the East Race, the parks and the Riverwalk, all within a short walk of parking. Heavy rain pushes the river out of shape fast &mdash; wait for flows to settle before you go, and check the USGS gauge at South Bend.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + eats + """
+<p class="meta">Sources: <a href="https://www.indianafishing.guide/guides/best-fishing-spots-near-south-bend/" target="_blank" rel="noopener">Best fishing spots near South Bend</a> &middot; <a href="https://www.castandtie.com/rivers/st-joseph-river-indiana/" target="_blank" rel="noopener">St. Joseph River fly fishing guide</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "St. Joseph River fishing guide",
+                      "Indiana's Lake Michigan steelhead river &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries the rest of the year.",
+                      prose)
+
 def seasonal_calendar_body():
     prose = """<h2>When to fish what, in Indiana</h2>
 <p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
@@ -1896,6 +1917,10 @@ PAGES = [
      "title": "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
      "blurb": "White River fishing guide &mdash; 362 miles of smallmouth water through Indianapolis, Williams Dam on the East Fork, and trophy flatheads on summer nights.",
      "keys": "white river fishing guide smallmouth williams dam indianapolis catfish"},
+    {"id": "st-joseph-river", "url": "st-joseph-river.html", "label": "None",
+     "title": "St. Joseph River Fishing Guide: Steelhead, Salmon & Smallmouth | Hoosier Fishing Directory",
+     "blurb": "St. Joseph River fishing guide &mdash; Indiana's Lake Michigan steelhead river, salmon and steelhead runs through South Bend and Mishawaka, plus smallmouth bass May to October.",
+     "keys": "st joseph river fishing guide steelhead salmon south bend mishawaka smallmouth"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -1996,6 +2021,10 @@ def main():
          "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
          "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
          white_river_body())
+    page("st-joseph-river.html",
+         "St. Joseph River Fishing Guide: Steelhead, Salmon & Smallmouth | Hoosier Fishing Directory",
+         "Indiana's Lake Michigan steelhead river &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries the rest of the year.",
+         st_joseph_river_body())
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2078,9 +2107,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (34, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +3 guides Dec 2, 2026)
+## Pages (35, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Lake Wawasee (rotated Dec 1, 2026 — was Monroe)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: St. Joseph River (rotated Dec 2, 2026 — was Lake Wawasee)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2097,8 +2126,8 @@ Contact: hoosierdiamonddirectory@gmail.com
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
 - `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
-- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html` — deep river guides (access
-  points, species by season, hazards, gear links; Tippecanoe and White River have eats lines)
+- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html` — deep river guides (access
+  points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
@@ -2155,7 +2184,8 @@ catch: B003NRV8V2 is a net, not JUGS balls).
 ## Featured spot
 
 Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
-#2 is Lake Wawasee (Dec 1, 2026 daily run).
+#2 is Lake Wawasee (Dec 1, 2026 daily run),
+#3 is St. Joseph River (Dec 2, 2026 daily run).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2180,6 +2210,7 @@ then request indexing 1-2 pages/day in this order:
 32. `/maxinkuckee-lake.html` (new Dec 2, 2026)
 33. `/geist-reservoir.html` (new Dec 2, 2026)
 34. `/white-river.html` (new Dec 2, 2026)
+35. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

@@ -40,6 +40,9 @@ originals were full-resolution Commons uploads.
 - **white-river.jpg** (1920x1440, 383 KB) — White River West Fork in Indianapolis
   - Photographer: IndyTaylor — License: CC BY-SA 4.0
   - Commons: https://commons.wikimedia.org/wiki/File:White_River_West_Fork_Indianapolis.jpg
+- **st-joseph-river.jpg** (1920x1440) — St. Joseph River at Mishawaka, Indiana, flowing from Osceola (AM General Hummer plant lower left)
+  - Photographer: Tysto — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Mishawaka-indiana-st-joe-river.jpg
 
 ## Fishing scene
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
