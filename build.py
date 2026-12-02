@@ -211,22 +211,22 @@ def stay_block(lake, town, stays):
     cards = ""
     for name, kind, ss, vrbo, note in stays:
         bk = f"https://www.booking.com/searchresults.html?ss={ss.replace(' ', '+')}%2C+Indiana"
-        vrbo_line = f' &middot; <a href="{vrbo}" target="_blank" rel="noopener">Vrbo property &rarr;</a>' if vrbo else ""
+        vrbo_line = f' &middot; <a href="{vrbo}" target="_blank" rel="noopener sponsored">Vrbo property &rarr;</a>' if vrbo else ""
         cards += f"""<div class="staycard"><h4>{name}</h4><p>{kind} &mdash; {note}</p><p><a href="{bk}" target="_blank" rel="noopener">Check rates on Booking.com &rarr;</a>{vrbo_line}</p></div>"""
     return f"""<h3>Where to stay near {lake}</h3>
-<p>Stay close to the water and fish the first light. Booking.com links below are plain search links for now &mdash; the Booking.com affiliate application is still pending, so they earn the site nothing yet. Vrbo links, where shown, are plain property links until they are converted to tracked Expedia Creator Hub links.</p>
+<p>Stay close to the water and fish the first light. Booking.com links below are plain search links for now &mdash; the Booking.com affiliate application is still pending, so they earn the site nothing yet. Vrbo links, where shown, are tracked affiliate links through the Expedia Creator Program.</p>
 {cards}
 <p class="meta">Staying in {town}? <a href="https://www.booking.com/searchresults.html?ss={town.replace(' ', '+')}%2C+Indiana" target="_blank" rel="noopener">Search all stays in {town} on Booking.com &rarr;</a></p>"""
 
 # --- stays: filled from verified research (Booking.com search links; Vrbo
-# plain property links until converted to tracked Creator Hub links) --------
+# tracked Creator Hub links, converted Dec 2, 2026) --------
 # Vrbo prices are Vrbo's own "from $X" quotes as shown Dec 1, 2026 — date
 # dependent, not fixed rates. No Vrbo found for Salamonie or Hardy Lake.
 # Morse Reservoir stays were not covered in this research pass (follow-up).
 STAYS = {
     "Monroe Lake": [
         ("Fourwinds Lakeside Inn & Marina", "Lakeside inn & resort on the lake",
-         "Fourwinds Lakeside Inn, Bloomington", "https://www.vrbo.com/9069414ha",
+         "Fourwinds Lakeside Inn, Bloomington", "https://vrbo.com/affiliate/6uLSEtu",
          "Lakeside inn and marina right on Monroe Lake. Also on Vrbo: a Bloomington cabin ~6 mi from the boat launch, from $198/night (as shown Dec 1, 2026)."),
         ("Acorn Resort", "Resort & cabins",
          "Acorn Resort, Bloomington", None,
@@ -237,7 +237,7 @@ STAYS = {
     ],
     "Patoka Lake": [
         ("French Lick Springs Hotel", "Resort hotel (French Lick Resort)",
-         "French Lick Springs Hotel, French Lick", "https://www.vrbo.com/1226758",
+         "French Lick Springs Hotel, French Lick", "https://vrbo.com/affiliate/E57Lcc0",
          "One of three French Lick Resort hotels. Also on Vrbo: Southern Grace Cabin, ~1 mi from Patoka Lake, from $325/night (as shown Dec 1, 2026)."),
         ("Best Western Plus French Lick", "Hotel in French Lick",
          "Best Western Plus French Lick, French Lick", None,
@@ -248,7 +248,7 @@ STAYS = {
     ],
     "Brookville Lake": [
         ("Cobblestone Inn & Suites \u2013 Brookville", "Hotel in Brookville",
-         "Cobblestone Inn Brookville, Brookville", "https://www.vrbo.com/3292372",
+         "Cobblestone Inn Brookville, Brookville", "https://vrbo.com/affiliate/Ul3bqsz",
          "Hotel in Brookville, minutes from the Mounds ramps. Also on Vrbo: Stone Gate Lodge, a 3-bed cabin 4 minutes from the lake, from $305/night (as shown Dec 1, 2026)."),
         ("Stone Gate Vacation Cabins", "Cabin resort",
          "Stone Gate Cabins, Brookville", None,
@@ -259,7 +259,7 @@ STAYS = {
     ],
     "Lake Wawasee": [
         ("Oakwood Resort", "Lakeside resort",
-         "Oakwood Resort, Syracuse", "https://www.vrbo.com/4957032",
+         "Oakwood Resort, Syracuse", "https://vrbo.com/affiliate/n4cGrt7",
          "Lakeside resort on Wawasee's south shore. Also on Vrbo: a 5-bedroom lake house on the Wawasee channel with a private beach, from $393/night (as shown Dec 1, 2026)."),
         ("Brook Pointe Resort", "Resort (rooms + cabin)",
          "Brook Pointe Resort, Syracuse", None,
@@ -267,7 +267,7 @@ STAYS = {
     ],
     "Lake Maxinkuckee": [
         ("Inn By the Lake", "Boutique inn / B&B in Culver",
-         "Inn By the Lake, Culver", "https://www.vrbo.com/2783546",
+         "Inn By the Lake, Culver", "https://vrbo.com/affiliate/sNXjAhP",
          "Boutique inn in Culver, a short walk from the lake. Also on Vrbo: a 4-bed Culver house, an 8-minute walk to Lake Maxinkuckee, from $669/night (as shown Dec 1, 2026)."),
         ("The Clemens Vonnegut Jr. House", "Historic vacation home (sleeps 24)",
          "Vonnegut House, Culver", None,
@@ -275,12 +275,12 @@ STAYS = {
     ],
     "Eagle Creek Reservoir": [
         ("Clarion Inn & Suites Northwest", "Hotel in Indianapolis",
-         "Clarion Inn Northwest, Indianapolis", "https://www.vrbo.com/4479081",
+         "Clarion Inn Northwest, Indianapolis", "https://vrbo.com/affiliate/TOFNCCQ",
          "Hotel on the northwest side, near Eagle Creek Park. Also on Vrbo: a 4-bed home near Eagle Creek Park (price not stated on the listing)."),
     ],
     "Geist Reservoir": [
         ("Fairfield by Marriott Inn & Suites Indianapolis Fishers", "Hotel in Fishers",
-         "Fairfield Inn Fishers, Fishers", "https://www.vrbo.com/5439183",
+         "Fairfield Inn Fishers, Fishers", "https://vrbo.com/affiliate/0MkkVcw",
          "Hotel on the Fishers side of Geist. Also on Vrbo: a 4-bed McCordsville home within 6 mi of the reservoir, from $257/night (as shown Dec 1, 2026) &mdash; extended-stay oriented."),
         ("Hampton Inn & Suites Indianapolis-Fishers", "Hotel in Fishers",
          "Hampton Inn Fishers, Fishers", None,
@@ -299,7 +299,7 @@ STAYS = {
     ],
     "Mississinewa Lake": [
         ("Best Western Circus City Inn", "Hotel in Peru",
-         "Best Western Circus City Inn, Peru", "https://www.vrbo.com/4087806",
+         "Best Western Circus City Inn, Peru", "https://vrbo.com/affiliate/6DFGdzB",
          "Hotel in Peru, near the Miami ramp. Also on Vrbo: Country Quaint near Mississinewa Lake, 10 minutes from the reservoir with room for a boat and trailer, from $164/night (as shown Dec 1, 2026)."),
         ("Knights Inn Peru", "Motel in Peru",
          "Knights Inn Peru, Peru", None,
@@ -315,7 +315,7 @@ STAYS = {
     ],
     "Lake Lemon": [
         ("Scenic View Lodge", "Lodge / vacation rental on Hwy 446",
-         "Scenic View Lodge, Bloomington", "https://www.vrbo.com/en-ca/cottage-rental/p4232745",
+         "Scenic View Lodge, Bloomington", "https://vrbo.com/affiliate/zcqi8as",
          "Lodge on Hwy 446 near the lake. Also on Vrbo: a lake-front home in Unionville, a 1-minute walk to Lake Lemon (price not stated on the listing)."),
         ("Holiday Inn Bloomington", "Hotel in Bloomington",
          "Holiday Inn Bloomington, Bloomington", None,
@@ -1386,7 +1386,7 @@ DISCLOSURE_PROSE = f"""<p>Last updated: December 1, 2026.</p>
 <h2>How it works</h2>
 <p>Some of the product links on the gear pages &mdash; rods, reels, tackle, fish finders, waders &mdash; are affiliate links. If you click one and buy, the retailer pays this site a small commission at no extra cost to you. The price you pay is the same either way. Picks are chosen first, for fit and value; the link is added second. A link never makes a bad rod a good pick.</p>
 <h2>Current status &mdash; read this before you click</h2>
-<p>As of December 1, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo links are affiliate links once converted to tracked Creator Hub links, and plain property links until then. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ is pending</strong>, so stay links are plain search links for now and earn nothing. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct via Rakuten is not yet applied</strong>. This page will be updated when any of that changes.</p>
+<p>As of December 1, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ is pending</strong>, so stay links are plain search links for now and earn nothing. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. This page will be updated when any of that changes.</p>
 <h2>Featured listings and sponsorships</h2>
 <p>No lake, lodge, restaurant or business currently pays for a featured spot on this site. If one ever does, it will be labeled as featured or sponsored on the listing itself &mdash; a paid spot never reads as an earned recommendation. Restaurants on this site pay nothing and earn the site nothing.</p>
 <h2>Questions</h2>
@@ -2472,8 +2472,9 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   verified Garmin 2%.
 - Booking.com via CJ: PENDING — stay links are plain search links for now.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
-  Vrbo property links are plain links until converted to tracked Creator Hub
-  links (vrbo.com/affiliate/<code>); conversion needs the dashboard.
+  All 9 Vrbo property links converted to tracked Creator Hub links
+  (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
+  was reset; links carry rel="noopener sponsored".
 - Restaurants: NO affiliate — plain helpful links only.
 
 ## Purchase-link pattern (Dec 1, 2026)

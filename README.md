@@ -82,8 +82,9 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   verified Garmin 2%.
 - Booking.com via CJ: PENDING — stay links are plain search links for now.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
-  Vrbo property links are plain links until converted to tracked Creator Hub
-  links (vrbo.com/affiliate/<code>); conversion needs the dashboard.
+  All 9 Vrbo property links converted to tracked Creator Hub links
+  (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
+  was reset; links carry rel="noopener sponsored".
 - Restaurants: NO affiliate — plain helpful links only.
 
 ## Purchase-link pattern (Dec 1, 2026)
