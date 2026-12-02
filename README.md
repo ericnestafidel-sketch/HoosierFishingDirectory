@@ -52,21 +52,34 @@ CC BY-SA 4.0), Eagle Creek (ComplexRational, CC BY-SA 4.0), Tippecanoe River
 (Daniel Schwen, CC BY-SA 4.0), bank fishing at Tipsaw Lake (USDA Forest
 Service, public domain). Lakes without a verified Commons photo have no photo.
 
-## Money / affiliates (Dec 1, 2026)
+## Money / affiliates (Dec 2, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
 - Dick's via CJ: PENDING (applied Nov 27, 2026). No Dick's links yet.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
+  Re-checked Dec 2: ticket #933268 still In Progress, no reply from Impact's
+  Market Approval Team since Carol Wang's Dec 1 10:29 PM escalation; ticket
+  933949 merged into 933268 and Closed. Fanatics still Approved (8%&ndash;12%,
+  7-day cookie).
 - AvantLink: DENIED Dec 1, 2026 (application 1691901 — "website or affiliate
   model did not appear to be a fit"). Pure Fishing and Simms cannot be applied
   until an AvantLink account exists; only route offered is a merchant
   invitation. Re-apply once the site is more established.
 - Tackle Warehouse: NO program found (Awin + AvantLink checked). Karl's:
-  not in Awin, network unverified. Tackle Direct (Rakuten), Garmin: Garmin
-  APPLIED Dec 1 via Awin (2%, 30-day, pending); Tackle Direct not yet applied.
-  No rates claimed beyond the verified Garmin 2%.
+  not in Awin; checked Sovrn Dec 2 — NOT listed there either. No Karl's
+  program found anywhere yet.
+- Sovrn Commerce: account exists but still "Under review" (site review
+  pending, Dec 2). Closest bait merchants on Sovrn: Baits.com (10%),
+  Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
+  revisit once the Sovrn account is approved.
+- Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
+  30-day, pending); re-checked Dec 2: still Pending, terms confirmed 2%,
+  30-day cookie, 45-day auto-validation, Marine SKUs excluded. Tackle Direct
+  not yet applied — no Rakuten Advertising account exists for the directory
+  (checked Dec 2); setting one up needs Eric. No rates claimed beyond the
+  verified Garmin 2%.
 - Booking.com via CJ: PENDING — stay links are plain search links for now.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   Vrbo property links are plain links until converted to tracked Creator Hub
