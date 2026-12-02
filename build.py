@@ -835,7 +835,7 @@ SPECIES = [
          when="Best on summer nights.",
          how="Cut bait, chicken liver and stinkbaits on the bottom near deep holes and dam tailwaters.",
          limit="Lakes: 10/day combined channel/blue/flathead, no minimum. Rivers: no limit, 13-inch minimum. Trophy rule both: max 1 blue 35 in+, 1 flathead 35 in+, 1 channel 28 in+."),
-    dict(name="Flathead catfish", where="Wabash River (Davis Ferry), East Fork White River from Brownstown to Shoals (20&ndash;40+ lb fish), West Fork White River (Williams Dam), Monroe, Patoka",
+    dict(name="Flathead catfish", where="Wabash River (Davis Ferry), East Fork White River from Brownstown to Shoals (20&ndash;40+ lb fish, Williams Dam), Monroe, Patoka",
          when="Best on summer nights.",
          how="Live bait &mdash; bluegill or shad &mdash; fished tight to logjams and deep holes.",
          limit="Same as channel catfish: lakes 10/day combined, rivers no limit with a 13-inch minimum, trophy rule applies."),
