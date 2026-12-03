@@ -17,6 +17,15 @@ Facebook's Dec 1 block is gone. All five groups joined or pending as the Page; n
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
 
+## Comments/questions checked Dec 3, 2026 (~10:33–10:40 AM, browser)
+- Page's Dec 1 Christmas gifts post: no comments.
+- Indiana Catfishing: only discussion posts since Dec 2 (biggest-catfish-lost thread; "how much does this fish weigh?" already answered 15–18 lbs) — no genuine unanswered question, no reply.
+- Indiana crappie fishing: participation request STILL pending admin approval; Dec 2 posts were promos/report/guessing game, no unanswered question.
+- Indiana Bass Fishing: membership STILL PENDING admin approval (joined Dec 2 request) — feed not checkable, nothing answered there.
+- Creek, River & Lake Reports: no new questions since Dec 2 (Nov 29 Tippecanoe launch question already had 2 replies).
+- Fishing Northeast Indiana: latest post Nov 25 (sale), nothing new since Dec 2.
+- No replies posted anywhere; no group original posts made (none due — 15-day rule, none posted yet).
+
 ## Comments/questions checked Dec 2, 2026
 - Page's only post (Dec 1 Christmas gifts): no comments.
 - Only genuine recent question: Marlena Pierce's Nov 30 comment in Indiana Catfishing — "Is it safe to eat catfish out of the White River?" — already answered by members Dec 1 (Tommy Lowe, Tom Heck, Thor Bailey); no reply sent. The White River guide already carries the Marion County consumption-advisory line.
