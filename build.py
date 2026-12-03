@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-02"
+TODAY = "2026-12-03"
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -71,8 +71,8 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
-         "maxinkuckee-lake.html", "geist-reservoir.html", "white-river.html",
-         "st-joseph-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
+         "maxinkuckee-lake.html", "geist-reservoir.html", "eagle-creek-reservoir.html",
+         "white-river.html", "st-joseph-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -360,13 +360,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: St. Joseph River">
+        <div class="feature" aria-label="Featured: Eagle Creek Reservoir">
           <div>
-            <h2>Featured spot: St. Joseph River</h2>
-            <p><strong>Indiana's Lake Michigan steelhead river</strong> &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries from May to October. Float spawn under a bobber at the East Race at first light in October, or fish tube jigs for smallmouth along the Mishawaka Riverwalk in summer.</p>
+            <h2>Featured spot: Eagle Creek Reservoir</h2>
+            <p><strong>One of Indiana's best white crappie lakes, inside Indianapolis</strong> &mdash; 1,350 acres in Eagle Creek Park with a 10-horsepower limit that keeps the water quiet, a fishing pier and miles of bank access, and channel catfish and largemouth bass alongside the crappie. Launch at the 42nd Street ramp, or fish the pier on a spring evening.</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="st-joseph-river.html" style="text-decoration:none; display:inline-flex; align-items:center;">St. Joseph River guide</a>
+            <a class="btn light" href="eagle-creek-reservoir.html" style="text-decoration:none; display:inline-flex; align-items:center;">Eagle Creek Reservoir guide</a>
           </div>
         </div>
 
@@ -581,7 +581,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1337,7 +1337,7 @@ def gear_hub_body():
 
 # --- first trip, how, legal, contact, about ---------------------------------
 FIRST_TRIP_PROSE = """<h2>Do you need a license?</h2>
-<p>Yes, if you are 16 or older &mdash; with a few exceptions. An Indiana resident annual fishing license is $23, a nonresident annual is $60, a one-day license is $10 for residents and $15 for nonresidents, and a seven-day nonresident license is $35. A trout/salmon stamp is $11 on top, for residents and nonresidents alike. Seniors 64 and older pay $3 for an annual senior license, and anyone born before April 1, 1943 is exempt from needing a license at all. Youth under 18 generally do not need a license &mdash; confirm the exemption that applies to you on the DNR exemptions page. The license year runs April 1 to March 31. Buy online at gooutdoorsin.com or the GoOutdoorsIN app, or at bait shops, authorized retailers and DNR properties. There is a $3 tech fee online ($1 at retailers and DNR properties) plus a card processing fee. Prices verified from the Indiana DNR license-fees page, updated September 4, 2026.</p>
+<p>Yes, if you are 18 or older &mdash; with a few exceptions. An Indiana resident annual fishing license is $23, a nonresident annual is $60, a one-day license is $10 for residents and $15 for nonresidents, and a seven-day nonresident license is $35. A trout/salmon stamp is $11 on top, for residents and nonresidents alike. Seniors 64 and older pay $3 for an annual senior license, and anyone born before April 1, 1943 is exempt from needing a license at all. Youth under 18 generally do not need a license &mdash; confirm the exemption that applies to you on the DNR exemptions page. The license year runs April 1 to March 31. Buy online at gooutdoorsin.com or the GoOutdoorsIN app, or at bait shops, authorized retailers and DNR properties. There is a $3 tech fee online ($1 at retailers and DNR properties) plus a card processing fee. Prices verified from the Indiana DNR license-fees page, updated September 4, 2026.</p>
 <h2>Where to go first</h2>
 <p>Start somewhere with easy shore access and forgiving fish. Eagle Creek Reservoir in Indianapolis has a fishing pier and miles of bank access, plus white crappie and channel catfish. Monroe Lake's Paynetown causeway is a spring crappie hotspot with parking right there. Salamonie Lake's SR 105 causeway fishes well year-round. Any of the <a href="lakes.html">twelve lakes in this directory</a> will do &mdash; pick the one closest to home and go.</p>
 <h2>What to bring</h2>
@@ -1742,6 +1742,30 @@ def geist_reservoir_body():
                       "Indianapolis's metro bass lake &mdash; 1,890 acres at Fishers, with dock bass, tournament weekends, crappie around the bridges, and catfish over 20 pounds.",
                       prose)
 
+def eagle_creek_reservoir_body():
+    stays = stay_block("Eagle Creek Reservoir", STAY_TOWNS["Eagle Creek Reservoir"], STAYS["Eagle Creek Reservoir"])
+    eats = eat_block("Eagle Creek Reservoir", EATS["Eagle Creek Reservoir"])
+    prose = """<img class="spotimg" src="eagle-creek-reservoir.jpg" alt="Aerial view of Eagle Creek Reservoir, Indianapolis" /><p class="photocredit">Photo: Aerial of Eagle Creek Reservoir &mdash; ComplexRational, CC BY-SA 4.0, via Wikimedia Commons.</p>
+<h2>At a glance</h2>
+<p><strong>Where:</strong> Marion County, Indianapolis &mdash; the reservoir inside Eagle Creek Park, one of the largest city-owned parks in the country. <strong>Size:</strong> 1,350 acres, up to 45 feet deep, about four miles long. <strong>Species:</strong> white crappie (the draw here), channel catfish and largemouth bass are the DNR survey's best fishing; bluegill, white bass and stocked walleye round it out. Muskie were stocked starting in 2013, but poor success suspended further muskie stockings, per the DNR's 2019 survey. The lake's fish community is dominated by gizzard shad, bluegill and white crappie, and the thermocline sits around 20 feet.</p>
+<h2>Boat ramps</h2>
+<p><strong>42nd Street boat ramp</strong> (on Dandy Trail, south of the 56th Street gatehouse) &mdash; the trailer launch for the reservoir, with a $5 daily launch fee or a $20 annual pass. <strong>Motor limit: 10 horsepower</strong> &mdash; boats must be 8 to 26 feet, and big boats run on a trolling motor or a small kicker. That limit is what keeps the lake quiet: no ski boats, just sailboats, rowing shells and anglers. <strong>Car-top launch:</strong> kayaks and canoes can launch from the old boat ramp at the back of the Earth Discovery Center parking lot &mdash; portage down the ramp, no vehicles &mdash; with a $3 car-top boat launch fee at the gate in addition to the park's vehicle entry fee. The <strong>Marina Bait House</strong> sells live bait, artificial lures and tackle, and rents boats.</p>
+<h2>Shore fishing</h2>
+<p>The fishing pier is the bank angler's main spot, and there is extensive bank access all through Eagle Creek Park &mdash; riprap banks, downed trees and docks to work. <strong>Lilly Lake</strong>, inside the park, allows bank fishing and is stocked with largemouth bass, carp, channel catfish and crappie, with bluegill and other panfish the most common catch. The Waterfowl (Bird) Sanctuary allows minor fishing along the bank from the parking lot, with largemouth bass, bluegill, crappie, carp and catfish.</p>
+<h2>What bites when</h2>
+<p><strong>Spring:</strong> the white crappie spawn &mdash; Eagle Creek is one of the best white crappie lakes in the state, with most fish in the 10&ndash;12 inch range &mdash; and largemouth bass pre-spawn and on beds. The DNR stocked 81,104 walleye fingerlings here in 2019; walleye are stocked when surplus fish are available. <strong>Summer:</strong> bass on the docks, riprap and downed timber &mdash; a Texas-rigged weightless worm with a bump retrieve, and hard jerkbaits at the points. Fish early: the lake is four miles long and often windswept, and a 10-horsepower limit makes covering water slow. <strong>Fall:</strong> crappie school on the brush and bass feed up as the water cools. Limits: black bass 5 a day combined, 14-inch minimum on lakes; crappie 25 a day, no size limit; channel catfish 10 a day combined on lakes; walleye 6 a day combined walleye/sauger/saugeye, 14-inch minimum south of SR 26 (Marion County is south of it). Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Boat vs bank</h2>
+<p>A boat opens the points, coves and docks &mdash; but the 10-horsepower limit means a bass boat fishes on its trolling motor, and the trip up the lake is slow. The bank angler is not giving up much here: the pier, the riprap and the miles of park shoreline put crappie, catfish and bass within casting range, and a kayak launched at the Earth Discovery Center covers the shallow arms a trailer boat can't reach quickly.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + eats + """
+<h2>Plan your trip</h2>
+<p>Before you go: check the <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fishing-reports" target="_blank" rel="noopener">Indiana DNR fishing reports</a> for the latest conditions, look up the lake on the <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/lake-depth-maps" target="_blank" rel="noopener">DNR depth-map archive</a>, and confirm size and bag limits in the current <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing" target="_blank" rel="noopener">DNR fishing guide</a>. Licenses ($23 resident annual, $60 nonresident) are sold at <a href="https://gooutdoorsin.com/" target="_blank" rel="noopener">gooutdoorsin.com</a>, and stocking history is in the <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fish-stocking" target="_blank" rel="noopener">DNR stocking database</a>.</p>
+<p class="meta">Checked Dec 3, 2026. DNR links were live on that date; reports and stocking change through the season.</p>
+<p class="meta">Sources: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Eagle_Creek_Reservoir_2019-Marion-2025-OSR-Angler-3.pdf" target="_blank" rel="noopener">Indiana DNR Eagle Creek Reservoir 2019 Status &amp; Trends Survey</a> &middot; <a href="https://eaglecreekpark.org/fishing/" target="_blank" rel="noopener">Eagle Creek Park &mdash; Fishing</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Eagle Creek Reservoir fishing guide",
+                      "Indianapolis's quiet crappie lake &mdash; 1,350 acres in Eagle Creek Park, with a 10-horsepower limit, a fishing pier, white crappie to 12 inches, and channel catfish and bass.",
+                      prose)
+
 def white_river_body():
     eats = eat_block("White River", EATS["White River, West Fork"])
     prose = """<img class="spotimg" src="white-river.jpg" alt="White River West Fork in Indianapolis" /><p class="photocredit">Photo: White River West Fork in Indianapolis &mdash; IndyTaylor, CC BY-SA 4.0, via Wikimedia Commons.</p>
@@ -1944,6 +1968,10 @@ PAGES = [
      "title": "Geist Reservoir Fishing Guide: Bass, Crappie & Docks near Indianapolis | Hoosier Fishing Directory",
      "blurb": "Geist Reservoir fishing guide &mdash; 1,890 acres at Fishers, dock bass, crappie around the bridges, catfish over 20 pounds, and the marina and Waterfront Park ramps.",
      "keys": "geist reservoir fishing guide fishers indianapolis bass docks"},
+    {"id": "eagle-creek-reservoir", "url": "eagle-creek-reservoir.html", "label": "None",
+     "title": "Eagle Creek Reservoir Fishing Guide: Crappie, Catfish & Bass in Indianapolis | Hoosier Fishing Directory",
+     "blurb": "Eagle Creek Reservoir fishing guide &mdash; 1,350 acres in Eagle Creek Park, Indianapolis, white crappie to 12 inches, channel catfish, largemouth bass, a 10-horsepower limit and a fishing pier.",
+     "keys": "eagle creek reservoir fishing guide indianapolis crappie catfish bass 10 hp"},
     {"id": "white-river", "url": "white-river.html", "label": "None",
      "title": "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
      "blurb": "White River fishing guide &mdash; 362 miles of smallmouth water through Indianapolis, Williams Dam on the East Fork, and trophy flatheads on summer nights.",
@@ -1998,7 +2026,7 @@ FINDER_SPOTS = [
      ["bass", "pike", "bluegill", "crappie", "perch"], ["boat", "shore"], []),
     ("Geist Reservoir", "geist-reservoir.html", "Lake", "Central",
      ["bass", "crappie", "catfish", "bluegill"], ["boat", "shore"], ["Indianapolis"]),
-    ("Eagle Creek Reservoir", "lakes.html", "Lake", "Central",
+    ("Eagle Creek Reservoir", "eagle-creek-reservoir.html", "Lake", "Central",
      ["crappie", "catfish", "bass", "bluegill"], ["boat", "shore"], ["Indianapolis"]),
     ("Lake Maxinkuckee", "maxinkuckee-lake.html", "Lake", "North",
      ["walleye", "bass", "bluegill", "crappie", "perch"], ["boat", "shore"], []),
@@ -2152,7 +2180,7 @@ def best_lakes_body():
         (5, "Geist Reservoir", "geist-reservoir.html", "1,890 acres", "3 ramps",
          "Fishing close to Indianapolis",
          "In Fishers / northeast Indianapolis. Largemouth bass, crappie, bluegill, channel catfish and white bass, with a marina, a waterfront park and a ramp. Open horsepower, with idle zones at the causeway and bridges."),
-        (6, "Eagle Creek Reservoir", "lakes.html", "1,350 acres", "1 ramp + car-top",
+        (6, "Eagle Creek Reservoir", "eagle-creek-reservoir.html", "1,350 acres", "1 ramp + car-top",
          "Crappie near Indianapolis — and bank fishing",
          "One of the state's best white crappie lakes, inside Eagle Creek Park in Indianapolis. Channel catfish, bass and bluegill too. A fishing pier plus extensive bank access; 10 hp limit."),
         (7, "Lake Maxinkuckee", "maxinkuckee-lake.html", "1,910 acres", "1 ramp",
@@ -2303,6 +2331,10 @@ def main():
          "Geist Reservoir Fishing Guide: Bass, Crappie & Docks near Indianapolis | Hoosier Fishing Directory",
          "Indianapolis's metro bass lake &mdash; 1,890 acres at Fishers, with dock bass, tournament weekends, crappie around the bridges, and catfish over 20 pounds.",
          geist_reservoir_body())
+    page("eagle-creek-reservoir.html",
+         "Eagle Creek Reservoir Fishing Guide: Crappie, Catfish & Bass in Indianapolis | Hoosier Fishing Directory",
+         "Indianapolis's quiet crappie lake &mdash; 1,350 acres in Eagle Creek Park, with a 10-horsepower limit, a fishing pier, white crappie to 12 inches, and channel catfish and bass.",
+         eagle_creek_reservoir_body())
     page("white-river.html",
          "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
          "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
@@ -2399,9 +2431,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (37, Dec 2, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run)
+## Pages (38, Dec 3, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: St. Joseph River (rotated Dec 2, 2026 — was Lake Wawasee)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Eagle Creek Reservoir (rotated Dec 3, 2026 — was St. Joseph River)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2416,7 +2448,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `gear.html` — gear hub; `best-rod.html` (5 picks), `best-reel.html` (4),
   `tackle.html` (6), `fish-finders.html` (4), `waders.html` (3),
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
-- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html` — deep lake
+- `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html`, `eagle-creek-reservoir.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
 - `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
@@ -2442,14 +2474,14 @@ CC BY-SA 4.0), Eagle Creek (ComplexRational, CC BY-SA 4.0), Tippecanoe River
 (Daniel Schwen, CC BY-SA 4.0), bank fishing at Tipsaw Lake (USDA Forest
 Service, public domain). Lakes without a verified Commons photo have no photo.
 
-## Money / affiliates (Dec 2, 2026)
+## Money / affiliates (Dec 3, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
 - Dick's via CJ: PENDING (applied Nov 27, 2026). No Dick's links yet.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
-  Re-checked Dec 2: ticket #933268 still In Progress, no reply from Impact's
+  Re-checked Dec 3: ticket #933268 still In Progress, no reply from Impact's
   Market Approval Team since Carol Wang's Dec 1 10:29 PM escalation; ticket
   933949 merged into 933268 and Closed. Fanatics still Approved (8%&ndash;12%,
   7-day cookie).
@@ -2465,11 +2497,13 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
-  30-day, pending); re-checked Dec 2: still Pending, terms confirmed 2%,
-  30-day cookie, 45-day auto-validation, Marine SKUs excluded. Tackle Direct
-  not yet applied — no Rakuten Advertising account exists for the directory
-  (checked Dec 2); setting one up needs Eric. No rates claimed beyond the
-  verified Garmin 2%.
+  30-day, pending); re-checked Dec 3: still Pending (Awin "application still
+  pending" nudge Dec 3, 6:55 AM), terms confirmed 2%, 30-day cookie, 45-day
+  auto-validation, Marine SKUs excluded. Rakuten Advertising account EXISTS
+  (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
+  Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches),
+  so do not keep checking Rakuten for it; watch the Rakuten account for other
+  advertisers. No rates claimed beyond the verified Garmin 2%.
 - Booking.com via CJ: PENDING — stay links are plain search links for now.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
@@ -2491,7 +2525,8 @@ catch: B003NRV8V2 is a net, not JUGS balls).
 
 Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #2 is Lake Wawasee (Dec 1, 2026 daily run),
-#3 is St. Joseph River (Dec 2, 2026 daily run).
+#3 is St. Joseph River (Dec 2, 2026 daily run),
+#4 is Eagle Creek Reservoir (Dec 3, 2026 daily run).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2519,15 +2554,17 @@ then request indexing 1-2 pages/day in this order:
 35. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
 36. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
 37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
+38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
 
 Apply the first time the site qualifies: 15-30+ original pages,
 About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
-The site now has 30 pages — the page bar is met, but traffic is ~0, so
-DO NOT apply yet. Watch in the daily runs; apply the moment it clears the
-bar. Flag Eric immediately if identity/payment/tax details are needed.
+The site now has 38 pages — the page bar is met; the traffic bar cleared
+Dec 3 (26 visitors / 47 views in 7 days across 3 days), and the only blocker
+left is indexing (0 pages indexed as of Dec 3). See ADSENSE-READINESS.md for
+the daily check. DO NOT apply until indexing clears (≥2 pages indexed).
 Do NOT use baseball's pub ID (pub-5227007751752536) — that is baseball's.
 
 ## Daily growth routine
