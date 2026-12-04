@@ -9,7 +9,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (39, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run)
+## Pages (40, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Maumee River (rotated Dec 4, 2026 — was Eagle Creek Reservoir)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -31,6 +31,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html`, `maumee-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
+- `canoe-kayak-rentals.html` — 12 verified canoe & kayak rentals (8 river liveries with shuttle trips, 4 hourly lake rentals); all links plain, no affiliate programs; sources are each outfitter's own site, checked Dec 4, 2026. Held over as verified-but-not-listed: Whitewater Canoe Rental (Whitewater River, 2nd outfitter), Gilligan's Boats (Patoka Lake, 2nd marina), Chain O'Lakes State Park boat rental (Albion). Left out as unverified: Brookville Lake marinas for kayaks specifically (DNR lists Quakertown Marina + Kent's Harbor for kayak/paddleboard rentals, but Kent's Harbor's own site lists only pontoon/ski boats and points kayakers at Morgan's/Whitewater); Morse Reservoir (no rental found); Tippecanoe River State Park itself (does NOT rent boats — confirmed); Sugar Creek liveries (Crawfordsville area — excluded, site stays anonymous).
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`

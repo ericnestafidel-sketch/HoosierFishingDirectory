@@ -53,6 +53,7 @@ NAV = [
     ("index.html", "Home"),
     ("lakes.html", "Lakes"),
     ("rivers.html", "Rivers & Creeks"),
+    ("canoe-kayak-rentals.html", "Rentals"),
     ("find-a-spot.html", "Find a Spot"),
     ("species.html", "Fish Species"),
     ("gear.html", "Gear"),
@@ -73,7 +74,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "maxinkuckee-lake.html", "geist-reservoir.html", "eagle-creek-reservoir.html",
          "white-river.html", "st-joseph-river.html", "maumee-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
-         "contact.html", "about.html"}
+         "contact.html", "about.html", "canoe-kayak-rentals.html"}
 
 def header(current):
     links = "".join(
@@ -353,6 +354,7 @@ def home_body():
           <a href="best-fishing-lakes-indiana.html">Best lakes</a>
           <a href="find-a-spot.html">Find a spot</a>
           <a href="rivers.html">Rivers</a>
+          <a href="canoe-kayak-rentals.html">Rentals</a>
           <a href="species.html">Walleye</a>
           <a href="best-rod.html">Best rod</a>
           <a href="first-trip.html">First trip</a>
@@ -374,7 +376,7 @@ def home_body():
           <h2>Start here</h2>
           <p class="sub">The first pages of the fishing directory &mdash; lakes, rivers, species and gear guides, added one verified page at a time.</p>
           <div class="tiles" id="hometiles"></div>
-          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="how.html">How It Works</a></p>
+          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="how.html">How It Works</a></p>
         </section>
 
         <div class="stats" aria-label="Directory at a glance">
@@ -581,7 +583,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -826,7 +828,7 @@ def rivers_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana rivers &amp; creeks</h1>
         <p class="lede">Nine verified Indiana rivers and creeks &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs &mdash; with the access points, species and seasons that matter. Wade carefully, watch dam releases, and confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="maumee-river.html">Maumee River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="maumee-river.html">Maumee River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1827,6 +1829,48 @@ def maumee_river_body():
                       "Indiana's best spring walleye run &mdash; the Maumee from Fort Wayne to the Ohio line, with Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
                       prose)
 
+RENTALS_FAQ = [
+    ("Do I need a fishing license if I fish from a rental kayak?",
+     "Yes. Indiana requires a fishing license at 18 or older on any water, rental boat included. Resident annual $23, nonresident $60, 1-day $10/$15. See the first-trip page for the full list."),
+    ("Do the liveries provide life jackets and paddles?",
+     "Yes — the river liveries on this page include paddles and life jackets with every rental, and the lake rentals include safety gear too. Bring your own rod, tackle and license."),
+    ("Can I fish from a rental canoe or kayak?",
+     "Yes, on most trips. Ray's Canoes & Kayaks on the Tippecanoe and Pathfinder Outfitters around Bloomington both run fishing-friendly trips, and Pathfinder rents fishing kayaks. Ask the outfitter before you book — a few tube floats do not allow fishing."),
+]
+
+def canoe_kayak_rentals_body():
+    prose = """<h2>Two kinds of rental</h2>
+<p><strong>River liveries</strong> run shuttle trips: you check in at the livery, they drive you (and the boat) upriver, and you paddle back to your car. That is the easy way to fish a river you have never floated — no second car, no shuttle to arrange. <strong>Lake rentals</strong> are by the hour at a marina or park: paddle out, fish the weed edges and docks, and come back to the same dock. Both kinds include paddles and life jackets; you bring the rod, the tackle and the license.</p>
+<p>Most of these outfits run roughly April through October and close or cut hours in winter, so a December visit means planning for spring. Rates change season to season — the outfitter's own site is the price, not this page. And river trips depend on water levels: a livery will close the river when it is too high, so check conditions before you drive.</p>
+<h2>River liveries &mdash; shuttle trips</h2>
+<div class="staycard"><h4>Morgan's Canoe Livery &mdash; Brookville</h4><p>Whitewater River. Canoes, single and double kayaks, rafts and tubes. The 7-mile canoe and kayak trip runs about three to five hours; reservations are required and weekends book up. Campground and cabins on site.</p><p><a href="https://www.morganscanoe.com/" target="_blank" rel="noopener">morganscanoe.com &rarr;</a></p></div>
+<div class="staycard"><h4>Cave Country Canoes &mdash; Milltown</h4><p>Blue River. Canoes, sit-in and sit-on-top single kayaks, tandem kayaks. Half-day trip is 7 miles (about three to five hours); full-day is 14 miles. A bus shuttles you to the put-in and the trip ends back at the livery; paddles and life vests included. Mostly Class I water — the easiest rapids — so it is a good first river float. Campground on site.</p><p><a href="https://www.cavecountrycanoes.com/" target="_blank" rel="noopener">cavecountrycanoes.com &rarr;</a></p></div>
+<div class="staycard"><h4>White River Canoe Company &mdash; Noblesville</h4><p>West Fork White River. Canoes, single and tandem kayaks, tubes. Shuttle upriver, paddle back to the livery. The popular Rusty Oar trip is 6 miles, about two to three hours; a longer 10-mile Campground trip and a full-day Lafayette Trace trip run too.</p><p><a href="https://whiterivercanoe.com/" target="_blank" rel="noopener">whiterivercanoe.com &rarr;</a></p></div>
+<div class="staycard"><h4>Canoe Country &mdash; Daleville</h4><p>West Fork White River. Canoes, kayaks (including tandem) and tubes, with a shuttle upstream and the trip ending back at the outfitter. Routes from 2 miles to 10+ miles, or rent for the day. Primitive camping available by arrangement.</p><p><a href="http://www.canoeindiana.com/" target="_blank" rel="noopener">canoeindiana.com &rarr;</a></p></div>
+<div class="staycard"><h4>Wildcat Canoe and Kayak Too &mdash; Lafayette</h4><p>Wildcat Creek (North Fork). Kayaks $25 and canoes $50 for a 2-hour trip, departures at 10am, noon, 2pm and 4pm, April through October; transportation, paddles and life jackets included. They will also shuttle your own boat upstream for $15.</p><p><a href="https://www.wildcatcanoeandkayaktoo.com/" target="_blank" rel="noopener">wildcatcanoeandkayaktoo.com &rarr;</a></p></div>
+<div class="staycard"><h4>Ray's Canoes &amp; Kayaks &mdash; Delphi</h4><p>Tippecanoe River. One-person kayaks and 2–4 person canoes. Short trip is 4.8 miles (two to three hours); long trip is 10.5 miles (five to six hours), with a bus shuttle upriver. Fishing is allowed from canoes and kayaks (not from tubes), and they will transport your own boat.</p><p><a href="https://www.raysriver.com/" target="_blank" rel="noopener">raysriver.com &rarr;</a></p></div>
+<div class="staycard"><h4>Fort Wayne Outfitters &amp; Bike Depot &mdash; Fort Wayne</h4><p>St. Marys, St. Joseph and Maumee rivers. Kayaks, canoes and paddleboards, with 2-hour, half-day and full-day rentals, May through October. Downtown shop at 1004 Cass St by Promenade Park, plus a second location on Cedar Creek at Leo-Cedarville.</p><p><a href="https://fwoutfitters.com/" target="_blank" rel="noopener">fwoutfitters.com &rarr;</a></p></div>
+<div class="staycard"><h4>Pathfinder Outfitters &mdash; Bloomington</h4><p>Lake Monroe and the Salt Creek backwaters, Patoka Lake, White River and more. Guided and self-guided kayak trips on sit-on-top kayaks, including fishing kayaks; half-day trips from $60 for a solo kayak. They also run shuttles for paddlers with their own kayaks and canoes. This is a guided-trip outfit, not a walk-up rental — trips meet at public launches, so call ahead.</p><p><a href="https://www.pathfinderoutfitters.com/" target="_blank" rel="noopener">pathfinderoutfitters.com &rarr;</a></p></div>
+<h2>Lake rentals &mdash; by the hour</h2>
+<div class="staycard"><h4>Eagle Creek Outfitters &mdash; Indianapolis</h4><p>Eagle Creek Reservoir. Single, double and pedal kayaks, canoes, stand-up paddleboards and paddle boats, rented by the hour at the Marina inside Eagle Creek Park, April through October. Guided sunset paddles run Tuesday evenings June through September; all safety gear provided.</p><p><a href="https://wheelfunrentals.com/in/indianapolis/eagle-creek-outfitters/rentals" target="_blank" rel="noopener">Eagle Creek Outfitters rentals &rarr;</a></p></div>
+<div class="staycard"><h4>Wheel Fun Rentals, Geist Waterfront Park &mdash; Fishers</h4><p>Geist Reservoir. Kayaks and stand-up paddleboards by the hour at 10811 Olio Rd, open daily in season. Life jackets provided.</p><p><a href="https://wheelfunrentals.com/in/fishers/geist-waterfront-park/" target="_blank" rel="noopener">Geist Waterfront Park rentals &rarr;</a></p></div>
+<div class="staycard"><h4>Hoosier Hills Marina &mdash; Celestine</h4><p>Patoka Lake. Kayaks and paddleboards alongside pontoons, fishing boats and jet skis, on the west end of the lake. The marina store carries bait and tackle.</p><p><a href="https://hoosierhillsmarina.com/" target="_blank" rel="noopener">hoosierhillsmarina.com &rarr;</a></p></div>
+<div class="staycard"><h4>Culver Marina &mdash; Culver</h4><p>Lake Maxinkuckee. Fishing boats, kayaks and paddleboards, plus pontoons, at 3000 E Shore Dr on the east shore.</p><p><a href="https://www.culvermarina.com/rentals" target="_blank" rel="noopener">culvermarina.com/rentals &rarr;</a></p></div>
+<h2>Before you book</h2>
+<p><strong>Season:</strong> most liveries and lake rentals run April through October. In winter they are closed — plan the trip, don't drive out. <strong>Water levels:</strong> river liveries close when the river is too high; call or check the outfitter's site the morning of. <strong>License:</strong> you still need one at 18+, even from a rental boat — see <a href="first-trip.html">your first trip</a> for prices. <strong>Fishing from the boat:</strong> fine on the canoe and kayak trips listed here, but ask first — some tube floats don't allow it. <strong>What to bring:</strong> rod, tackle, license, sunscreen, water, and a dry bag for the phone. The outfitter supplies the boat, paddle and life jacket.</p>
+<h2>Frequently asked questions</h2>
+<h3>Do I need a fishing license if I fish from a rental kayak?</h3>
+<p>Yes. Indiana requires a fishing license at 18 or older on any water, rental boat included. Resident annual $23, nonresident $60, 1-day $10/$15. See the first-trip page for the full list.</p>
+<h3>Do the liveries provide life jackets and paddles?</h3>
+<p>Yes — the river liveries on this page include paddles and life jackets with every rental, and the lake rentals include safety gear too. Bring your own rod, tackle and license.</p>
+<h3>Can I fish from a rental canoe or kayak?</h3>
+<p>Yes, on most trips. Ray's Canoes &amp; Kayaks on the Tippecanoe and Pathfinder Outfitters around Bloomington both run fishing-friendly trips, and Pathfinder rents fishing kayaks. Ask the outfitter before you book — a few tube floats do not allow fishing.</p>
+<p class="golinks">Plan the trip: <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="gear.html">Gear guides</a></p>
+<p class="meta">Sources: each outfitter's own website, checked December 4, 2026. Links are plain links, not affiliate links — no rental program pays this site. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="lakes.html">all Indiana lakes</a>.</p>"""
+    return prose_page("Where to fish", "Canoe & kayak rentals in Indiana",
+                      "Float a river or paddle a lake without owning a boat — twelve verified Indiana canoe and kayak rentals, from Whitewater River liveries to hourly lake rentals, with shuttle service where it exists.",
+                      prose)
+
 def seasonal_calendar_body():
     prose = """<h2>When to fish what, in Indiana</h2>
 <p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
@@ -2003,6 +2047,10 @@ PAGES = [
      "title": "Maumee River Fishing Guide: Walleye Run, Hosey Dam & Smallmouth | Hoosier Fishing Directory",
      "blurb": "Maumee River fishing guide &mdash; Indiana's best spring walleye run in Fort Wayne, Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
      "keys": "maumee river fishing guide fort wayne walleye hosey dam"},
+    {"id": "rentals", "url": "canoe-kayak-rentals.html", "label": "None",
+     "title": "Canoe & Kayak Rentals in Indiana: River Liveries & Lake Rentals | Hoosier Fishing Directory",
+     "blurb": "Twelve verified Indiana canoe and kayak rentals — Whitewater River and Blue River liveries, White River and Tippecanoe floats, and hourly kayak rentals on Eagle Creek, Geist, Patoka and Maxinkuckee.",
+     "keys": "canoe kayak rental indiana livery whitewater blue river white river tippecanoe eagle creek geist patoka"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2370,6 +2418,10 @@ def main():
          "Maumee River Fishing Guide: Walleye Run, Hosey Dam & Smallmouth | Hoosier Fishing Directory",
          "Indiana's best spring walleye run &mdash; the Maumee from Fort Wayne to the Ohio line, with Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
          maumee_river_body())
+    page("canoe-kayak-rentals.html",
+         "Canoe & Kayak Rentals in Indiana: River Liveries & Lake Rentals | Hoosier Fishing Directory",
+         "Float a river or paddle a lake without owning a boat — twelve verified Indiana canoe and kayak rentals, from Whitewater River liveries to hourly lake rentals, with shuttle service where it exists.",
+         canoe_kayak_rentals_body(), faq=RENTALS_FAQ)
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2458,7 +2510,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (39, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run)
+## Pages (40, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Maumee River (rotated Dec 4, 2026 — was Eagle Creek Reservoir)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -2480,6 +2532,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html`, `maumee-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
+- `canoe-kayak-rentals.html` — 12 verified canoe & kayak rentals (8 river liveries with shuttle trips, 4 hourly lake rentals); all links plain, no affiliate programs; sources are each outfitter's own site, checked Dec 4, 2026. Held over as verified-but-not-listed: Whitewater Canoe Rental (Whitewater River, 2nd outfitter), Gilligan's Boats (Patoka Lake, 2nd marina), Chain O'Lakes State Park boat rental (Albion). Left out as unverified: Brookville Lake marinas for kayaks specifically (DNR lists Quakertown Marina + Kent's Harbor for kayak/paddleboard rentals, but Kent's Harbor's own site lists only pontoon/ski boats and points kayakers at Morgan's/Whitewater); Morse Reservoir (no rental found); Tippecanoe River State Park itself (does NOT rent boats — confirmed); Sugar Creek liveries (Crawfordsville area — excluded, site stays anonymous).
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
