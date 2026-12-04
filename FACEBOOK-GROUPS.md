@@ -26,6 +26,11 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 - Fishing Northeast Indiana: nothing new since Nov 25.
 - No replies posted anywhere; no group original posts made (none due — 15-day rule, none posted yet).
 
+## Comments/questions re-checked Dec 4, 2026 (~10:17–10:19 AM, facebook-cli — scheduled re-run of the same day's job)
+- No new posts in any of the 4 public groups since the 8:13 AM check (0 posts, min-timestamp 08:15 EST).
+- Page's Dec 1 Christmas gifts post: still 0 comments / 0 reactions / 0 shares, 11 lifetime views.
+- No replies posted; no group posts made. Bass Fishing membership still pending (not re-verified — private group, connector can't see it).
+
 ## Comments/questions checked Dec 3, 2026 (~10:33–10:40 AM, browser)
 - Page's Dec 1 Christmas gifts post: no comments.
 - Indiana Catfishing: only discussion posts since Dec 2 (biggest-catfish-lost thread; "how much does this fish weigh?" already answered 15–18 lbs) — no genuine unanswered question, no reply.
