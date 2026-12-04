@@ -17,6 +17,15 @@ Facebook's Dec 1 block is gone. All five groups joined or pending as the Page; n
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
 
+## Comments/questions checked Dec 4, 2026 (~8:13–8:15 AM, facebook-cli)
+- Page's only post (Dec 1 Christmas gifts): 0 comments, 0 reactions, 0 shares.
+- Indiana Catfishing: new since Dec 3 — Dec 4 winter ice-fishing discussion thread (3 comments, discussion prompt, no directory question), Dec 4 photo-vote promo, Dec 3 "guess the catfish age" game, Dec 3 "back out soon" post. No genuine unanswered question, no reply.
+- Indiana crappie fishing: new since Dec 3 — guide-service availability promo, "fish were really scattered today" report (1 comment), dinner photo, meme. No unanswered question. Participation request status not re-verified today (connector reads as the personal account; Dec 3 browser check had it pending).
+- Indiana Bass Fishing: private-group feed not visible via the connector (personal account is not a member) — membership still pending per the Dec 3 browser check, not re-verified today.
+- Creek, River & Lake Reports: nothing new since Dec 1 (latest is the Dec 1 smallie catch report).
+- Fishing Northeast Indiana: nothing new since Nov 25.
+- No replies posted anywhere; no group original posts made (none due — 15-day rule, none posted yet).
+
 ## Comments/questions checked Dec 3, 2026 (~10:33–10:40 AM, browser)
 - Page's Dec 1 Christmas gifts post: no comments.
 - Indiana Catfishing: only discussion posts since Dec 2 (biggest-catfish-lost thread; "how much does this fish weigh?" already answered 15–18 lbs) — no genuine unanswered question, no reply.

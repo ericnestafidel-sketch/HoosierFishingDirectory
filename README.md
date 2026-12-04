@@ -55,13 +55,17 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 ## Money / affiliates (Dec 3, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
-- Dick's via CJ: PENDING (applied Nov 27, 2026). No Dick's links yet.
+- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 4, still pending, 2% sale). Rawlings via CJ: PENDING (applied Nov 29, 2% sale). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Expedia via CJ declined Nov 29, 2026.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
-  Re-checked Dec 3: ticket #933268 still In Progress, no reply from Impact's
-  Market Approval Team since Carol Wang's Dec 1 10:29 PM escalation; ticket
-  933949 merged into 933268 and Closed. Fanatics still Approved (8%&ndash;12%,
+  Re-checked Dec 4: ticket #933268 got a reply Dec 3, 7:46 PM EST (Carol Wang) —
+  the rescreen did NOT approve Marketplace access: traffic on the domain and
+  social accounts "doesn't quite meet the minimum requirements just yet."
+  Ticket status is now "Awaiting your response"; Marketplace still blocked, do
+  NOT apply to Bass Pro. Next re-evaluation only once traffic/indexing has
+  grown — replying now with no new traffic evidence would get the same answer.
+  Ticket 933949 merged into 933268 and Closed. Fanatics still Approved (8%&ndash;12%,
   7-day cookie).
 - AvantLink: DENIED Dec 1, 2026 (application 1691901 — "website or affiliate
   model did not appear to be a fit"). Pure Fishing and Simms cannot be applied
@@ -71,18 +75,19 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   not in Awin; checked Sovrn Dec 2 — NOT listed there either. No Karl's
   program found anywhere yet.
 - Sovrn Commerce: account exists but still "Under review" (site review
-  pending, Dec 2). Closest bait merchants on Sovrn: Baits.com (10%),
+  pending, re-checked Dec 4, no change). Closest bait merchants on Sovrn: Baits.com (10%),
   Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
-  30-day, pending); re-checked Dec 3: still Pending (Awin "application still
-  pending" nudge Dec 3, 6:55 AM), terms confirmed 2%, 30-day cookie, 45-day
+  30-day, pending); re-checked Dec 4: still Pending, terms confirmed 2%, 30-day cookie, 45-day
   auto-validation, Marine SKUs excluded. Rakuten Advertising account EXISTS
   (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
   Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches),
   so do not keep checking Rakuten for it; watch the Rakuten account for other
-  advertisers. No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: PENDING — stay links are plain search links for now.
+  advertisers. Dec 4: Scheels Sports (MID 53843) shows "Partnership pending
+  approval" in Rakuten — watch it; Orvis, Bass Pro Shops &amp; Cabela's Canada,
+  SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
+- Booking.com via CJ: PENDING (applied Nov 30, Lead 4%; re-checked Dec 4) — stay links are plain search links for now. Priceline.com and RVShare also pending via CJ (applied Nov 30).
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
