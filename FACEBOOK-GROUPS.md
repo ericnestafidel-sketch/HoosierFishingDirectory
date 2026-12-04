@@ -38,6 +38,15 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 - Page's Dec 1 Christmas gifts post: still 0 comments / 0 reactions / 0 shares, 11 lifetime views.
 - No replies posted; no group posts made. Bass Fishing membership still pending (not re-verified — private group, connector can't see it).
 
+## Comments/questions re-checked Dec 4, 2026 (~1:44–1:48 PM EST, facebook-cli + browser — midday re-run)
+- Indiana Catfishing: nothing new since the 10:19 AM check that is a genuine question — the Dec 4 ice-fishing discussion thread is now at 9 comments, and a 10:17 AM discussion prompt ("Whiskers, spotted belly...") has 1 comment; no reply warranted.
+- Indiana crappie fishing: one photo-only post (empty text, 07:53 AM), 0 comments. No question.
+- Creek, River & Lake Reports: latest is still the Dec 3 evening catch report (60° December fishing, North Central Indiana). No question.
+- Fishing Northeast Indiana: nothing new since Nov 25 apart from our own pending share (below).
+- Page posts (facebook-cli, ~1:44 PM): Canoe & Kayak Rentals post (Dec 4, 11:50 AM) — 2 lifetime views, 1 engagement, 1 share (the group share), 0 comments, 0 reactions, 0 link clicks. Christmas gifts post (Dec 1) — 11 lifetime views, 1 click, 0 comments.
+- Group share status (browser, ~1:47 PM): the Canoe & Kayak Rentals share in Fishing Northeast Indiana is STILL pending admin approval — group header shows "Pending admin approval — 1 post"; "Your content" shows it as Pending, posted 1h ago. Not live in the group feed yet. Browser session initially acted as Hoosier Small-Town Weekends Page — switched to Hoosier Fishing Directory before checking (verified by "H" avatar / "Comment as Hoosier Fishing Directory"). No post/comment/reply made.
+- No replies posted anywhere; no group original posts made.
+
 ## Comments/questions checked Dec 3, 2026 (~10:33–10:40 AM, browser)
 - Page's Dec 1 Christmas gifts post: no comments.
 - Indiana Catfishing: only discussion posts since Dec 2 (biggest-catfish-lost thread; "how much does this fish weigh?" already answered 15–18 lbs) — no genuine unanswered question, no reply.

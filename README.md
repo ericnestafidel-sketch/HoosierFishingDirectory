@@ -150,10 +150,10 @@ Expect indexing to take weeks; the sitemap does most of the work over time.
 
 Apply the first time the site qualifies: 15-30+ original pages,
 About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
-The site now has 39 pages — the page bar is met; the traffic bar cleared
-Dec 3 (27 visitors / 48 views in 7 days across 3 days as of Dec 4), and the only blocker
+The site now has 40 pages — the page bar is met; the traffic bar cleared
+Dec 3 (31 visitors / 53 views in 7 days as of Dec 4 ~1:47 PM), and the only blocker
 left is indexing (0 pages indexed as of Dec 4; Search Console last read the
-sitemap Dec 3, when it listed 37 pages — the 39-page sitemap is live now).
+sitemap Dec 3, when it listed 37 pages — the live sitemap now lists 40 URLs).
 See ADSENSE-READINESS.md for the daily check. DO NOT apply until indexing clears (≥2 pages indexed).
 Do NOT use baseball's pub ID (pub-5227007751752536) — that is baseball's.
 
