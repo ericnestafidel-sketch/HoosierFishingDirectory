@@ -26,6 +26,13 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 - Fishing Northeast Indiana: nothing new since Nov 25.
 - No replies posted anywhere; no group original posts made (none due — 15-day rule, none posted yet).
 
+## Page post + group share Dec 4, 2026 (weekly link refresh)
+- Page post published ~11:47 AM (facebook-cli): new Canoe & Kayak Rentals page (12 verified Indiana rental listings). Post: https://facebook.com/61596753075732/posts/pfbid02aYauC6TNNaJrcJvrNYs1cSVE7Zu6WC4Bq7cNGDyyMbjHqNQpB9dKSQfz1MfN1KPSl/
+- Shared into Fishing Northeast Indiana only (~12:00 PM, browser): first original post in that group — PENDING admin approval. Pending URL: https://www.facebook.com/groups/533605530622028/pending_posts/2102210877094811 (becomes a regular post URL once approved). Next original post in this group due Dec 19, 2026 or later (15-day rule).
+- Lesson: the browser session was acting as the Hoosier Softball Diamond Directory Page at the start — switched to Hoosier Fishing Directory before sharing (verified by the "You're now acting as Hoosier Fishing Directory" notice). Always confirm the acting Page before any group share.
+- Not posted: Indiana Catfishing (self-promotion forbidden), crappie + bass groups (membership/participation still pending).
+- Pinterest Dec 4 (browser, @hoosierdiamonddirectory): 3 pins published — "Christmas Gifts for Anglers" https://www.pinterest.com/pin/245516617183140373/ (board Fishing Gear), "Monroe Lake Fishing Guide" https://www.pinterest.com/pin/245516617183140426/, "Patoka Lake Fishing Guide" https://www.pinterest.com/pin/245516617183140526/ (both board Indiana Fishing Spots). NOTE: pin-christmas-gifts.jpg is byte-identical to pin-patoka.jpg (same lake photo) — the Christmas pin went live with a lake image, not a Christmas image. Needs a proper Christmas pin image before re-pinning that article.
+
 ## Comments/questions re-checked Dec 4, 2026 (~10:17–10:19 AM, facebook-cli — scheduled re-run of the same day's job)
 - No new posts in any of the 4 public groups since the 8:13 AM check (0 posts, min-timestamp 08:15 EST).
 - Page's Dec 1 Christmas gifts post: still 0 comments / 0 reactions / 0 shares, 11 lifetime views.
@@ -49,4 +56,5 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 Indiana Fly Fishing (Private, 4.7K), Indiana River Fishing (Private, 8.2K), indiana hoosier fishing (Private, 4.7K), Indiana Kayak Anglers (Public, 6.2K), Indiana Fishing Tournaments (Public, 5.6K), Northern Indiana Fishing Buddies (Public, 679).
 
 ## Last original post per group
-_None yet — no group posts made. Record date + post link here after each group post._
+- Fishing Northeast Indiana: Dec 4, 2026 (shared Canoe & Kayak Rentals Page post; pending admin approval). Next due Dec 19, 2026 or later.
+- Indiana Catfishing, Indiana crappie fishing, Indiana Bass Fishing, Creek/River & Lake Reports: none yet.
