@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-03"
+TODAY = "2026-12-04"
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -72,7 +72,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "wawasee-lake.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "maxinkuckee-lake.html", "geist-reservoir.html", "eagle-creek-reservoir.html",
-         "white-river.html", "st-joseph-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
+         "white-river.html", "st-joseph-river.html", "maumee-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
          "contact.html", "about.html"}
 
 def header(current):
@@ -360,13 +360,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Eagle Creek Reservoir">
+        <div class="feature" aria-label="Featured: Maumee River">
           <div>
-            <h2>Featured spot: Eagle Creek Reservoir</h2>
-            <p><strong>One of Indiana's best white crappie lakes, inside Indianapolis</strong> &mdash; 1,350 acres in Eagle Creek Park with a 10-horsepower limit that keeps the water quiet, a fishing pier and miles of bank access, and channel catfish and largemouth bass alongside the crappie. Launch at the 42nd Street ramp, or fish the pier on a spring evening.</p>
+            <h2>Featured spot: Maumee River</h2>
+            <p><strong>Indiana's best spring walleye run, in Fort Wayne</strong> &mdash; the Maumee forms downtown where the St. Joseph and St. Marys meet, then runs about 24 miles to the Ohio line. Below Hosey Dam, DNR electrofishing found almost one walleye per minute, and the March&ndash;April run pulls fish upriver from Ohio. Smallmouth, sauger, white bass and flatheads fill the rest of the year.</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="eagle-creek-reservoir.html" style="text-decoration:none; display:inline-flex; align-items:center;">Eagle Creek Reservoir guide</a>
+            <a class="btn light" href="maumee-river.html" style="text-decoration:none; display:inline-flex; align-items:center;">Maumee River guide</a>
           </div>
         </div>
 
@@ -826,7 +826,7 @@ def rivers_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana rivers &amp; creeks</h1>
         <p class="lede">Nine verified Indiana rivers and creeks &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs &mdash; with the access points, species and seasons that matter. Wade carefully, watch dam releases, and confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="maumee-river.html">Maumee River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1808,6 +1808,25 @@ def st_joseph_river_body():
                       "Indiana's Lake Michigan steelhead river &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries the rest of the year.",
                       prose)
 
+def maumee_river_body():
+    eats = eat_block("Maumee River", EATS["Maumee River"])
+    prose = """<h2>At a glance</h2>
+<p><strong>Where:</strong> the Maumee River from downtown Fort Wayne &mdash; where the St. Joseph and St. Marys meet &mdash; northeast about 24 miles to the Ohio line, on its way to Lake Erie. <strong>Species:</strong> walleye (the draw), sauger, smallmouth bass, channel and flathead catfish, white bass and freshwater drum. The river is shallow and wadeable in summer, and the spring walleye run is the best in Indiana.</p>
+<h2>Access points</h2>
+<p><strong>Hosey Dam (Maumee River Dam), below Anthony Blvd</strong> &mdash; the hottest walleye spot in the state. DNR electrofishing below the dam found almost one walleye per minute, and DNR biologist Jed Pearson is quoted describing catch rates far above what biologists consider successful, with anglers regularly taking 20&ndash;30 walleye in a short session. Bank access is limited &mdash; steep banks near the Anthony Boulevard bridge &mdash; so plan it, don't wing it. <strong>North River Road parks</strong> &mdash; several free park lots along North River Road east of Fort Wayne, with bank access and the Maumee Pathway running alongside the river. <strong>Boat ramp, about 5 miles down River Road</strong> &mdash; the nearest public ramp; launch here and motor upstream toward the dam. <strong>New Haven</strong> &mdash; access on the east end of the Indiana stretch, near the Ohio line.</p>
+<h2>What bites when</h2>
+<p><strong>Spring (March&ndash;April):</strong> the walleye run peaks as fish move upriver from Ohio to the dam &mdash; jig-and-twister combos in bright colors, blade baits in cold water. This is the run the river is known for; expect company at Hosey Dam on a March weekend. <strong>Summer:</strong> the river runs low and clear and is wadeable in stretches &mdash; smallmouth on soft plastics on jigheads, white bass on spinnerbaits, channel cats on summer nights. <strong>Fall (September&ndash;October):</strong> the fall walleye feed is a second, less-crowded season below the dam, with jigs tipped with minnows the standard. Limits that matter here: walleye 6 a day combined walleye/sauger/saugeye, 16-inch minimum north of SR 26. Black bass: 5 a day combined, with the 12&ndash;15 inch slot protected on rivers. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
+<h2>Rules &amp; the state line</h2>
+<p>The Maumee crosses into Ohio at New Haven &mdash; an Indiana license does not cover Ohio water, and Ohio requires a license at 16 and older, so if you fish downstream of the state line you need an Ohio license. An Indiana license is required for any Indiana water if you are 18 or older. The well-known fall walleye fishing downstream is mostly Ohio water; in Indiana, keep to the Fort Wayne/Hosey Dam stretch. Watch flows after rain &mdash; the river rises fast and the dam tailwater is no place to wade when it's up.</p>
+<h2>Boat vs bank</h2>
+<p>Most Maumee fishing in Indiana is bank fishing &mdash; the parks along North River Road, the Pathway, and the dam. The boat option is the ramp about five miles down River Road, motoring upstream. Wading is a summer game: the river is shallow enough in places to wade when flows are low, but the dam tailwater and the steep-bank stretches are not wading water. Bring waders for the bank &mdash; the banks are muddy after rain and the best casting spots are rarely the dry ones.</p>
+<p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + eats + """
+<p class="meta">Sources: <a href="https://www.indianafishing.guide/guides/best-fishing-spots-near-fort-wayne/" target="_blank" rel="noopener">Best fishing spots near Fort Wayne</a> &middot; <a href="https://www.visitfortwayne.com/blog/stories/post/fishing-fort-waynes-rivers/" target="_blank" rel="noopener">Guide to fishing in Fort Wayne</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+    return prose_page("Where to fish", "Maumee River fishing guide",
+                      "Indiana's best spring walleye run &mdash; the Maumee from Fort Wayne to the Ohio line, with Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
+                      prose)
+
 def seasonal_calendar_body():
     prose = """<h2>When to fish what, in Indiana</h2>
 <p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
@@ -1980,6 +1999,10 @@ PAGES = [
      "title": "St. Joseph River Fishing Guide: Steelhead, Salmon & Smallmouth | Hoosier Fishing Directory",
      "blurb": "St. Joseph River fishing guide &mdash; Indiana's Lake Michigan steelhead river, salmon and steelhead runs through South Bend and Mishawaka, plus smallmouth bass May to October.",
      "keys": "st joseph river fishing guide steelhead salmon south bend mishawaka smallmouth"},
+    {"id": "maumee-river", "url": "maumee-river.html", "label": "None",
+     "title": "Maumee River Fishing Guide: Walleye Run, Hosey Dam & Smallmouth | Hoosier Fishing Directory",
+     "blurb": "Maumee River fishing guide &mdash; Indiana's best spring walleye run in Fort Wayne, Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
+     "keys": "maumee river fishing guide fort wayne walleye hosey dam"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2050,7 +2073,7 @@ FINDER_SPOTS = [
      ["bass", "walleye", "catfish"], ["boat", "shore", "wade"], ["Lafayette"]),
     ("St. Joseph River", "st-joseph-river.html", "River", "North",
      ["trout", "bass", "walleye", "pike", "muskie"], ["boat", "shore", "wade"], ["South Bend"]),
-    ("Maumee River", "rivers.html", "River", "North",
+    ("Maumee River", "maumee-river.html", "River", "North",
      ["walleye", "bass", "catfish"], ["boat", "shore"], ["Fort Wayne"]),
     ("Sugar Creek", "rivers.html", "River", "Central",
      ["bass", "catfish"], ["shore", "wade"], ["Lafayette"]),
@@ -2343,6 +2366,10 @@ def main():
          "St. Joseph River Fishing Guide: Steelhead, Salmon & Smallmouth | Hoosier Fishing Directory",
          "Indiana's Lake Michigan steelhead river &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries the rest of the year.",
          st_joseph_river_body())
+    page("maumee-river.html",
+         "Maumee River Fishing Guide: Walleye Run, Hosey Dam & Smallmouth | Hoosier Fishing Directory",
+         "Indiana's best spring walleye run &mdash; the Maumee from Fort Wayne to the Ohio line, with Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
+         maumee_river_body())
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2400,7 +2427,7 @@ def main():
     for g in ["monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
               "wawasee-lake.html", "maxinkuckee-lake.html", "geist-reservoir.html",
               "wabash-river.html", "tippecanoe-river.html", "white-river.html",
-              "st-joseph-river.html"]:
+              "st-joseph-river.html", "maumee-river.html"]:
         add_plan_trip(g)
 
     urls = [p["url"] for p in PAGES]
@@ -2431,9 +2458,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (38, Dec 3, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run)
+## Pages (39, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Eagle Creek Reservoir (rotated Dec 3, 2026 — was St. Joseph River)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Maumee River (rotated Dec 4, 2026 — was Eagle Creek Reservoir)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2450,7 +2477,7 @@ Contact: hoosierdiamonddirectory@gmail.com
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
 - `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html`, `eagle-creek-reservoir.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
-- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html` — deep river guides (access
+- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html`, `maumee-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
@@ -2527,6 +2554,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #2 is Lake Wawasee (Dec 1, 2026 daily run),
 #3 is St. Joseph River (Dec 2, 2026 daily run),
 #4 is Eagle Creek Reservoir (Dec 3, 2026 daily run).
+#5 is Maumee River (Dec 4, 2026 daily run).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2555,13 +2583,14 @@ then request indexing 1-2 pages/day in this order:
 36. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
 37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
 38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
+39. `/maumee-river.html` (new Dec 4, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
 
 Apply the first time the site qualifies: 15-30+ original pages,
 About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
-The site now has 38 pages — the page bar is met; the traffic bar cleared
+The site now has 39 pages — the page bar is met; the traffic bar cleared
 Dec 3 (26 visitors / 47 views in 7 days across 3 days), and the only blocker
 left is indexing (0 pages indexed as of Dec 3). See ADSENSE-READINESS.md for
 the daily check. DO NOT apply until indexing clears (≥2 pages indexed).

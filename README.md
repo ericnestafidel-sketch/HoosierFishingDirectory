@@ -9,9 +9,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (38, Dec 3, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run)
+## Pages (39, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Eagle Creek Reservoir (rotated Dec 3, 2026 — was St. Joseph River)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Maumee River (rotated Dec 4, 2026 — was Eagle Creek Reservoir)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -28,7 +28,7 @@ Contact: hoosierdiamonddirectory@gmail.com
   `best-fishing-line.html` (5), `best-tackle-box.html` (5)
 - `monroe-lake.html`, `patoka-lake.html`, `brookville-lake.html`, `wawasee-lake.html`, `maxinkuckee-lake.html`, `geist-reservoir.html`, `eagle-creek-reservoir.html` — deep lake
   guides (ramps, species by season, shore access, stays & eats, gear links)
-- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html` — deep river guides (access
+- `wabash-river.html`, `tippecanoe-river.html`, `white-river.html`, `st-joseph-river.html`, `maumee-river.html` — deep river guides (access
   points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
@@ -105,6 +105,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #2 is Lake Wawasee (Dec 1, 2026 daily run),
 #3 is St. Joseph River (Dec 2, 2026 daily run),
 #4 is Eagle Creek Reservoir (Dec 3, 2026 daily run).
+#5 is Maumee River (Dec 4, 2026 daily run).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -133,13 +134,14 @@ then request indexing 1-2 pages/day in this order:
 36. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
 37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
 38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
+39. `/maumee-river.html` (new Dec 4, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
 
 Apply the first time the site qualifies: 15-30+ original pages,
 About/Contact/Privacy live, clean nav, no placeholders, steady traffic.
-The site now has 38 pages — the page bar is met; the traffic bar cleared
+The site now has 39 pages — the page bar is met; the traffic bar cleared
 Dec 3 (26 visitors / 47 views in 7 days across 3 days), and the only blocker
 left is indexing (0 pages indexed as of Dec 3). See ADSENSE-READINESS.md for
 the daily check. DO NOT apply until indexing clears (≥2 pages indexed).
