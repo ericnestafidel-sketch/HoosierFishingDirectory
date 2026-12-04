@@ -71,7 +71,9 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 - AvantLink: DENIED Dec 1, 2026 (application 1691901 — "website or affiliate
   model did not appear to be a fit"). Pure Fishing and Simms cannot be applied
   until an AvantLink account exists; only route offered is a merchant
-  invitation. Re-apply once the site is more established.
+  invitation. Re-apply once the site is more established. Pure Fishing is NOT
+  on CJ (CJ advertiser lookup Dec 4 returned no such advertiser) — it was only
+  ever an AvantLink prospect.
 - Tackle Warehouse: NO program found (Awin + AvantLink checked). Karl's:
   not in Awin; checked Sovrn Dec 2 — NOT listed there either. No Karl's
   program found anywhere yet.
@@ -86,9 +88,10 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches),
   so do not keep checking Rakuten for it; watch the Rakuten account for other
   advertisers. Dec 4: Scheels Sports (MID 53843) shows "Partnership pending
-  approval" in Rakuten — watch it; Orvis, Bass Pro Shops &amp; Cabela's Canada,
+  approval" in Rakuten — re-checked Dec 4, still pending; public baseline 2–5%
+  last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: PENDING (applied Nov 30, Lead 4%; re-checked Dec 4) — stay links are plain search links for now. Priceline.com and RVShare also pending via CJ (applied Nov 30).
+- Booking.com via CJ: PENDING (applied Nov 30, Lead 4%; re-checked Dec 4, still pending) — stay links are plain search links for now. NOTE Dec 4: a US-filtered CJ search showed no Booking.com application — known filter artifact (Booking.com B.V. is Netherlands-registered, drops out of US-filtered lists; same artifact hit the baseball directory this morning), NOT a withdrawn application. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%) and RVShare pending (applied Nov 30; Sale 4% + $5.00), both re-checked Dec 4.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
