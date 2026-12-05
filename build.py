@@ -208,20 +208,61 @@ def prose_page(crumb, title, lede, prose_html):
         </div>
       </section>"""
 
+# --- stay links: Expedia Creator tracked links (Dec 5, 2026) for the 18
+# hotels found on Expedia; direct booking URLs for the 8 not listed there.
+# Booking.com via CJ was DECLINED Dec 4, 2026 — no Booking.com property links.
+# Keyed by the exact property name used in STAYS. (url, is_tracked)
+STAY_LINKS = {
+    "Fourwinds Lakeside Inn & Marina": ("https://expedia.com/affiliate/b61p58T", True),
+    "Acorn Resort": ("https://www.acornresort.com/", False),
+    "Graduate by Hilton Bloomington": ("https://expedia.com/affiliate/WW2xIJU", True),
+    "French Lick Springs Hotel": ("https://www.frenchlick.com/french-lick-springs-hotel.htm", False),
+    "Best Western Plus French Lick": ("https://expedia.com/affiliate/fwnDkkS", True),
+    "Comfort Suites French Lick": ("https://expedia.com/affiliate/C9NL5OR", True),
+    "Cobblestone Inn & Suites \u2013 Brookville": ("https://expedia.com/affiliate/P4usfRG", True),
+    "Stone Gate Vacation Cabins": ("https://stonegatecabins.com/", False),
+    "The Hermitage Bed and Breakfast": ("https://www.bbonline.com/united-states/indiana/brookville/hermitage.html", False),
+    "Oakwood Resort": ("https://expedia.com/affiliate/6Jwt3V4", True),
+    "Brook Pointe Resort": ("https://expedia.com/affiliate/LMijztZ", True),
+    "Inn By the Lake": ("https://www.innbtl.com/", False),
+    "The Clemens Vonnegut Jr. House": ("https://vonneguthouse.com/", False),
+    "Clarion Inn & Suites Northwest": ("https://expedia.com/affiliate/GJqxmMN", True),
+    "Fairfield by Marriott Inn & Suites Indianapolis Fishers": ("https://expedia.com/affiliate/h2Rg6zu", True),
+    "Hampton Inn & Suites Indianapolis-Fishers": ("https://expedia.com/affiliate/Empq75V", True),
+    "Charley Creek Inn": ("https://www.charleycreekinn.com/", False),
+    "Hampton Inn Wabash": ("https://expedia.com/affiliate/kTxZdkd", True),
+    "Holiday Inn Express Wabash": ("https://expedia.com/affiliate/ouPx8z0", True),
+    "Best Western Circus City Inn": ("https://expedia.com/affiliate/JIU5eIX", True),
+    "Knights Inn Peru": ("https://expedia.com/affiliate/OeaZacs", True),
+    "Holiday Inn Express & Suites Scottsburg": ("https://expedia.com/affiliate/wYawjo5", True),
+    "Hampton Inn & Suites Scottsburg": ("https://expedia.com/affiliate/21iN0Wy", True),
+    "Scenic View Lodge": ("https://scenicviewbloomington.com/lodge/", False),
+    "Holiday Inn Bloomington": ("https://expedia.com/affiliate/ulkrES0", True),
+    "Hampton Inn Bloomington": ("https://expedia.com/affiliate/8gWOlgl", True),
+}
+
 def stay_block(lake, town, stays):
-    """stays: list of (name, kind, booking_ss, vrbo_url_or_None, note)."""
+    """stays: list of (name, kind, booking_ss, vrbo_url_or_None, note).
+    booking_ss is no longer used for property cards (kept in the data);
+    each property's button comes from STAY_LINKS — a tracked Expedia link
+    where the hotel is listed there, else a direct link to its own site."""
     cards = ""
     for name, kind, ss, vrbo, note in stays:
-        bk = f"https://www.booking.com/searchresults.html?ss={ss.replace(' ', '+')}%2C+Indiana"
+        link, tracked = STAY_LINKS[name]
+        if tracked:
+            stay_line = f'<a href="{link}" target="_blank" rel="noopener sponsored">Check Rates on Expedia &rarr;</a>'
+        else:
+            stay_line = f'<a href="{link}" target="_blank" rel="noopener">Book direct &rarr;</a>'
         vrbo_line = f' &middot; <a href="{vrbo}" target="_blank" rel="noopener sponsored">Vrbo property &rarr;</a>' if vrbo else ""
-        cards += f"""<div class="staycard"><h4>{name}</h4><p>{kind} &mdash; {note}</p><p><a href="{bk}" target="_blank" rel="noopener">Check rates on Booking.com &rarr;</a>{vrbo_line}</p></div>"""
+        cards += f"""<div class="staycard"><h4>{name}</h4><p>{kind} &mdash; {note}</p><p>{stay_line}{vrbo_line}</p></div>"""
     return f"""<h3>Where to stay near {lake}</h3>
-<p>Stay close to the water and fish the first light. Booking.com links below are plain search links for now &mdash; the Booking.com affiliate application is still pending, so they earn the site nothing yet. Vrbo links, where shown, are tracked affiliate links through the Expedia Creator Program.</p>
+<p>Stay close to the water and fish the first light. Where a hotel is listed on Expedia, the button below is a tracked affiliate link through the Expedia Creator Program &mdash; a booking through it earns the site a small commission at no extra cost to you. Where a hotel is not on Expedia, the button links straight to the hotel&rsquo;s own booking page. Vrbo links, where shown, are tracked affiliate links through the same program.</p>
 {cards}
 <p class="meta">Staying in {town}? <a href="https://www.booking.com/searchresults.html?ss={town.replace(' ', '+')}%2C+Indiana" target="_blank" rel="noopener">Search all stays in {town} on Booking.com &rarr;</a></p>"""
 
-# --- stays: filled from verified research (Booking.com search links; Vrbo
-# tracked Creator Hub links, converted Dec 2, 2026) --------
+# --- stays: filled from verified research (Expedia Creator tracked links
+# for 18 hotels + direct booking URLs for 8, swapped in Dec 5, 2026;
+# Vrbo tracked Creator Hub links, converted Dec 2, 2026) --------
 # Vrbo prices are Vrbo's own "from $X" quotes as shown Dec 1, 2026 — date
 # dependent, not fixed rates. No Vrbo found for Salamonie or Hardy Lake.
 # Morse Reservoir stays were not covered in this research pass (follow-up).
@@ -1361,7 +1402,7 @@ HOW_PROSE = """<h2>One boring niche</h2>
 <h2>The loop</h2>
 <p><strong>Pick the niche.</strong> One topic people search daily. Not &ldquo;fishing&rdquo; &mdash; Indiana fishing: narrow enough to own, big enough to matter.</p>
 <p><strong>Ship pages.</strong> Each page answers one real search &mdash; a lake guide, a species page, a gear pick. Pages don&rsquo;t expire; they stack up like rent.</p>
-<p><strong>Money from referrals.</strong> Gear picks carry shop links. The site is in Amazon Associates, so the Amazon links on the gear pages carry a tracking tag &mdash; an angler who buys a rod through a guide pays the same price; the retailer pays the site a cut. Stay links work the same way &mdash; Vrbo is live through the Expedia Creator Program, and Booking.com is pending approval. See the <a href="disclosure.html">Affiliate Disclosure</a>.</p>
+<p><strong>Money from referrals.</strong> Gear picks carry shop links. The site is in Amazon Associates, so the Amazon links on the gear pages carry a tracking tag &mdash; an angler who buys a rod through a guide pays the same price; the retailer pays the site a cut. Stay links work the same way &mdash; Vrbo and Expedia hotel links are live through the Expedia Creator Program. Booking.com declined the site&rsquo;s affiliate application in December 2026, so there are no Booking.com links on the site&rsquo;s property cards. See the <a href="disclosure.html">Affiliate Disclosure</a>.</p>
 <h2>What it is not</h2>
 <p>It is not a guide service, a bait shop, or a store. It does not run trips, sell gear, or take a cut from any lake or lodge. Listings are picked for anglers, not for whoever pays &mdash; nobody currently pays for a featured spot, and the restaurants on this site pay nothing at all.</p>
 <p>This site is the sister of <a href="https://hoosier-diamond-directory.vercel.app/" target="_blank" rel="noopener">Hoosier Diamond Directory</a> (baseball), <a href="https://hoosier-softball-diamond-directory.vercel.app/" target="_blank" rel="noopener">Hoosier Softball Diamond Directory</a>, and <a href="https://hoosier-small-town-weekends.vercel.app/" target="_blank" rel="noopener">Hoosier Small-Town Weekends</a>, run the same way.</p>"""
@@ -1383,13 +1424,13 @@ PRIVACY_PROSE = f"""<h2>Short version</h2>
 <h2>Changes</h2>
 <p>If this policy changes, the &ldquo;last updated&rdquo; date above changes with it. Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>"""
 
-DISCLOSURE_PROSE = f"""<p>Last updated: December 1, 2026.</p>
+DISCLOSURE_PROSE = f"""<p>Last updated: December 5, 2026.</p>
 <h2>The plain version first</h2>
 <p>Some links on this site may earn the site a small commission if you buy or book through them. It never costs you extra, and it never changes what we recommend. As an Amazon Associate, Hoosier Fishing Directory earns from qualifying purchases.</p>
 <h2>How it works</h2>
 <p>Some of the product links on the gear pages &mdash; rods, reels, tackle, fish finders, waders &mdash; are affiliate links. If you click one and buy, the retailer pays this site a small commission at no extra cost to you. The price you pay is the same either way. Picks are chosen first, for fit and value; the link is added second. A link never makes a bad rod a good pick.</p>
 <h2>Current status &mdash; read this before you click</h2>
-<p>As of December 1, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ is pending</strong>, so stay links are plain search links for now and earn nothing. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. This page will be updated when any of that changes.</p>
+<p>As of December 5, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ was DECLINED December 4, 2026</strong>, so there are no Booking.com links on property cards; the town-level &ldquo;search all stays&rdquo; links are plain Booking.com search links that earn nothing. Do not reapply until around February 2027. <strong>Expedia hotel links are live through the Expedia Group Travel Creator Program</strong> (converted December 5, 2026): 18 hotels link to tracked Expedia affiliate links, and 8 hotels not listed on Expedia link straight to the hotel&rsquo;s own booking page, which earns nothing. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. This page will be updated when any of that changes.</p>
 <h2>Featured listings and sponsorships</h2>
 <p>No lake, lodge, restaurant or business currently pays for a featured spot on this site. If one ever does, it will be labeled as featured or sponsored on the listing itself &mdash; a paid spot never reads as an earned recommendation. Restaurants on this site pay nothing and earn the site nothing.</p>
 <h2>Questions</h2>
@@ -2614,7 +2655,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   approval" in Rakuten — the account's ONLY partnership (Approved filter
   returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: STATUS CONFLICT — unresolved Dec 5. Applied Nov 30, Lead 4%. The Dec 4 fishing check found no Booking.com row in a US-filtered CJ search and treated it as a filter artifact (Booking.com B.V. is Netherlands-registered, drops out of US-filtered lists) — PENDING, not withdrawn. The Dec 5 baseball check on the same shared CJ account (8139422) reports Booking.com declined Dec 4, reconfirmed. Next run: resolve with an UNFILTERED CJ advertiser/application list before changing any stay link. Stay links are plain search links for now; no Booking.com links on the site either way. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%) and RVShare pending (applied Nov 30; Sale 4% + $5.00), both re-checked Dec 5 (Priceline via the shared CJ account; RVShare Dec 4).
+- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links remain plain Booking.com search links. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%) and RVShare pending (applied Nov 30; Sale 4% + $5.00), both re-checked Dec 5 (Priceline via the shared CJ account; RVShare Dec 4).
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
