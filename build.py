@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-04"
+TODAY = "2026-12-05"
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -68,6 +68,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "disclosure.html", "articles.html", "article-winter-fishing-indiana.html",
          "article-best-bass-lures-indiana.html", "article-spring-crappie-indiana.html",
          "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
+         "article-largemouth-bass-indiana.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
@@ -362,13 +363,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Maumee River">
+        <div class="feature" aria-label="Featured: Largemouth bass in Indiana">
           <div>
-            <h2>Featured spot: Maumee River</h2>
-            <p><strong>Indiana's best spring walleye run, in Fort Wayne</strong> &mdash; the Maumee forms downtown where the St. Joseph and St. Marys meet, then runs about 24 miles to the Ohio line. Below Hosey Dam, DNR electrofishing found almost one walleye per minute, and the March&ndash;April run pulls fish upriver from Ohio. Smallmouth, sauger, white bass and flatheads fill the rest of the year.</p>
+            <h2>Featured: Largemouth bass in Indiana</h2>
+            <p><strong>Indiana's most popular game fish, lake by lake and season by season</strong> &mdash; where the big ones live, from Monroe's timber to Wawasee's weeds to Geist's docks, what changes when December water drops into the 40s, and the limits that apply (5 a day, 14 inches on lakes, 15 at Patoka).</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="maumee-river.html" style="text-decoration:none; display:inline-flex; align-items:center;">Maumee River guide</a>
+            <a class="btn light" href="article-largemouth-bass-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the bass guide</a>
           </div>
         </div>
 
@@ -1451,6 +1452,17 @@ ARTICLES = [
 <p>How to fish them in fall depends on the water temperature. While the water is still in the 60s and early 50s, cast large lures &mdash; big sinking plastic jerkbaits such as the Bull Dawg or Medusa, and topwater walk-the-dog baits such as a magnum Zara Spook &mdash; over deep-water drop-offs and along the edges of remaining weed beds, which still hold prey fish. Guides on Webster Lake report using heavy baitcasters with 90-pound braided line and wire leaders, and lures up to 10 ounces, and note that muskies will sometimes hit at boatside after a figure-eight. As the water cools to around 55 degrees, the deeper part of a lake like Webster turns over, the water fouls, and muskies head shallow to evade the turbid water &mdash; try 3&ndash;10 feet then. By late October, with water back to 48&ndash;50 degrees, fish move back out to open water, and many muskie hunters switch to live bait, such as suckers fished under a bobber or on a quick-strike rig. On Brookville, trolling crankbaits in the lake's many timbered coves is the approach DNR muskie reports note, and the lake has produced past state-record muskies topping 30 pounds and 47 inches.</p>
 <p>Fall bass round out the picture, and the pattern is the simplest of the three: follow the shad. On Monroe and Patoka, bass move shallow and feed aggressively in September and October, and the best approach is to fish main-lake points, creek-channel intersections, and areas where shad concentrate with spinnerbaits, crankbaits, and jerkbaits, then slow down with a jig on a specific point or break once you find fish. Some of the biggest bass of the year are caught in October, as fish put on weight for winter. As water cools further into November, expect fish to slide deeper and bites to slow &mdash; a jig or a slow-rolled spinnerbait fished thoroughly will out-fish a fast reaction bait on most days. Dress for the weather, watch for falling water levels on the flood-control reservoirs, and remember that a good fall day can turn cold fast once the sun drops.</p>
 <p><strong>The short version:</strong> cooling water (September 68&ndash;78&deg;F falling; October 55&ndash;68&deg;F) concentrates baitfish and triggers heavy feeding. Walleye: Brookville Lake (blade baits and jigging spoons in 20&ndash;35 feet; jig-and-minnow along structure; jerkbaits at night in October); Tippecanoe River below Oakdale Dam (1/4&ndash;3/8 oz jig tipped with a minnow, drifted or cast to current breaks); Maumee River at Fort Wayne below Hosey Dam (limited bank access &mdash; plan it, don't wing it). Muskie: Webster Lake, Barbee chain, Tippecanoe chain, Bruce Lake, and Brookville &mdash; all DNR-stocked. Large jerkbaits and topwater early in fall; shallow (3&ndash;10 feet) at turnover around 55&deg;F; live suckers in late fall. Limit is 1/day, 36 inches (44 inches at Webster/Backwater/Kiser) &mdash; confirm in the current DNR guide. Bass: spinnerbaits, crankbaits, and jerkbaits on points and shad concentrations; jigs when fish are holding on a specific break. Safety: stay back from dams, check flows below Oakdale and lake levels on the reservoirs, and confirm all limits in the current DNR guide.</p>"""),
+    dict(slug="article-largemouth-bass-indiana.html",
+         title="Largemouth bass in Indiana: where, when, and how to catch them",
+         date="December 5, 2026",
+         blurb="Indiana's most popular game fish, lake by lake and season by season — where the big ones live, what changes when the water turns cold, and the limits that apply.",
+         body="""<p>Largemouth bass is the fish most Indiana anglers start with and the one most of them never stop chasing. It lives in nearly every lake and river in the state, it eats within casting range of the bank for half the year, and it is one of the few Indiana game fish with no closed season &mdash; the bite runs all twelve months. This is the deep dive: where the good bass water is, how the bite changes with the seasons, and what the rules actually say.</p>
+<p>Start with the water, because Indiana bass fishing splits into two kinds and the fish behave differently in each. The big southern reservoirs &mdash; Monroe Lake (10,750 acres, the state's largest inland lake), Patoka Lake (about 8,800 acres), and Brookville Lake (5,260 acres) &mdash; are steep, timber-filled, and full of points, creek channels, and standing wood. Bass there relate to cover you can see: a laydown on a point, flooded brush in a creek arm, a stump row along a channel swing. The northern natural lakes &mdash; Lake Wawasee (3,410 acres, Indiana's largest natural lake), Maxinkuckee (1,910 acres), and the smaller glacial lakes &mdash; are shallower, clearer, and weed-driven, with lily pads, milfoil, and docks doing the work timber does down south. In between sit the metro reservoirs: Geist Reservoir (1,890 acres), where docks are the summer structure that matters most, and Eagle Creek Reservoir (about 1,350 acres), where riprap along the dam and the 56th Street causeway fishes like a river bank. The lure that wins depends on which kind of water you are standing on &mdash; our <a href="article-best-bass-lures-indiana.html">bass lures guide</a> matches lure to cover lake by lake.</p>
+<p>Spring is when bass are easiest to find, because the spawn pulls them shallow. When water climbs into the 50s, bass move from winter depth toward staging areas on secondary points and channel swings, and reaction baits earn their keep: spinnerbaits and lipless crankbaits worked slowly along the route into the coves. Once the water reaches the high 50s and low 60s, bass move onto beds in shallow cover, and the bite changes completely &mdash; a fish guarding a nest is not feeding, so slow down to a wacky-rigged Senko, a Texas-rigged creature bait, or a jig flipped tight into cover. Summer splits the day in two: dawn and dusk, bass push shallow to ambush bluegill and shad along weed edges, shorelines, and docks, and that is topwater time &mdash; buzzbaits, frogs, and walking baits. By midday most fish slide deeper or under shade, and deep-diving crankbaits, Carolina rigs, and football jigs around timber take over. Fall is the feeding season: bass follow shad onto main-lake points and windblown banks, and covering water with spinnerbaits and crankbaits beats picking apart one spot &mdash; some of the biggest bass of the year are caught in October, as fish put on weight for winter.</p>
+<p>December is the month that confuses people, because the weather turns and the bass seem to vanish. They don't. A December 4 report from Cagles Mill Lake put the water at about 46&deg;F, and at that temperature bass are deep, grouped up, and slow &mdash; but still eating. Fish the warmest part of the afternoon, slow everything down, and fish where the bait is: main-lake points, channel edges, and the deep side of docks and riprap. Small jigs, drop-shot rigs, and blade baits fished vertically or dragged slowly along the bottom are the December tools; a fast reaction bait burned past them mostly gets ignored. The same logic holds through the rest of winter: the fish are not gone, they are grouped up in the deepest holes, and a patient presentation in the right ten feet of water beats a fast one in the wrong hundred.</p>
+<p>The tackle is deliberately simple, and the site's gear guides cover it piece by piece: a medium-heavy spinning or baitcasting setup from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages, 12- to 15-pound fluorocarbon or 30-pound braid with a fluorocarbon leader, and a small box of the lures in the <a href="article-best-bass-lures-indiana.html">bass lures guide</a> &mdash; a couple of jigs, a squarebill crankbait, a spinnerbait, a topwater frog, and a pack of Senkos with wacky hooks. That box, fished in the right cover, catches bass on every lake on this site. Bank anglers should lean on spring above all: it is the one season the fish come to the bank, and the Paynetown causeway on Monroe and the riprap at Eagle Creek both put bass within casting range without a boat.</p>
+<p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide is 5 black bass per day &mdash; largemouth, smallmouth, and spotted bass combined &mdash; with a 14-inch minimum on lakes. On rivers and streams the same 5-fish bag applies, but as a slot: no bass from 12 to 15 inches may be kept, and no more than 2 over 15 inches. There are lake-specific exceptions, and the one that matters most is Patoka Lake, where largemouth have a 15-inch minimum instead of 14. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large females are the fish that make the next generation.</p>
+<p><strong>The short version:</strong> fish timber in the southern reservoirs (Monroe, Patoka, Brookville), weeds in the northern natural lakes (Wawasee, Maxinkuckee), and docks and riprap on the metro reservoirs (Geist, Eagle Creek). Spring means spinnerbaits and crankbaits pre-spawn, then wacky Senkos and jigs on beds. Summer means topwater at dawn and dusk, deep crankbaits and rigs midday. Fall means covering water where shad gather. December means slow, deep, and patient &mdash; small jigs and drop-shots on points and channel edges, fished in the warmest part of the day. Limit is 5 black bass a day, 14 inches on lakes (15 inches at Patoka), slot limit on rivers &mdash; confirm in the current DNR guide.</p>"""),
     dict(slug="article-christmas-gifts-anglers.html",
          title="Christmas gifts for anglers",
          date="December 1, 2026",
@@ -1979,6 +1991,10 @@ PAGES = [
      "title": "Best Bass Lures for Indiana Lakes | Hoosier Fishing Directory",
      "blurb": "Two kinds of Indiana water, two kinds of cover — timber down south, weeds up north. Match the lure to the cover and the season.",
      "keys": "bass lures senko crankbait jig spinnerbait topwater"},
+    {"id": "article-largemouth-bass", "url": "article-largemouth-bass-indiana.html", "label": "None",
+     "title": "Largemouth Bass in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
+     "blurb": "Indiana's most popular game fish, lake by lake and season by season — where the big ones live, what changes when the water turns cold, and the limits that apply.",
+     "keys": "largemouth bass indiana monroe patoka wawasee geist eagle creek december bass limits"},
     {"id": "article-spring-crappie", "url": "article-spring-crappie-indiana.html", "label": "None",
      "title": "Spring Crappie Fishing in Indiana | Hoosier Fishing Directory",
      "blurb": "The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
@@ -2510,9 +2526,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (40, Dec 4, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026)
+## Pages (41, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured spot: Maumee River (rotated Dec 4, 2026 — was Eagle Creek Reservoir)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured: Largemouth bass in Indiana (rotated Dec 5, 2026 — was Maumee River)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2538,7 +2554,8 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
 - `articles.html` + articles: `article-winter-fishing-indiana.html`,
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
-  `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`
+  `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
+  `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
@@ -2616,6 +2633,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #3 is St. Joseph River (Dec 2, 2026 daily run),
 #4 is Eagle Creek Reservoir (Dec 3, 2026 daily run).
 #5 is Maumee River (Dec 4, 2026 daily run).
+#6 is Largemouth bass in Indiana (Dec 5, 2026 daily run — first article feature).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2645,6 +2663,7 @@ then request indexing 1-2 pages/day in this order:
 37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
 38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
 39. `/maumee-river.html` (new Dec 4, 2026 daily run)
+40. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
