@@ -9,9 +9,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (41, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026)
+## Pages (42, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured: Largemouth bass in Indiana (rotated Dec 5, 2026 — was Maumee River)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured: Crappie in Indiana (rotated Dec 5, 2026 — was Largemouth bass in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -38,7 +38,8 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `articles.html` + articles: `article-winter-fishing-indiana.html`,
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
   `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
-  `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
+  `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
+  `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
@@ -122,6 +123,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #4 is Eagle Creek Reservoir (Dec 3, 2026 daily run).
 #5 is Maumee River (Dec 4, 2026 daily run).
 #6 is Largemouth bass in Indiana (Dec 5, 2026 daily run — first article feature).
+#7 is Crappie in Indiana (Dec 5, 2026 daily run — second species deep-dive).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -152,6 +154,7 @@ then request indexing 1-2 pages/day in this order:
 38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
 39. `/maumee-river.html` (new Dec 4, 2026 daily run)
 40. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
+41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

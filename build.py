@@ -69,6 +69,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-best-bass-lures-indiana.html", "article-spring-crappie-indiana.html",
          "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
          "article-largemouth-bass-indiana.html",
+         "article-crappie-indiana.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
@@ -404,13 +405,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Largemouth bass in Indiana">
+        <div class="feature" aria-label="Featured: Crappie in Indiana">
           <div>
-            <h2>Featured: Largemouth bass in Indiana</h2>
-            <p><strong>Indiana's most popular game fish, lake by lake and season by season</strong> &mdash; where the big ones live, from Monroe's timber to Wawasee's weeds to Geist's docks, what changes when December water drops into the 40s, and the limits that apply (5 a day, 14 inches on lakes, 15 at Patoka).</p>
+            <h2>Featured: Crappie in Indiana</h2>
+            <p><strong>Indiana's most generous bag limit and its most social panfish</strong> &mdash; black and white crappie, lake by lake and season by season, from the spring spawn to ice fishing at Salamonie, and the limits that apply (25 a day, no size limit statewide, 9 inches at Dogwood and Hardy).</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="article-largemouth-bass-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the bass guide</a>
+            <a class="btn light" href="article-crappie-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the crappie guide</a>
           </div>
         </div>
 
@@ -1504,6 +1505,16 @@ ARTICLES = [
 <p>The tackle is deliberately simple, and the site's gear guides cover it piece by piece: a medium-heavy spinning or baitcasting setup from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages, 12- to 15-pound fluorocarbon or 30-pound braid with a fluorocarbon leader, and a small box of the lures in the <a href="article-best-bass-lures-indiana.html">bass lures guide</a> &mdash; a couple of jigs, a squarebill crankbait, a spinnerbait, a topwater frog, and a pack of Senkos with wacky hooks. That box, fished in the right cover, catches bass on every lake on this site. Bank anglers should lean on spring above all: it is the one season the fish come to the bank, and the Paynetown causeway on Monroe and the riprap at Eagle Creek both put bass within casting range without a boat.</p>
 <p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide is 5 black bass per day &mdash; largemouth, smallmouth, and spotted bass combined &mdash; with a 14-inch minimum on lakes. On rivers and streams the same 5-fish bag applies, but as a slot: no bass from 12 to 15 inches may be kept, and no more than 2 over 15 inches. There are lake-specific exceptions, and the one that matters most is Patoka Lake, where largemouth have a 15-inch minimum instead of 14. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large females are the fish that make the next generation.</p>
 <p><strong>The short version:</strong> fish timber in the southern reservoirs (Monroe, Patoka, Brookville), weeds in the northern natural lakes (Wawasee, Maxinkuckee), and docks and riprap on the metro reservoirs (Geist, Eagle Creek). Spring means spinnerbaits and crankbaits pre-spawn, then wacky Senkos and jigs on beds. Summer means topwater at dawn and dusk, deep crankbaits and rigs midday. Fall means covering water where shad gather. December means slow, deep, and patient &mdash; small jigs and drop-shots on points and channel edges, fished in the warmest part of the day. Limit is 5 black bass a day, 14 inches on lakes (15 inches at Patoka), slot limit on rivers &mdash; confirm in the current DNR guide.</p>"""),
+    dict(slug="article-crappie-indiana.html",
+         title="Crappie in Indiana: where, when, and how to catch them",
+         date="December 5, 2026",
+         blurb="Indiana's most generous bag limit and its most social panfish — black and white crappie, lake by lake and season by season, from the spring spawn to ice fishing at Salamonie.",
+         body="""<p>Indiana is home to two species of crappie &mdash; black crappie and white crappie &mdash; and the DNR manages them jointly: one 25-fish daily bag, black and white combined, no closed season, and no statewide minimum size. That 25-fish bag is one of the most generous in the country, and it is why crappie is the fish that fills an Indiana cooler. Both species live in nearly every lake, pond, and slow river in the state, and both eat within casting range of the bank for much of the year. Black crappie lean toward clearer water and weed cover; white crappie tolerate murkier water and open reservoirs &mdash; but on most Indiana lakes you will catch both, often from the same brush pile.</p>
+<p>Start with the water, because Salamonie Lake is the best crappie water in the state and the DNR says so on its own Salamonie page: the reservoir offers excellent crappie fishing throughout the year. Mississinewa next door is the classic pairing, and the two reservoirs are fished as a pair for a reason. Monroe Lake, the state's largest inland lake, holds both species around standing timber, brush piles, and creek arms; Patoka Lake is often described as one of the best crappie lakes in the state in recent years, with large fish and abundant shallow brush. Brookville, Eagle Creek, Geist, and Wawasee all hold good crappie, and Hardy Lake belongs on the list too &mdash; with a 9-inch minimum there, unlike the rest of the state. In rivers, look for crappie in slow backwaters and creek mouths rather than in the main current; they are a still-water fish even when they live in a river.</p>
+<p>Spring is the famous season, and it gets its own guide on this site &mdash; our <a href="article-spring-crappie-indiana.html">spring crappie guide</a> covers the spawn in full, when warming water pulls scattered fish into shallow brush and the bank angler can keep up with the boat. Summer sends crappie deeper and tighter to cover: brush piles, standing timber, and dock shade in 8 to 15 feet, fished vertically or with a slip bobber set just above the cover. Fall is the other peak the DNR names &mdash; crappie move shallower again as baitfish gather in coves and creek arms, and jigs and minnows around docks and brush catch them through October and November. December is the month that tests patience: a December 4 report from Cagles Mill Lake put the water at about 46&deg;F with crappie at 3 to 5 feet &mdash; still catchable, but deep and slow, not moved up shallow. The move into the shallows is a spring spawn thing, not a December thing. Winter ends at the ice: Salamonie's ice fishing runs late December to late February at the SR 105 causeway, the Dora&ndash;New Holland area, and the beach, with small jigs fished vertically and patiently through the hole.</p>
+<p>The tackle is deliberately simple, and that is part of the appeal. A light spinning setup from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages, 4- to 6-pound line, and a small jig &mdash; typically 1/32- to 1/16-ounce tube or marabou jigs in chartreuse, pink, or white &mdash; fished under a slip bobber set just above the brush, or tipped with a live minnow. From a boat, spider-rigging several rods over a brush pile is the way to find scattered winter and summer fish; from the bank, lean on spring above all, and the rest of the year fish docks, causeways, riprap, and any brush within casting range. The <a href="tackle.html">tackle guide</a> covers the small jigs and bobbers in detail, and the <a href="species.html">species page</a> carries the site's crappie jig picks.</p>
+<p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide is 25 crappie per day &mdash; black and white combined &mdash; with no minimum size and no closed season. The possession limit is twice the daily bag, 50 fish. There are exceptions, and the ones that matter most are Dogwood Lake in Daviess County and Hardy Lake in Scott County, where a 9-inch minimum applies, and the Ohio River main stem, where the limit is 30 a day. A few small waters cap panfish combined at 15 a day. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the smallest ones either way, since the 8- to 10-inch fish are the ones that make the next generation.</p>
+<p><strong>The short version:</strong> two species, one 25-fish bag, no closed season. Fish Salamonie and Mississinewa first, then Monroe, Patoka, Brookville, and Eagle Creek. Spring means shallow brush and slip bobbers; summer means vertical jigs over brush in 8 to 15 feet; fall means following baitfish into the coves; December means slow and deep at 3 to 5 feet in 46-degree water; winter means ice fishing at Salamonie. Limit is 25 crappie a day, no size limit statewide (9 inches at Dogwood and Hardy), 30 on the Ohio River &mdash; confirm in the current DNR guide.</p>"""),
     dict(slug="article-christmas-gifts-anglers.html",
          title="Christmas gifts for anglers",
          date="December 1, 2026",
@@ -2036,6 +2047,10 @@ PAGES = [
      "title": "Largemouth Bass in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
      "blurb": "Indiana's most popular game fish, lake by lake and season by season — where the big ones live, what changes when the water turns cold, and the limits that apply.",
      "keys": "largemouth bass indiana monroe patoka wawasee geist eagle creek december bass limits"},
+    {"id": "article-crappie", "url": "article-crappie-indiana.html", "label": "None",
+     "title": "Crappie in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
+     "blurb": "Indiana's most generous bag limit and its most social panfish — black and white crappie, lake by lake and season by season, from the spring spawn to ice fishing at Salamonie.",
+     "keys": "crappie indiana black white salamonie mississinewa monroe patoka jig bobber ice fishing limits"},
     {"id": "article-spring-crappie", "url": "article-spring-crappie-indiana.html", "label": "None",
      "title": "Spring Crappie Fishing in Indiana | Hoosier Fishing Directory",
      "blurb": "The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
@@ -2567,9 +2582,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (41, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026)
+## Pages (42, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured: Largemouth bass in Indiana (rotated Dec 5, 2026 — was Maumee River)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured: Crappie in Indiana (rotated Dec 5, 2026 — was Largemouth bass in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2596,7 +2611,8 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `articles.html` + articles: `article-winter-fishing-indiana.html`,
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
   `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
-  `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
+  `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
+  `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
@@ -2680,6 +2696,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #4 is Eagle Creek Reservoir (Dec 3, 2026 daily run).
 #5 is Maumee River (Dec 4, 2026 daily run).
 #6 is Largemouth bass in Indiana (Dec 5, 2026 daily run — first article feature).
+#7 is Crappie in Indiana (Dec 5, 2026 daily run — second species deep-dive).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2710,6 +2727,7 @@ then request indexing 1-2 pages/day in this order:
 38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
 39. `/maumee-river.html` (new Dec 4, 2026 daily run)
 40. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
+41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
