@@ -38,6 +38,11 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 - BOTTOM LINE: only the crappie group has a visible pending participation request. Catfishing + Creek show the Page as able to compose/comment, but comments fail. Do NOT keep retrying comments in those groups blindly — next attempt only if something changes (e.g. a new question where a retry is cheap, one try max). The two drafted replies (crappie "moved up yet?", catfish cut-bait pick) stay on file in the Dec 5 run notes.
 - Pinterest Dec 5 (browser, @hoosierdiamonddirectory): 3 pins live, all verified on their own pin pages, board Indiana Fishing Spots, site links only — "Largemouth Bass in Indiana" https://www.pinterest.com/pin/245516617183186959/ (pin-largemouth-bass.jpg, Tipsaw Lake sunrise crop, new), "Eagle Creek Reservoir Fishing Guide" https://www.pinterest.com/pin/245516617183187088/ (pin-eagle-creek.jpg), "Brookville Lake Fishing Guide" https://www.pinterest.com/pin/245516617183187192/ (pin-best-lakes-brookville.jpg). Account was already signed in; no Google sign-in used. Pinterest appends ?utm_source=Pinterest&utm_medium=organic to Visit-site links; destinations are the correct site pages.
 
+## Comments/questions re-checked Dec 5, 2026 (~10:42 AM, facebook-cli — second run of the day)
+- No new posts in any of the 4 public groups since the 10:19 AM check (0 posts, min-timestamp 10:19 AM EST). No new questions; the two unanswered questions (crappie "moved up yet?", catfish bait pick) are unchanged — replies still blocked, no retry (see participation findings above).
+- Pinterest: 3 pins already published today — daily cadence met, none added.
+- Page publish already done today (largemouth bass deep-dive, verified live + in sitemap, 41 URLs).
+
 ## Comments/questions checked Dec 4, 2026 (~8:13–8:15 AM, facebook-cli)
 - Page's only post (Dec 1 Christmas gifts): 0 comments, 0 reactions, 0 shares.
 - Indiana Catfishing: new since Dec 3 — Dec 4 winter ice-fishing discussion thread (3 comments, discussion prompt, no directory question), Dec 4 photo-vote promo, Dec 3 "guess the catfish age" game, Dec 3 "back out soon" post. No genuine unanswered question, no reply.
