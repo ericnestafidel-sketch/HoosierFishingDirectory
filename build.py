@@ -2574,7 +2574,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 ## Money / affiliates (Dec 3, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
-- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 4, still pending, 2% sale). Rawlings via CJ: PENDING (applied Nov 29, 2% sale). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Expedia via CJ declined Nov 29, 2026.
+- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 5, still pending, 2% sale). Rawlings via CJ: PENDING (applied Nov 29, 2% sale; re-checked Dec 5, still pending). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Expedia via CJ declined Nov 29, 2026.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
@@ -2596,20 +2596,25 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   not in Awin; checked Sovrn Dec 2 — NOT listed there either. No Karl's
   program found anywhere yet.
 - Sovrn Commerce: account exists but still "Under review" (site review
-  pending, re-checked Dec 4, no change). Closest bait merchants on Sovrn: Baits.com (10%),
+  pending, re-checked Dec 5, no change). NOTE Dec 5: Sovrn Settings &gt; Site
+  lists the Pending site as hoosier-small-town-weekends.vercel.app, not the
+  fishing site — the fishing site may never have been submitted to Sovrn, or
+  it sits under a different account view; follow up when Sovrn replies.
+  Closest bait merchants on Sovrn: Baits.com (10%),
   Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
-  30-day, pending); re-checked Dec 4: still Pending, terms confirmed 2%, 30-day cookie, 45-day
-  auto-validation, Marine SKUs excluded. Rakuten Advertising account EXISTS
+  30-day, pending); re-checked Dec 5: still Pending Approval (last updated
+  Dec 1), terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
+  SKUs excluded. Rakuten Advertising account EXISTS
   (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
   Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches),
   so do not keep checking Rakuten for it; watch the Rakuten account for other
-  advertisers. Dec 4: Scheels Sports (MID 53843) shows "Partnership pending
-  approval" in Rakuten — re-checked Dec 4, still pending; public baseline 2–5%
-  last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
+  advertisers. Dec 5: Scheels Sports (MID 53843) still "Partnership pending
+  approval" in Rakuten — the account's ONLY partnership (Approved filter
+  returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: PENDING (applied Nov 30, Lead 4%; re-checked Dec 4, still pending) — stay links are plain search links for now. NOTE Dec 4: a US-filtered CJ search showed no Booking.com application — known filter artifact (Booking.com B.V. is Netherlands-registered, drops out of US-filtered lists; same artifact hit the baseball directory this morning), NOT a withdrawn application. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%) and RVShare pending (applied Nov 30; Sale 4% + $5.00), both re-checked Dec 4.
+- Booking.com via CJ: STATUS CONFLICT — unresolved Dec 5. Applied Nov 30, Lead 4%. The Dec 4 fishing check found no Booking.com row in a US-filtered CJ search and treated it as a filter artifact (Booking.com B.V. is Netherlands-registered, drops out of US-filtered lists) — PENDING, not withdrawn. The Dec 5 baseball check on the same shared CJ account (8139422) reports Booking.com declined Dec 4, reconfirmed. Next run: resolve with an UNFILTERED CJ advertiser/application list before changing any stay link. Stay links are plain search links for now; no Booking.com links on the site either way. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%) and RVShare pending (applied Nov 30; Sale 4% + $5.00), both re-checked Dec 5 (Priceline via the shared CJ account; RVShare Dec 4).
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
