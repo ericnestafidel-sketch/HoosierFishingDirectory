@@ -6,6 +6,22 @@ All joins/posts are AS THE PAGE, never as Eric. Group posting rule: at most ONE 
 ## Status — Dec 2, 2026 (daily growth run — all 5 joins retried, NO throttle)
 Facebook's Dec 1 block is gone. All five groups joined or pending as the Page; no posts made in any group on joining.
 
+## Groups joined Dec 5, 2026 (Eric's ask — expand beyond the 5 stuck/pending ones)
+All as the Page; session had defaulted to Hoosier Small-Town Weekends, switched to Hoosier Fishing Directory and re-verified before each join. No throttle/block. Nothing posted or commented on joining.
+
+| Group | Size | Type | Status |
+|---|---|---|---|
+| Indiana Kayak Anglers | ~6.2K | Public | JOINED Dec 5; participation request pending admin approval (questions answered as the Page) |
+| Indiana Fishing Tournaments | ~5.6K | Public | JOINED Dec 5 |
+| Northern Indiana Fishing Buddies | ~679 | Public | JOINED Dec 5 |
+| Indiana ice fishing | ~10K | Public | JOINED Dec 5; participation request pending admin approval |
+| Indiana Musky Alliance | ~1.9K | Public | JOINED Dec 5 |
+| Indiana River Fishing | ~8.2K | Private | JOIN REQUEST PENDING Dec 5 (no membership questions to answer) |
+| Indiana Fly Fishing | ~4.7K | Private | JOIN REQUEST PENDING Dec 5 (no membership questions to answer) |
+| indiana hoosier fishing | ~4.7K | Private | JOIN REQUEST PENDING Dec 5 (questions answered as the Page) |
+
+More Indiana groups found Dec 5, NOT joined yet: Southern Indiana Fishing (Public, 1.7K), Tippecanoe River Rats (Public, 7.5K), Lake Monroe Fishing (Bloomington) (Public, 16K), INDIANAPOLIS RIVER FISHING (Public, 5.1K), Hoosier Fly Fishers (Public, 200), Duneland Fly Fishers of Northwest Indiana (Public, 481).
+
 ## Groups joined (Dec 2, 2026)
 | Group | URL / ID | Size | Type | Status |
 |---|---|---|---|---|
@@ -101,4 +117,4 @@ Indiana Fly Fishing (Private, 4.7K), Indiana River Fishing (Private, 8.2K), indi
 
 ## Last original post per group
 - Fishing Northeast Indiana: Dec 4, 2026 (shared Canoe & Kayak Rentals Page post; pending admin approval). Next due Dec 19, 2026 or later.
-- Indiana Catfishing, Indiana crappie fishing, Indiana Bass Fishing, Creek/River & Lake Reports: none yet.
+- Indiana Catfishing, Indiana crappie fishing, Indiana Bass Fishing, Creek/River & Lake Reports, and all Dec 5 groups: none yet.
