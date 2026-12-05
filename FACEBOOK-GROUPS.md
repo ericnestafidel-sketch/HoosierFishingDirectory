@@ -33,6 +33,13 @@ More Indiana groups found Dec 5, NOT joined yet: Southern Indiana Fishing (Publi
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
 
+## Comments/questions re-checked Dec 5, 2026 (~2:19 PM, facebook-cli — afternoon run)
+- Indiana Catfishing: Bang Har's Dec 5 bait question NOW ANSWERED by members — "Cut bait" (10:23 AM) and "big shad" for this time of year (1:33 PM). No Page reply needed; the drafted cut-bait reply is retired. New post 12:41 PM is a fish-name guessing game, no reply.
+- Indiana crappie fishing: one new post 1:30 PM — a jig-pack promo, not a question. Damon Tousley's Dec 4 "Are they moved up yet?" STILL 0 comments — unanswered, reply still blocked (participation pending since Dec 2). No retry today per the standing rule.
+- Creek, River & Lake Reports: nothing new since 10:42 AM. Fishing Northeast Indiana: nothing new; Dec 4 group share status not re-verified (still pending as of 10:42 AM check).
+- New Dec 5 public groups — NO new posts since 10:42 AM in any of them (Kayak Anglers, Fishing Tournaments, ice fishing, Musky Alliance). Group IDs found via CLI search: Indiana Kayak Anglers 153532722000103; Indiana Fishing Tournaments 1396558470630444; Indiana ice fishing 1213019015381471; Indiana Musky Alliance 914065358685018. Northern Indiana Fishing Buddies ID NOT found via CLI keyword search (small group, ~679) — still joined as the Page per the Dec 5 browser task; ID to be recorded from the browser if needed.
+- Page posts (CLI, ~2:20 PM): rentals post still 2 lifetime views / 1 share / 0 comments; Christmas post still 11 views / 0 comments. No new comments to answer anywhere.
+
 ## Comments/questions checked Dec 5, 2026 (~10:17–10:19 AM, facebook-cli)
 - Page posts: Canoe & Kayak Rentals post (Dec 4) — 2 lifetime views, 1 share, 0 comments/reactions. Christmas gifts post (Dec 1) — 11 lifetime views, 0 engagements.
 - Indiana Catfishing: NEW genuine question Dec 5 06:38 AM (Bang Har): "Tomorrow is Sunday, and I plan to go catfish fishing. Which of the four baits below would you recommend for the best results?" — 2 comments, both jokes, no real advice. Reply as the Page delegated to browser task (view the photo, recommend among the four shown for December bank fishing).
