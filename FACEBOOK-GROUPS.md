@@ -38,6 +38,15 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 - Page's Dec 1 Christmas gifts post: still 0 comments / 0 reactions / 0 shares, 11 lifetime views.
 - No replies posted; no group posts made. Bass Fishing membership still pending (not re-verified — private group, connector can't see it).
 
+## Comments/questions re-checked Dec 4, 2026 (~6:59–7:00 PM EST, facebook-cli — evening re-run)
+- Indiana Catfishing: new since 1:48 PM — "Cherry Kool-Aid hotdog + tiny Dock Demon rod = bank catfish" discussion prompt (0 comments), plus an empty-text photo post. No genuine question, no reply.
+- Indiana crappie fishing: new since 1:48 PM — "Free shipping on 3 packs! $6 Facebook special!" promo; "There really are fish in this lake!" report (2 reacts); photo-only post; and a GENUINE QUESTION (~2:51 PM, 0 comments): "This will be the first time ive been able to get out since September. Are they moved up yet?" (crappie movement). Reply as the Page delegated to browser task (CLI `post comments add` has no as-Page option — it would post as Eric's personal profile, which is forbidden).
+- Creek, River & Lake Reports: new since 1:48 PM — GENUINE QUESTION (~4:05 PM, 0 comments): "What are them largies biting on in this confusing weather" (December largemouth). Reply as the Page delegated to browser task with the crappie one.
+- Fishing Northeast Indiana: nothing new since Nov 25 apart from our own pending share. Group share status NOT re-verified this evening (browser check was ~1:47 PM, still pending then).
+- Page posts (facebook-cli, ~6:59 PM): Canoe & Kayak Rentals post (Dec 4) — 2 lifetime views, 1 share, 0 comments/reactions. Christmas gifts post (Dec 1) — 0 comments.
+- first-trip.html license-age check (same run): page already says 18+ / under-18 consistently — no "16+" text anywhere; verified against DNR rule (IC 14-22-11-8: under 18 exempt, 18+ needs a license). Queue item closed, no edit needed.
+- Affiliates, Pinterest (3 pins), and Friday analytics were all re-checked/published in today's earlier runs — not repeated this evening.
+
 ## Comments/questions re-checked Dec 4, 2026 (~1:44–1:48 PM EST, facebook-cli + browser — midday re-run)
 - Indiana Catfishing: nothing new since the 10:19 AM check that is a genuine question — the Dec 4 ice-fishing discussion thread is now at 9 comments, and a 10:17 AM discussion prompt ("Whiskers, spotted belly...") has 1 comment; no reply warranted.
 - Indiana crappie fishing: one photo-only post (empty text, 07:53 AM), 0 comments. No question.
