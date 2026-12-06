@@ -20,7 +20,18 @@ All as the Page; session had defaulted to Hoosier Small-Town Weekends, switched 
 | Indiana Fly Fishing | ~4.7K | Private | JOIN REQUEST PENDING Dec 5 (no membership questions to answer) |
 | indiana hoosier fishing | ~4.7K | Private | JOIN REQUEST PENDING Dec 5 (questions answered as the Page) |
 
-More Indiana groups found Dec 5, NOT joined yet: Southern Indiana Fishing (Public, 1.7K), Tippecanoe River Rats (Public, 7.5K), Lake Monroe Fishing (Bloomington) (Public, 16K), INDIANAPOLIS RIVER FISHING (Public, 5.1K), Hoosier Fly Fishers (Public, 200), Duneland Fly Fishers of Northwest Indiana (Public, 481).
+More Indiana groups found Dec 5, joined Dec 5 (Eric said yes, all 6) — all as the Page, session switched from Eric's personal profile first, re-verified before each join, no throttle:
+
+| Group | Size | Type | Status |
+|---|---|---|---|
+| Tippecanoe River Rats | ~7.6K | Public | JOINED Dec 5 (group 304816513000882) |
+| Lake Monroe Fishing (Bloomington) | ~16.2K | Public | JOINED Dec 5 (group 991016297716143) |
+| INDIANAPOLIS RIVER FISHING | ~5.1K | Public | JOINED Dec 5 (group 1767528456817736) |
+| Southern Indiana Fishing | ~1.7K | Public | JOINED Dec 5 (group 1412756865644055; a second 131-member group with the same name exists — not joined) |
+| Hoosier Fly Fishers | ~200 | Public | JOINED Dec 5 (group hoosierflyfishers; count rose to 201) |
+| Duneland Fly Fishers of Northwest Indiana | ~481 | Public | JOINED Dec 5 (group 208608372928758); participation request pending admin approval ("Do you fish?" answered as the Page) |
+
+No Indiana groups from the Dec 5 found list remain unjoined.
 
 ## Groups joined (Dec 2, 2026)
 | Group | URL / ID | Size | Type | Status |
@@ -120,7 +131,7 @@ Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; India
 - Not answered (not directory questions): a jig-count guessing game in the crappie group; an appreciative comment on a Dec 1 smallmouth post in Creek, River & Lake Reports; a Nov 25 sale post in Northeast Indiana; Bass Fishing highlights 3–7 months old, already answered.
 
 ## Alternates (not attempted Dec 1 — possible later)
-Indiana Fly Fishing (Private, 4.7K), Indiana River Fishing (Private, 8.2K), indiana hoosier fishing (Private, 4.7K), Indiana Kayak Anglers (Public, 6.2K), Indiana Fishing Tournaments (Public, 5.6K), Northern Indiana Fishing Buddies (Public, 679).
+All six Dec 1 alternates were joined Dec 5 (see "Groups joined Dec 5, 2026" above). No alternates remain unjoined.
 
 ## Last original post per group
 - Fishing Northeast Indiana: Dec 4, 2026 (shared Canoe & Kayak Rentals Page post; pending admin approval). Next due Dec 19, 2026 or later.
