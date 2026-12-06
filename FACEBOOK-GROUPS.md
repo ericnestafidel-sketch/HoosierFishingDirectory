@@ -44,6 +44,14 @@ No Indiana groups from the Dec 5 found list remain unjoined.
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
 
+## Comments/questions re-checked Dec 5, 2026 (~11:53 PM, facebook-cli — evening run)
+- Indiana Catfishing: NEW genuine question 6:06 PM — "Can you catfish turtle creek reservoir now... this time of year? I'm talking about the north parts" — 11 comments, ANSWERED by members (bank fishing yes, one fished there today, no boats until February). No Page reply needed; commenting in Catfishing still blocked anyway. Bang Har's 10:58 PM follow-up ("chicken liver remains the most effective by far") is a report, not a question. 3 Lake Conroe (Texas) promo posts, not Indiana, no reply.
+- Indiana crappie fishing: reports only (Mississinewa limit, Keller rod day, foggy December trip). Damon Tousley's Dec 4 "Are they moved up yet?" STILL 0 comments — unanswered, reply still blocked (participation pending since Dec 2). No retry per the standing rule.
+- Creek, River & Lake Reports, Fishing Northeast Indiana, Fishing Tournaments, Indiana ice fishing, Musky Alliance, Tippecanoe River Rats, Lake Monroe Fishing, INDIANAPOLIS RIVER FISHING, Duneland Fly Fishers, Hoosier Fly Fishers: nothing new since 2:19 PM. Kayak Anglers: thrift-store advent calendar fun post, not a question. Southern Indiana Fishing: boat for sale, not a question.
+- Page posts (CLI, ~11:53 PM): rentals post still 2 lifetime views / 1 share / 0 comments; Christmas post still 11 views / 0 comments. No new comments to answer anywhere.
+- Pinterest: 3 pins already published today — daily cadence met, none added.
+- Traffic (Vercel Analytics, browser ~11:56 PM — Eric's evening ask): last 7 days 37 unique visitors / 64 page views, 73% bounce. Per-day: Dec 1: 13/22, Dec 2: 8/20, Dec 3: 6/6, Dec 4: 6/7, Dec 5: 4/9 (partial day, dashed). Top pages: / 31 views, /lakes.html 8, /canoe-kayak-rentals.html 4, /monroe-lake.html 3; catfish + crappie deep-dives already at 2 views each on day one. No new page published this run (3 deep-dives already landed today); home feature stays #8 catfish.
+
 ## Comments/questions re-checked Dec 5, 2026 (~2:19 PM, facebook-cli — afternoon run)
 - Indiana Catfishing: Bang Har's Dec 5 bait question NOW ANSWERED by members — "Cut bait" (10:23 AM) and "big shad" for this time of year (1:33 PM). No Page reply needed; the drafted cut-bait reply is retired. New post 12:41 PM is a fish-name guessing game, no reply.
 - Indiana crappie fishing: one new post 1:30 PM — a jig-pack promo, not a question. Damon Tousley's Dec 4 "Are they moved up yet?" STILL 0 comments — unanswered, reply still blocked (participation pending since Dec 2). No retry today per the standing rule.
