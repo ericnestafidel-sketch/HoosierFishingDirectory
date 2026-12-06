@@ -57,10 +57,10 @@ CC BY-SA 4.0), Eagle Creek (ComplexRational, CC BY-SA 4.0), Tippecanoe River
 (Daniel Schwen, CC BY-SA 4.0), bank fishing at Tipsaw Lake (USDA Forest
 Service, public domain). Lakes without a verified Commons photo have no photo.
 
-## Money / affiliates (Dec 3, 2026)
+## Money / affiliates (Dec 6, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
-- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 5, still pending, 2% sale). Rawlings via CJ: PENDING (applied Nov 29, 2% sale; re-checked Dec 5, still pending). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Expedia via CJ declined Nov 29, 2026.
+- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 6, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 6, still pending). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Expedia via CJ declined Nov 29, 2026.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
@@ -90,17 +90,19 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
-  30-day, pending); re-checked Dec 5: still Pending Approval (last updated
+  30-day, pending); re-checked Dec 6: still Pending Approval (last updated
   Dec 1), terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
-  SKUs excluded. Rakuten Advertising account EXISTS
+  SKUs excluded. Incidental Dec 6: Awin's pending list also shows Campspot (US)
+  as Pending — application origin/date unknown, not checked in detail.
+  Rakuten Advertising account EXISTS
   (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
   Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches),
   so do not keep checking Rakuten for it; watch the Rakuten account for other
-  advertisers. Dec 5: Scheels Sports (MID 53843) still "Partnership pending
+  advertisers. Dec 6: Scheels Sports (MID 53843) still "Partnership pending
   approval" in Rakuten — the account's ONLY partnership (Approved filter
   returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links remain plain Booking.com search links. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%) and RVShare pending (applied Nov 30; Sale 4% + $5.00), both re-checked Dec 5 (Priceline via the shared CJ account; RVShare Dec 4).
+- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links remain plain Booking.com search links. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%), re-checked Dec 6, still pending. RVShare via CJ: APPROVED Dec 5, 2026 (accepted Dec 5; Sale 4% on completed stays, $7 per new RV listed, 30-day cookie, ~$900 avg booking value) — tracked CJ link (kqzyfj.com/click-101947178-15734916, property 101947178) live on the stay blocks Dec 6, 2026.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
