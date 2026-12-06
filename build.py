@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-05"
+TODAY = "2026-12-06"
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -71,6 +71,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-largemouth-bass-indiana.html",
          "article-crappie-indiana.html",
          "article-catfish-indiana.html",
+         "article-smallmouth-bass-indiana.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
@@ -406,13 +407,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Catfish in Indiana">
+        <div class="feature" aria-label="Featured: Smallmouth Bass in Indiana">
           <div>
-            <h2>Featured: Catfish in Indiana</h2>
-            <p><strong>Three species, one state full of catfish water</strong> &mdash; channel cats everywhere, flatheads in the big rivers at night, and blue cats in the Ohio River. Where to find them, what to feed them in December, and the limits that apply (unlimited on rivers, 10 a day on lakes, 13-inch minimum on rivers).</p>
+            <h2>Featured: Smallmouth Bass in Indiana</h2>
+            <p><strong>Indiana's river bass, and its hardest-fighting fish pound for pound</strong> &mdash; from the Tippecanoe's riffles to Brookville's rocky points, where to find them, what to throw in December, and the limits that apply (5 a day combined, 14 inches on lakes, the river slot rule).</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="article-catfish-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the catfish guide</a>
+            <a class="btn light" href="article-smallmouth-bass-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the smallmouth guide</a>
           </div>
         </div>
 
@@ -1526,6 +1527,16 @@ ARTICLES = [
 <p>The bait changes with the species, and getting it right matters more than the rod. Channel cats are the least picky: chicken liver, nightcrawlers, cut shad, commercial stink bait, and hot dogs all catch them, and a simple slip-sinker rig fished on the bottom is the standard presentation. Flatheads want live bait and little else: a 3- to 5-inch live bluegill or creek chub on a circle hook, fished tight to a logjam or undercut bank at night, is the trophy presentation. Blues want fresh cut bait: cut skipjack herring and cut gizzard shad fished in deep channel holes and below dams. The tackle scales with the fish: a medium-heavy rod and a sturdy reel from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages, line from the <a href="best-fishing-line.html">best-fishing-line</a> page in the 20- to 30-pound class, circle hooks, and a slip-sinker rig. Bank anglers should lean on channel cats above all: they are the species that comes to the bank, at Eagle Creek's pier, Monroe's causeway riprap, and any riverbank with a deep hole below it.</p>
 <p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide splits catfish by water. In rivers and streams &mdash; and on the Ohio River main stem &mdash; channel, blue, and flathead catfish have no daily bag limit, with a 13-inch minimum size. In lakes and reservoirs the three species share a 10-fish combined daily bag, with no minimum size. Everywhere, the trophy cap applies: no more than one blue catfish of 35 inches or more, one flathead of 35 inches or more, and one channel catfish of 28 inches or more per day. The possession limit is twice the daily bag. One exception is worth knowing: Turtle Creek Reservoir has no daily bag limit on channel catfish. The season is year-round &mdash; there is no closed season on catfish in Indiana. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large fish are the ones that make the next generation.</p>
 <p><strong>The short version:</strong> three species, three hunts. Channel cats: everywhere, chicken liver and cut shad on a slip-sinker rig, bank-friendly. Flatheads: big rivers at night, live bluegill in logjams, Wabash and White River. Blues: Ohio River below the dams, fresh cut skipjack in deep holes, 104-pound state record. Spring means shallow and feeding (52&ndash;64&deg;F); summer means nights (74&ndash;84&deg;F); fall means following shad; December means cut bait, deep holes, and the warmest part of the day. Limits: unlimited on rivers with a 13-inch minimum, 10 a day combined on lakes, trophy cap of one fish each at 28 inches (channel) and 35 inches (blue, flathead) &mdash; confirm in the current DNR guide.</p>"""),
+    dict(slug="article-smallmouth-bass-indiana.html",
+         title="Smallmouth bass in Indiana: where, when, and how to catch them",
+         date="December 6, 2026",
+         blurb="Indiana's river bass — the hardest-fighting fish in the state, from the Tippecanoe's riffles to Brookville's rocky points. Where to find them, what to throw, and the limits that apply.",
+         body="""<p>Smallmouth bass are Indiana's river fish, and pound for pound the hardest-fighting freshwater fish in the state. Largemouth own the weeds and the timber; smallmouth own current and rock — the riffles, the seams below a gravel bar, the rocky points of a clear reservoir. They are also the fish behind the newest entry in the Indiana record book: the state record smallmouth weighed 8 pounds 3.6 ounces, caught by Rex Remington in Monroe Lake on March 3, 2024, breaking a record of 7 pounds 4 ounces that had stood since 1992 at Twin Lake in LaGrange County. A 2-pound river smallmouth on light tackle fights harder than a largemouth twice its size, which is why anglers who find them rarely go back to anything else.</p>
+<p>Start with the rivers, because that is where Indiana's smallmouth fishing is best. The Tippecanoe River is the state's premier smallmouth river — clear, rocky, and wadable for long stretches, with public access at Tippecanoe River State Park and the towns along its course. The White River from Indianapolis downstream holds strong smallmouth in its riffles and ledges, the Wabash carries them from Lafayette to Vincennes, and the St. Joseph River around South Bend, Mishawaka, and Elkhart is northern Indiana's smallmouth river. Sugar Creek, the Blue River, and the Eel River round out the list — smaller water, wade-friendly, and full of fish in the 12- to 16-inch class. On lakes, Brookville Lake is Indiana's best smallmouth lake: deep, clear water and rocky shoreline that mimic a river, with fish regularly over 4 pounds on rocky points and steep banks. Monroe Lake is the record water, Patoka Lake holds them along its rocky points and creek arms, and the upper sections of Cagles Mill Lake (Lieber State Recreation Area) hold a solid population too. Our <a href="tippecanoe-river.html">Tippecanoe</a>, <a href="white-river.html">White River</a>, <a href="wabash-river.html">Wabash</a>, and <a href="st-joseph-river.html">St. Joseph</a> guides cover the river access points; the <a href="brookville-lake.html">Brookville</a>, <a href="monroe-lake.html">Monroe</a>, and <a href="patoka-lake.html">Patoka</a> guides cover the lakes.</p>
+<p>Spring is the best time to catch them. In April and May, when the water runs in the mid-50s to mid-60s, smallmouth move shallow and feed hard before the spawn, and a wading angler can keep up with any boat. The spawn itself runs late spring, with males guarding nests on gravel in a foot or two of water — fish the edges, not the beds, and leave the guarding males alone. Summer means early and late: fish the current seams and the shade in the morning and evening, and work topwater over the riffles at first light. Fall follows the baitfish: as shad and minnows school up, smallmouth feed aggressively in creek mouths and along channel edges before winter. December is the month that tests patience: the fish slow down and group up in the deepest pools, but they keep eating — a tube jig or hair jig fished slow along the bottom, in the warmest part of the day, is the December pick. The Tippecanoe and the White River both stay fishable from the bank through the cold months, and a winter smallmouth in clear water is worth the cold hands.</p>
+<p>The tackle is lighter than largemouth gear, and that is the point. A light to medium-light spinning rod from the <a href="best-rod.html">best-rod</a> page, a 2500-size reel from the <a href="best-reel.html">best-reel</a> page, and 6- to 8-pound line from the <a href="best-fishing-line.html">best-fishing-line</a> page is the standard river setup. The lures are small and natural: tube jigs in green pumpkin and smoke, Ned rigs, small crankbaits that dive 3 to 6 feet, spinnerbaits in white and chartreuse, and topwater poppers over the riffles on summer mornings. Live bait works too — hellgrammites, minnows, and crayfish are the river staples. Bank and wading anglers have the advantage here: wade the riffles, cast upstream, and work the lure down the seam where fast water meets slow. The <a href="tackle.html">tackle guide</a> covers the small jigs and crankbaits in detail, and the <a href="article-best-bass-lures-indiana.html">bass lures article</a> matches lure to cover by season.</p>
+<p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide treats smallmouth as black bass, combined with largemouth and spotted bass. In lakes and reservoirs the rule is 5 bass a day combined, with a 14-inch minimum size. In rivers and streams it is also 5 a day combined, but with a slot: no bass from 12 to 15 inches may be kept, and no more than two over 15 inches may be kept. Lake Michigan allows 3 a day at 14 inches, and the Ohio River main stem allows 6 a day at 12 inches. The possession limit is twice the daily bag. The season is year-round &mdash; there is no closed season on bass in Indiana. Special waters change the rule: Sugar Creek allows only one bass a day at 20 inches, Patoka Lake carries a 15-inch minimum, and rivers in the southern counties along the Ohio River use a 12-inch minimum instead of the slot, except on the Blue River, where the slot still applies. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large fish are the ones that make the next generation.</p>
+<p><strong>The short version:</strong> Indiana's river bass, hardest-fighting fish in the state. Fish the Tippecanoe first, then the White, Wabash, and St. Joseph rivers, and Brookville Lake for the lake fish — Monroe holds the 8-pound-3.6-ounce state record from 2024. Spring means shallow and feeding in the mid-50s to mid-60s; summer means early, late, and topwater over the riffles; fall means following baitfish; December means slow jigs in deep pools in the warmest part of the day. Tackle: light spinning rod, 6- to 8-pound line, tube jigs, Ned rigs, and small crankbaits. Limits: 5 black bass a day combined, 14 inches on lakes, the 12-to-15-inch slot on rivers &mdash; confirm in the current DNR guide.</p>"""),
     dict(slug="article-christmas-gifts-anglers.html",
          title="Christmas gifts for anglers",
          date="December 1, 2026",
@@ -2066,6 +2077,10 @@ PAGES = [
      "title": "Catfish in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
      "blurb": "Three species, one state full of catfish water — channel cats everywhere, flatheads in the big rivers at night, and blue cats in the Ohio River. Where to find them, what to feed them, and the limits that apply.",
      "keys": "catfish indiana channel flathead blue ohio river wabash white river turtle creek cut bait limits"},
+    {"id": "article-smallmouth-bass", "url": "article-smallmouth-bass-indiana.html", "label": "None",
+     "title": "Smallmouth Bass in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
+     "blurb": "Indiana's river bass — the hardest-fighting fish in the state, from the Tippecanoe's riffles to Brookville's rocky points. Where to find them, what to throw, and the limits that apply.",
+     "keys": "smallmouth bass indiana tippecanoe brookville monroe white river wabash tube jig ned rig river slot limits"},
     {"id": "article-spring-crappie", "url": "article-spring-crappie-indiana.html", "label": "None",
      "title": "Spring Crappie Fishing in Indiana | Hoosier Fishing Directory",
      "blurb": "The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
@@ -2597,9 +2612,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (43, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026)
+## Pages (44, Dec 6, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured: Catfish in Indiana (rotated Dec 5, 2026 — was Crappie in Indiana)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured: Smallmouth Bass in Indiana (rotated Dec 6, 2026 — was Catfish in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2628,7 +2643,8 @@ Contact: hoosierdiamonddirectory@gmail.com
   `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
   `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
-  `article-catfish-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
+  `article-catfish-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
+  `article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run — species deep-dive)
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
@@ -2714,6 +2730,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #6 is Largemouth bass in Indiana (Dec 5, 2026 daily run — first article feature).
 #7 is Crappie in Indiana (Dec 5, 2026 daily run — second species deep-dive).
 #8 is Catfish in Indiana (Dec 5, 2026 daily run — third species deep-dive).
+#9 is Smallmouth Bass in Indiana (Dec 6, 2026 daily run — fourth species deep-dive).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2746,6 +2763,7 @@ then request indexing 1-2 pages/day in this order:
 40. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
 41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
 42. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
+43. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
