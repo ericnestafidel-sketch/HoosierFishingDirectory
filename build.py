@@ -70,6 +70,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
          "article-largemouth-bass-indiana.html",
          "article-crappie-indiana.html",
+         "article-catfish-indiana.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
@@ -405,13 +406,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Crappie in Indiana">
+        <div class="feature" aria-label="Featured: Catfish in Indiana">
           <div>
-            <h2>Featured: Crappie in Indiana</h2>
-            <p><strong>Indiana's most generous bag limit and its most social panfish</strong> &mdash; black and white crappie, lake by lake and season by season, from the spring spawn to ice fishing at Salamonie, and the limits that apply (25 a day, no size limit statewide, 9 inches at Dogwood and Hardy).</p>
+            <h2>Featured: Catfish in Indiana</h2>
+            <p><strong>Three species, one state full of catfish water</strong> &mdash; channel cats everywhere, flatheads in the big rivers at night, and blue cats in the Ohio River. Where to find them, what to feed them in December, and the limits that apply (unlimited on rivers, 10 a day on lakes, 13-inch minimum on rivers).</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="article-crappie-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the crappie guide</a>
+            <a class="btn light" href="article-catfish-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the catfish guide</a>
           </div>
         </div>
 
@@ -1515,6 +1516,16 @@ ARTICLES = [
 <p>The tackle is deliberately simple, and that is part of the appeal. A light spinning setup from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages, 4- to 6-pound line, and a small jig &mdash; typically 1/32- to 1/16-ounce tube or marabou jigs in chartreuse, pink, or white &mdash; fished under a slip bobber set just above the brush, or tipped with a live minnow. From a boat, spider-rigging several rods over a brush pile is the way to find scattered winter and summer fish; from the bank, lean on spring above all, and the rest of the year fish docks, causeways, riprap, and any brush within casting range. The <a href="tackle.html">tackle guide</a> covers the small jigs and bobbers in detail, and the <a href="species.html">species page</a> carries the site's crappie jig picks.</p>
 <p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide is 25 crappie per day &mdash; black and white combined &mdash; with no minimum size and no closed season. The possession limit is twice the daily bag, 50 fish. There are exceptions, and the ones that matter most are Dogwood Lake in Daviess County and Hardy Lake in Scott County, where a 9-inch minimum applies, and the Ohio River main stem, where the limit is 30 a day. A few small waters cap panfish combined at 15 a day. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the smallest ones either way, since the 8- to 10-inch fish are the ones that make the next generation.</p>
 <p><strong>The short version:</strong> two species, one 25-fish bag, no closed season. Fish Salamonie and Mississinewa first, then Monroe, Patoka, Brookville, and Eagle Creek. Spring means shallow brush and slip bobbers; summer means vertical jigs over brush in 8 to 15 feet; fall means following baitfish into the coves; December means slow and deep at 3 to 5 feet in 46-degree water; winter means ice fishing at Salamonie. Limit is 25 crappie a day, no size limit statewide (9 inches at Dogwood and Hardy), 30 on the Ohio River &mdash; confirm in the current DNR guide.</p>"""),
+    dict(slug="article-catfish-indiana.html",
+         title="Catfish in Indiana: where, when, and how to catch them",
+         date="December 5, 2026",
+         blurb="Three species, one state full of catfish water — channel cats everywhere, flatheads in the big rivers at night, and blue cats in the Ohio River. Where to find them, what to feed them, and the limits that apply.",
+         body="""<p>Indiana is home to three catfish species &mdash; channel, flathead, and blue &mdash; and the state is full of water that holds them. Channel catfish are the everyday fish: the most abundant and widely distributed catfish in Indiana, stocked in community ponds, reservoirs, and state park lakes, catchable from the bank on a simple bottom rig. Flatheads are the trophy: solitary predators that can top 50 pounds and feed almost exclusively at night on live bait. Blue catfish are the giants: the Indiana state record is 104 pounds, caught in the Ohio River in 1999, and blues are still expanding up the Ohio and the lower Wabash. One fish, three very different hunts &mdash; and the bait, the water, and the hour all change with the species.</p>
+<p>Start with the water, because the Ohio River is the number-one catfish water in the state &mdash; all three species, with the tailwaters below the Cannelton and Newburgh locks and dams the trophy stretches. Inland, the Wabash River from Lafayette to Vincennes is the big-river flathead water; the White River from Indianapolis downstream holds tremendous flatheads, with the Williams Dam stretch the trophy spot; and the St. Joseph River around South Bend, Mishawaka, and Elkhart is northern Indiana's catfish river. On lakes, Patoka holds channel and flathead catfish in deep structure, Monroe holds both around timber and creek channels, Brookville holds them along its rocky points and creek arms, and Eagle Creek is DNR-stocked with channel catfish and has some of the best bank access in the state. Turtle Creek Reservoir in Sullivan County is the special case: a warm-water power-plant lake with no daily bag limit on channel catfish. Morse Reservoir and Cecil M. Harden Lake (Raccoon) round out the list. Our <a href="wabash-river.html">Wabash</a>, <a href="white-river.html">White River</a>, and <a href="st-joseph-river.html">St. Joseph</a> guides cover the river access points; the <a href="monroe-lake.html">Monroe</a>, <a href="patoka-lake.html">Patoka</a>, and <a href="eagle-creek-reservoir.html">Eagle Creek</a> guides cover the lakes.</p>
+<p>Spring is the easiest time to catch them. In April and May, when water runs 52 to 64 degrees, catfish move shallow and feed hard before the spawn, and a bank angler with cut bait can keep up with a boat. Summer is night fishing: flatheads especially feed after dark in 74- to 84-degree water, and the biggest fish of the year come on live bluegill fished in logjams after midnight. Fall follows the shad: as baitfish school up in 52- to 66-degree water, catfish feed heavily in creek mouths and along channel edges. December is the month that tests patience: the fish slow down and group up in the deepest holes, but they keep eating &mdash; cut bait is the December pick, with cut shad the usual first choice over chicken liver and shrimp for cold-water bank fishing. Fish the warmest part of the day, fish deep, and fish slow. Turtle Creek fishes well into winter because the power-plant discharge keeps its water warm, and bank fishing is the way in there in the cold months.</p>
+<p>The bait changes with the species, and getting it right matters more than the rod. Channel cats are the least picky: chicken liver, nightcrawlers, cut shad, commercial stink bait, and hot dogs all catch them, and a simple slip-sinker rig fished on the bottom is the standard presentation. Flatheads want live bait and little else: a 3- to 5-inch live bluegill or creek chub on a circle hook, fished tight to a logjam or undercut bank at night, is the trophy presentation. Blues want fresh cut bait: cut skipjack herring and cut gizzard shad fished in deep channel holes and below dams. The tackle scales with the fish: a medium-heavy rod and a sturdy reel from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages, line from the <a href="best-fishing-line.html">best-fishing-line</a> page in the 20- to 30-pound class, circle hooks, and a slip-sinker rig. Bank anglers should lean on channel cats above all: they are the species that comes to the bank, at Eagle Creek's pier, Monroe's causeway riprap, and any riverbank with a deep hole below it.</p>
+<p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide splits catfish by water. In rivers and streams &mdash; and on the Ohio River main stem &mdash; channel, blue, and flathead catfish have no daily bag limit, with a 13-inch minimum size. In lakes and reservoirs the three species share a 10-fish combined daily bag, with no minimum size. Everywhere, the trophy cap applies: no more than one blue catfish of 35 inches or more, one flathead of 35 inches or more, and one channel catfish of 28 inches or more per day. The possession limit is twice the daily bag. One exception is worth knowing: Turtle Creek Reservoir has no daily bag limit on channel catfish. The season is year-round &mdash; there is no closed season on catfish in Indiana. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large fish are the ones that make the next generation.</p>
+<p><strong>The short version:</strong> three species, three hunts. Channel cats: everywhere, chicken liver and cut shad on a slip-sinker rig, bank-friendly. Flatheads: big rivers at night, live bluegill in logjams, Wabash and White River. Blues: Ohio River below the dams, fresh cut skipjack in deep holes, 104-pound state record. Spring means shallow and feeding (52&ndash;64&deg;F); summer means nights (74&ndash;84&deg;F); fall means following shad; December means cut bait, deep holes, and the warmest part of the day. Limits: unlimited on rivers with a 13-inch minimum, 10 a day combined on lakes, trophy cap of one fish each at 28 inches (channel) and 35 inches (blue, flathead) &mdash; confirm in the current DNR guide.</p>"""),
     dict(slug="article-christmas-gifts-anglers.html",
          title="Christmas gifts for anglers",
          date="December 1, 2026",
@@ -2051,6 +2062,10 @@ PAGES = [
      "title": "Crappie in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
      "blurb": "Indiana's most generous bag limit and its most social panfish — black and white crappie, lake by lake and season by season, from the spring spawn to ice fishing at Salamonie.",
      "keys": "crappie indiana black white salamonie mississinewa monroe patoka jig bobber ice fishing limits"},
+    {"id": "article-catfish", "url": "article-catfish-indiana.html", "label": "None",
+     "title": "Catfish in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
+     "blurb": "Three species, one state full of catfish water — channel cats everywhere, flatheads in the big rivers at night, and blue cats in the Ohio River. Where to find them, what to feed them, and the limits that apply.",
+     "keys": "catfish indiana channel flathead blue ohio river wabash white river turtle creek cut bait limits"},
     {"id": "article-spring-crappie", "url": "article-spring-crappie-indiana.html", "label": "None",
      "title": "Spring Crappie Fishing in Indiana | Hoosier Fishing Directory",
      "blurb": "The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
@@ -2582,9 +2597,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (42, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026)
+## Pages (43, Dec 5, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured: Crappie in Indiana (rotated Dec 5, 2026 — was Largemouth bass in Indiana)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured: Catfish in Indiana (rotated Dec 5, 2026 — was Crappie in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2612,7 +2627,8 @@ Contact: hoosierdiamonddirectory@gmail.com
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
   `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
   `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
-  `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
+  `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
+  `article-catfish-indiana.html` (new Dec 5, 2026 daily run — species deep-dive)
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
@@ -2697,6 +2713,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #5 is Maumee River (Dec 4, 2026 daily run).
 #6 is Largemouth bass in Indiana (Dec 5, 2026 daily run — first article feature).
 #7 is Crappie in Indiana (Dec 5, 2026 daily run — second species deep-dive).
+#8 is Catfish in Indiana (Dec 5, 2026 daily run — third species deep-dive).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2728,6 +2745,7 @@ then request indexing 1-2 pages/day in this order:
 39. `/maumee-river.html` (new Dec 4, 2026 daily run)
 40. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
 41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
+42. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
