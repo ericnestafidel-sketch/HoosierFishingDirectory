@@ -44,6 +44,9 @@ No Indiana groups from the Dec 5 found list remain unjoined.
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
 
+## Pinterest Dec 6, 2026 (browser, @hoosierdiamonddirectory)
+3 pins live, all verified on their own pin pages, board Indiana Fishing Spots, site links only — "Smallmouth Bass in Indiana" https://www.pinterest.com/pin/245516617183247805/ (pin-smallmouth-bass.jpg, Tippecanoe River crop, new), "Catfish in Indiana" https://www.pinterest.com/pin/245516617183247955/ (pin-catfish.jpg, Wabash River crop, new), "Crappie in Indiana" https://www.pinterest.com/pin/245516617183248154/ (pin-crappie.jpg, Tipsaw Lake bank-fishing crop, new). Account flip on entry: session was signed in as @cleatsandcalluses via the remembered email+password form — signed out, Pinterest then presented the linked Hoosier Diamond Directory business account; verified as @hoosierdiamonddirectory before posting. No Google sign-in used.
+
 ## Comments/questions re-checked Dec 6, 2026 (~10:17 AM, facebook-cli — daily run)
 - Indiana Catfishing: one new post 2:44 AM — empty text, 0 comments (photo-only). No question, no reply.
 - Indiana crappie fishing, Creek/River & Lake Reports, Fishing Northeast Indiana: nothing new since Dec 5 11:53 PM.
