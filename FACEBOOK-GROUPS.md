@@ -44,6 +44,13 @@ No Indiana groups from the Dec 5 found list remain unjoined.
 
 Rules noted: Indiana Catfishing forbids self-promotion/spam and pay-lakes; Indiana crappie fishing forbids politics/off-topic posts. Join first, do not post on joining.
 
+## Comments/questions re-checked Dec 6, 2026 (~10:17 AM, facebook-cli — daily run)
+- Indiana Catfishing: one new post 2:44 AM — empty text, 0 comments (photo-only). No question, no reply.
+- Indiana crappie fishing, Creek/River & Lake Reports, Fishing Northeast Indiana: nothing new since Dec 5 11:53 PM.
+- Dec 5 public groups: Indiana Musky Alliance — GENUINE QUESTION 9:38 AM (Stephanie Roberts): musky guide recommendation for Barbee Chain or Webster Lake, from Illinois, booking a surprise trip for husband and son — ALREADY ANSWERED by members (6 comments: Webster Lake Guide Service / Chae Dolson, Musky Psycho Guide Service / Keith Cortopassi). No Page reply needed. Tippecanoe River Rats: intro post + photo post, no question. Lake Monroe Fishing: foggy-evening report, no question. Southern Indiana Fishing: empty-text photo post 9:24 AM, no question. Kayak Anglers, Fishing Tournaments, ice fishing, INDIANAPOLIS RIVER FISHING, Hoosier Fly Fishers, Duneland Fly Fishers: nothing new. Northern Indiana Fishing Buddies not checkable via CLI (no group ID on file).
+- Page posts (CLI, ~10:17 AM): rentals post still 2 lifetime views / 1 share / 0 comments; Christmas post still 11 views / 0 comments. No new comments to answer anywhere.
+- Open items unchanged: crappie "Are they moved up yet?" (Damon Tousley, Dec 4) still unanswered — reply still blocked (participation pending since Dec 2); no retry per standing rule. Catfishing/Creek comment blocks unexplained, no blind retries.
+
 ## Comments/questions re-checked Dec 5, 2026 (~11:53 PM, facebook-cli — evening run)
 - Indiana Catfishing: NEW genuine question 6:06 PM — "Can you catfish turtle creek reservoir now... this time of year? I'm talking about the north parts" — 11 comments, ANSWERED by members (bank fishing yes, one fished there today, no boats until February). No Page reply needed; commenting in Catfishing still blocked anyway. Bang Har's 10:58 PM follow-up ("chicken liver remains the most effective by far") is a report, not a question. 3 Lake Conroe (Texas) promo posts, not Indiana, no reply.
 - Indiana crappie fishing: reports only (Mississinewa limit, Keller rod day, foggy December trip). Damon Tousley's Dec 4 "Are they moved up yet?" STILL 0 comments — unanswered, reply still blocked (participation pending since Dec 2). No retry per the standing rule.
