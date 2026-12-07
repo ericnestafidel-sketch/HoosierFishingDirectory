@@ -245,6 +245,8 @@ STAY_LINKS = {
     "Holiday Inn Bloomington": ("https://expedia.com/affiliate/ulkrES0", True),
     "Hampton Inn Bloomington": ("https://expedia.com/affiliate/8gWOlgl", True),
     "Holiday Inn Express Hotel & Suites Plymouth": ("https://expedia.com/affiliate/IFXqyon", True),
+    "Drury Inn & Suites Lafayette": ("https://expedia.com/affiliate/i2iK1ei", True),
+    "Monticello Inn": ("https://expedia.com/affiliate/JDuXPFD", True),
 }
 
 # Town-level "search all stays" links — tracked Expedia Creator Hub short links,
@@ -262,6 +264,7 @@ TOWN_SEARCH_LINKS = {
     "Wabash": "https://expedia.com/affiliate/IMyVdma",
     "Peru": "https://expedia.com/affiliate/dlI73TC",
     "Scottsburg": "https://expedia.com/affiliate/eGEd35d",
+    "Lafayette": "https://expedia.com/affiliate/JWc4M2U",
 }
 
 def stay_block(lake, town, stays):
@@ -1460,7 +1463,7 @@ DISCLOSURE_PROSE = f"""<p>Last updated: December 6, 2026.</p>
 <h2>How it works</h2>
 <p>Some of the product links on the gear pages &mdash; rods, reels, tackle, fish finders, waders &mdash; are affiliate links. If you click one and buy, the retailer pays this site a small commission at no extra cost to you. The price you pay is the same either way. Picks are chosen first, for fit and value; the link is added second. A link never makes a bad rod a good pick.</p>
 <h2>Current status &mdash; read this before you click</h2>
-<p>As of December 6, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>RVShare via CJ is live</strong> &mdash; approved December 5, 2026 (4% commission on completed stays, $7 for every new RV listed, 30-day cookie); the RV rental links on the stay blocks are tracked affiliate links through CJ. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ was DECLINED December 4, 2026</strong>, so there are no Booking.com links on property cards; the town-level &ldquo;search all stays&rdquo; links are tracked Expedia Creator links (converted December 7, 2026). Do not reapply until around February 2027. <strong>Expedia hotel links are live through the Expedia Group Travel Creator Program</strong> (converted December 5, 2026): 19 hotels link to tracked Expedia affiliate links, and 8 hotels not listed on Expedia link straight to the hotel&rsquo;s own booking page, which earns nothing. The 8 were re-checked on Expedia on December 6, 2026 and are still not listed there; the nearest Expedia-listed hotel to Lake Maxinkuckee (Holiday Inn Express Plymouth, about 15 minutes away) was added the same day. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. This page will be updated when any of that changes.</p>
+<p>As of December 6, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>RVShare via CJ is live</strong> &mdash; approved December 5, 2026 (4% commission on completed stays, $7 for every new RV listed, 30-day cookie); the RV rental links on the stay blocks are tracked affiliate links through CJ. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ was DECLINED December 4, 2026</strong>, so there are no Booking.com links on property cards; the town-level &ldquo;search all stays&rdquo; links are tracked Expedia Creator links (converted December 7, 2026). Do not reapply until around February 2027. <strong>Expedia hotel links are live through the Expedia Group Travel Creator Program</strong> (converted December 5, 2026): 21 hotels link to tracked Expedia affiliate links, and 8 hotels not listed on Expedia link straight to the hotel&rsquo;s own booking page, which earns nothing. The 8 were re-checked on Expedia on December 6, 2026 and are still not listed there; the nearest Expedia-listed hotel to Lake Maxinkuckee (Holiday Inn Express Plymouth, about 15 minutes away) was added the same day. Two more tracked hotels were added December 7, 2026 &mdash; Drury Inn &amp; Suites Lafayette and Monticello Inn &mdash; with stay blocks on the Wabash, Tippecanoe, and White River guides. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. This page will be updated when any of that changes.</p>
 <h2>Featured listings and sponsorships</h2>
 <p>No lake, lodge, restaurant or business currently pays for a featured spot on this site. If one ever does, it will be labeled as featured or sponsored on the listing itself &mdash; a paid spot never reads as an earned recommendation. Restaurants on this site pay nothing and earn the site nothing.</p>
 <h2>Questions</h2>
@@ -1799,6 +1802,17 @@ def wawasee_lake_body():
                       prose)
 
 def wabash_river_body():
+    stays = stay_block("the Wabash River", "Wabash", [
+        ("Charley Creek Inn", "Historic inn in Wabash",
+         "Charley Creek Inn, Wabash", None,
+         "Historic inn in downtown Wabash, on the river."),
+        ("Hampton Inn Wabash", "Hotel in Wabash",
+         "Hampton Inn Wabash, Wabash", None,
+         "Hotel in Wabash, on the upper river near the smallmouth riffles."),
+        ("Holiday Inn Express Wabash", "Hotel in Wabash",
+         "Holiday Inn Express Wabash, Wabash", None,
+         "Hotel in Wabash."),
+    ])
     prose = """<img class="spotimg" src="wabash-river.jpg" alt="Wabash River in Indiana" /><p class="photocredit">Photo: Wabash River, Indiana &mdash; Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.</p>
 <h2>At a glance</h2>
 <p><strong>Where:</strong> Lafayette to Terre Haute and beyond &mdash; Indiana's big catfish river. <strong>Species:</strong> channel &amp; flathead catfish, smallmouth bass, white bass, walleye, sauger and freshwater drum.</p>
@@ -1809,6 +1823,7 @@ def wabash_river_body():
 <h2>Boat vs bank</h2>
 <p>The Wabash is a big river and a boat opens most of it, but Davis Ferry Park is the exception that proves the rule &mdash; a deep hole a cast from the bank, holding fish a boat angler would work hard to find. The upper river's rocky riffles hold smallmouth; the lower river is catfish water. Check river levels before you go &mdash; the Wabash rises and falls fast after rain.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
+""" + stays + """
 <p class="meta">Source: <a href="https://secure.in.gov/dnr/fish-and-wildlife/properties/wabash-river-conservation-area" target="_blank" rel="noopener">Indiana DNR Wabash River Conservation Area</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
     return prose_page("Where to fish", "Wabash River fishing guide",
                       "Indiana's big catfish river &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, and smallmouth in the rocky riffles of the upper river.",
@@ -1816,6 +1831,14 @@ def wabash_river_body():
 
 def tippecanoe_river_body():
     eats = eat_line(EATS["Tippecanoe River"])
+    stays = stay_block("the Tippecanoe River", "Lafayette", [
+        ("Drury Inn & Suites Lafayette", "Hotel in Lafayette",
+         "Drury Inn & Suites Lafayette, Lafayette", None,
+         "Top-rated hotel in Lafayette, near the lower river at Delphi and Battle Ground."),
+        ("Monticello Inn", "Hotel in Monticello",
+         "Monticello Inn, Monticello", None,
+         "Hotel in Monticello, near the Oakdale Dam tailwater."),
+    ])
     prose = """<img class="spotimg" src="tippecanoe-river.jpg" alt="Tippecanoe River through Norway, Indiana" /><p class="photocredit">Photo: Tippecanoe River through Norway, Indiana &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.</p>
 <h2>At a glance</h2>
 <p><strong>Where:</strong> Winamac to Lafayette, about 182 miles &mdash; Indiana's premier smallmouth river. <strong>Species:</strong> smallmouth bass, walleye, white bass, channel catfish and rock bass. The Oakdale and Norway dams create Lake Freeman and Lake Shafer.</p>
@@ -1826,7 +1849,7 @@ def tippecanoe_river_body():
 <h2>Watch the water</h2>
 <p>Water levels below the Oakdale and Norway dams can change rapidly with releases &mdash; check the flows before you wade, and get out of the tailwater if the water starts rising. The river is mostly a wading and small-boat river; the dams are the danger, not the current.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
-""" + eats + """
+""" + eats + stays + """
 <p class="meta">Source: Indiana DNR and river guides &mdash; see <a href="rivers.html">Indiana rivers &amp; creeks</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
     return prose_page("Where to fish", "Tippecanoe River fishing guide",
                       "Indiana's premier smallmouth river &mdash; 182 miles from Winamac to Lafayette, with the best smallmouth and walleye water in the Oakdale Dam tailwater and a September&ndash;October peak.",
@@ -1900,6 +1923,17 @@ def eagle_creek_reservoir_body():
 
 def white_river_body():
     eats = eat_block("White River", EATS["White River, West Fork"])
+    stays = stay_block("the White River", "Indianapolis", [
+        ("Clarion Inn & Suites Northwest", "Hotel in Indianapolis",
+         "Clarion Inn Northwest, Indianapolis", "https://vrbo.com/affiliate/TOFNCCQ",
+         "Hotel on the northwest side, near the West Fork at Eagle Creek."),
+        ("Fairfield by Marriott Inn & Suites Indianapolis Fishers", "Hotel in Fishers",
+         "Fairfield Inn Fishers, Fishers", "https://vrbo.com/affiliate/0MkkVcw",
+         "Hotel in Fishers, near the West Fork at Noblesville."),
+        ("Hampton Inn & Suites Indianapolis-Fishers", "Hotel in Fishers",
+         "Hampton Inn Fishers, Fishers", None,
+         "Hotel in Fishers, minutes from the West Fork."),
+    ])
     prose = """<img class="spotimg" src="white-river.jpg" alt="White River West Fork in Indianapolis" /><p class="photocredit">Photo: White River West Fork in Indianapolis &mdash; IndyTaylor, CC BY-SA 4.0, via Wikimedia Commons.</p>
 <h2>At a glance</h2>
 <p><strong>Where:</strong> the West Fork runs Muncie, Anderson, Noblesville, Indianapolis, Martinsville and Spencer; the East Fork runs Columbus, Brownstown, Bedford and Shoals; the two meet near Shoals and flow on as the White River. <strong>Length:</strong> 362 miles of river in all. <strong>Species:</strong> smallmouth bass (the main draw), channel &amp; flathead catfish, white bass, rock bass, walleye in the tailwaters and freshwater drum; the East Fork adds spotted bass, longnose gar and sauger.</p>
@@ -1914,7 +1948,7 @@ def white_river_body():
 <h2>Boat vs bank</h2>
 <p>The West Fork through Indianapolis is Indiana's most accessible smallmouth river &mdash; bank access at nearly every bridge crossing and miles of greenway, so you can catch smallmouth on a lunch break. A kayak or canoe opens the Martinsville&ndash;Spencer float, and a boat opens the lower East Fork, which is big catfish water.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
-""" + eats + """
+""" + eats + stays + """
 <p class="meta">Sources: <a href="https://www.indianafishing.guide/lakes/white-river/" target="_blank" rel="noopener">White River fishing guide</a> &middot; <a href="https://events.in.gov/event/dnr_williams_dam_campground_to_close" target="_blank" rel="noopener">Indiana DNR Williams Dam Public Fishing Area</a>. Back to <a href="rivers.html">all Indiana rivers &amp; creeks</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
     return prose_page("Where to fish", "White River fishing guide",
                       "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
@@ -2755,7 +2789,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   approval" in Rakuten — the account's ONLY partnership (Approved filter
   returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links swapped Dec 7 to tracked Expedia Creator search links (10 towns). Dec 6: all 8 direct hotels re-checked on Expedia — still not listed; Holiday Inn Express Plymouth (tracked link expedia.com/affiliate/IFXqyon) added as a third stay for Lake Maxinkuckee (no hotel in Culver itself is on Expedia; Plymouth is ~15 min away), bringing tracked Expedia hotels to 19. Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%), re-checked Dec 6, still pending. RVShare via CJ: APPROVED Dec 5, 2026 (accepted Dec 5; Sale 4% on completed stays, $7 per new RV listed, 30-day cookie, ~$900 avg booking value) — tracked CJ link (kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F, property 101947178) live on the stay blocks Dec 6, 2026; Dec 7 the ?url= deep-link parameter was added so the link lands on the Indiana RV rentals page (the bare click URL landed on the RVShare homepage).
+- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links swapped Dec 7 to tracked Expedia Creator search links (11 towns). Dec 6: all 8 direct hotels re-checked on Expedia — still not listed; Holiday Inn Express Plymouth (tracked link expedia.com/affiliate/IFXqyon) added as a third stay for Lake Maxinkuckee (no hotel in Culver itself is on Expedia; Plymouth is ~15 min away), bringing tracked Expedia hotels to 19. Dec 7: Drury Inn & Suites Lafayette (expedia.com/affiliate/i2iK1ei) + Monticello Inn (expedia.com/affiliate/JDuXPFD) added, bringing tracked Expedia hotels to 21; stay blocks added to the Wabash, Tippecanoe, and White River guides; Lafayette town search link added (expedia.com/affiliate/JWc4M2U). Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%), re-checked Dec 6, still pending. RVShare via CJ: APPROVED Dec 5, 2026 (accepted Dec 5; Sale 4% on completed stays, $7 per new RV listed, 30-day cookie, ~$900 avg booking value) — tracked CJ link (kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F, property 101947178) live on the stay blocks Dec 6, 2026; Dec 7 the ?url= deep-link parameter was added so the link lands on the Indiana RV rentals page (the bare click URL landed on the RVShare homepage).
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
