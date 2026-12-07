@@ -51,6 +51,15 @@ originals were full-resolution Commons uploads.
 - **smallmouth-bass.jpg** (1920x1536, 680 KB) — Smallmouth bass (Micropterus dolomieu) swimming underwater, bronze with dark vertical bars — article photo for the smallmouth deep-dive, Dec 7, 2026
   - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Detailed_underwater_photo_of_smallmouth_bass_fish_micropterus_dolomieu.jpg
+- **largemouth-bass.jpg** (1920x1123, 270 KB) — Largemouth bass (Micropterus salmoides) swimming underwater, olive green with a dark lateral stripe — article photo for the largemouth deep-dive, Dec 7, 2026
+  - Photographer: Robert Pos — License: CC BY 2.0
+  - Commons: https://commons.wikimedia.org/wiki/File:1351_largemouth_bass_(Micropterus_salmoides)_300_dpi.jpg
+- **crappie.jpg** (1920x1536, 868 KB) — Black crappie (Pomoxis nigromaculatus) swimming underwater, deep-bodied with dark mottled spots — article photo for the crappie deep-dive, Dec 7, 2026
+  - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Pomoxis_nigromaculatus1.jpg
+- **catfish.jpg** (1920x1536, 736 KB) — Channel catfish (Ictalurus punctatus) swimming underwater among weeds — article photo for the catfish deep-dive, Dec 7, 2026
+  - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Ictalurus_punctatus_1.jpg
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
   - Photographer: Forest Service Photography (USDA) — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg
