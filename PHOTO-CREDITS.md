@@ -60,6 +60,9 @@ originals were full-resolution Commons uploads.
 - **catfish.jpg** (1920x1536, 736 KB) — Channel catfish (Ictalurus punctatus) swimming underwater among weeds — article photo for the catfish deep-dive, Dec 7, 2026
   - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Ictalurus_punctatus_1.jpg
+- **ice-fishing.jpg** (1920x1280, 373 KB) — An angler kneeling on a frozen lake, reeling a chain pickerel up through a hole in the ice — article photo for the ice fishing guide, Dec 7, 2026
+  - Photographer: Government of New Brunswick — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Ice_fisher_catching_a_fish_NB.jpg
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
   - Photographer: Forest Service Photography (USDA) — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg
