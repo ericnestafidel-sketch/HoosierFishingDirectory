@@ -48,6 +48,9 @@ originals were full-resolution Commons uploads.
 - **walleye.jpg** (1280x727, 304 KB) — Walleye (Sander vitreus) swimming, olive and gold with dark saddles — article photo for the walleye deep-dive, Dec 7, 2026
   - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Sander_vitreus.jpg
+- **smallmouth-bass.jpg** (1920x1536, 680 KB) — Smallmouth bass (Micropterus dolomieu) swimming underwater, bronze with dark vertical bars — article photo for the smallmouth deep-dive, Dec 7, 2026
+  - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Detailed_underwater_photo_of_smallmouth_bass_fish_micropterus_dolomieu.jpg
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
   - Photographer: Forest Service Photography (USDA) — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg
