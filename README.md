@@ -60,7 +60,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 ## Money / affiliates (Dec 6, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
-- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 6, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 6, still pending). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Expedia via CJ declined Nov 29, 2026.
+- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 6, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 6, still pending). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Sportsman's Guide via CJ: DECLINED Dec 7, 2026. Expedia via CJ declined Nov 29, 2026.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
