@@ -54,9 +54,9 @@ originals were full-resolution Commons uploads.
 - **largemouth-bass.jpg** (1920x1123, 270 KB) — Largemouth bass (Micropterus salmoides) swimming underwater, olive green with a dark lateral stripe — article photo for the largemouth deep-dive, Dec 7, 2026
   - Photographer: Robert Pos — License: CC BY 2.0
   - Commons: https://commons.wikimedia.org/wiki/File:1351_largemouth_bass_(Micropterus_salmoides)_300_dpi.jpg
-- **crappie.jpg** (1920x1536, 868 KB) — Black crappie (Pomoxis nigromaculatus) swimming underwater, deep-bodied with dark mottled spots — article photo for the crappie deep-dive, Dec 7, 2026
-  - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
-  - Commons: https://commons.wikimedia.org/wiki/File:Pomoxis_nigromaculatus1.jpg
+- **crappie.jpg** (1920x1280, 309 KB) — Black crappie (Pomoxis nigromaculatus) swimming, deep-bodied with dark mottled spots, whole fish in frame — article photo for the crappie deep-dive, Dec 7, 2026 (replaced the first crappie photo the same day: its dorsal fin tip was clipped)
+  - Photographer: U.S. Fish and Wildlife Service Mountain-Prairie Region — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Black_Crappie_(Pomoxis_nigromaculatus)_(53084649608).jpg
 - **catfish.jpg** (1920x1536, 736 KB) — Channel catfish (Ictalurus punctatus) swimming underwater among weeds — article photo for the catfish deep-dive, Dec 7, 2026
   - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Ictalurus_punctatus_1.jpg
