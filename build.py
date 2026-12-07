@@ -12,7 +12,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-06"
+TODAY = "2026-12-07"
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -40,6 +40,7 @@ STYLE = STYLE.replace("</style>", """
       .pricenote { font-size:.72rem; color:var(--muted); margin-top:6px; text-align:center; }
       .photocredit { font-size:.72rem; color:var(--muted); margin-top:4px; }
       .spotimg { width:100%; border-radius:10px; display:block; margin:10px 0 4px; }
+      .gearhero img { width:100%; border-radius:10px; display:block; margin:10px 0 4px; }
       .staycard { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; background:var(--surface); }
       .staycard h4 { margin:0 0 4px; font-size:1rem; }
       .staycard p { font-size:.92rem; margin:0 0 6px; }
@@ -72,6 +73,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-crappie-indiana.html",
          "article-catfish-indiana.html",
          "article-smallmouth-bass-indiana.html",
+         "article-walleye-indiana.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
@@ -122,7 +124,7 @@ def json_ld(filename, title, description, faq=None):
     return "\n    ".join(out)
 
 
-def page(filename, title, description, body, extra_head="", faq=None):
+def page(filename, title, description, body, extra_head="", faq=None, og_image="monroe-lake-hero.jpg"):
     schema = json_ld(filename, title, description, faq)
     html = f"""<!doctype html>
 <html lang="en">
@@ -138,7 +140,7 @@ def page(filename, title, description, body, extra_head="", faq=None):
     <meta property="og:description" content="{description}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="{DOMAIN}/{filename}" />
-    <meta property="og:image" content="{DOMAIN}/monroe-lake-hero.jpg" />
+    <meta property="og:image" content="{DOMAIN}/{og_image}" />
     {schema}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -413,13 +415,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Smallmouth Bass in Indiana">
+        <div class="feature" aria-label="Featured: Walleye in Indiana">
           <div>
-            <h2>Featured: Smallmouth Bass in Indiana</h2>
-            <p><strong>Indiana's river bass, and its hardest-fighting fish pound for pound</strong> &mdash; from the Tippecanoe's riffles to Brookville's rocky points, where to find them, what to throw in December, and the limits that apply (5 a day combined, 14 inches on lakes, the river slot rule).</p>
+            <h2>Featured: Walleye in Indiana</h2>
+            <p><strong>Indiana's night fish, and the low-light hunter behind the state's most storied record tie</strong> &mdash; Brookville Lake grows them, the Tippecanoe and Maumee rivers run them, and December is still a walleye month if you fish slow and deep (6 a day combined, 14 inches south of SR 26, 16 inches north).</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="article-smallmouth-bass-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the smallmouth guide</a>
+            <a class="btn light" href="article-walleye-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the walleye guide</a>
           </div>
         </div>
 
@@ -1543,6 +1545,19 @@ ARTICLES = [
 <p>The tackle is lighter than largemouth gear, and that is the point. A light to medium-light spinning rod from the <a href="best-rod.html">best-rod</a> page, a 2500-size reel from the <a href="best-reel.html">best-reel</a> page, and 6- to 8-pound line from the <a href="best-fishing-line.html">best-fishing-line</a> page is the standard river setup. The lures are small and natural: tube jigs in green pumpkin and smoke, Ned rigs, small crankbaits that dive 3 to 6 feet, spinnerbaits in white and chartreuse, and topwater poppers over the riffles on summer mornings. Live bait works too — hellgrammites, minnows, and crayfish are the river staples. Bank and wading anglers have the advantage here: wade the riffles, cast upstream, and work the lure down the seam where fast water meets slow. The <a href="tackle.html">tackle guide</a> covers the small jigs and crankbaits in detail, and the <a href="article-best-bass-lures-indiana.html">bass lures article</a> matches lure to cover by season.</p>
 <p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide treats smallmouth as black bass, combined with largemouth and spotted bass. In lakes and reservoirs the rule is 5 bass a day combined, with a 14-inch minimum size. In rivers and streams it is also 5 a day combined, but with a slot: no bass from 12 to 15 inches may be kept, and no more than two over 15 inches may be kept. Lake Michigan allows 3 a day at 14 inches, and the Ohio River main stem allows 6 a day at 12 inches. The possession limit is twice the daily bag. The season is year-round &mdash; there is no closed season on bass in Indiana. Special waters change the rule: Sugar Creek allows only one bass a day at 20 inches, Patoka Lake carries a 15-inch minimum, and rivers in the southern counties along the Ohio River use a 12-inch minimum instead of the slot, except on the Blue River, where the slot still applies. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large fish are the ones that make the next generation.</p>
 <p><strong>The short version:</strong> Indiana's river bass, hardest-fighting fish in the state. Fish the Tippecanoe first, then the White, Wabash, and St. Joseph rivers, and Brookville Lake for the lake fish — Monroe holds the 8-pound-3.6-ounce state record from 2024. Spring means shallow and feeding in the mid-50s to mid-60s; summer means early, late, and topwater over the riffles; fall means following baitfish; December means slow jigs in deep pools in the warmest part of the day. Tackle: light spinning rod, 6- to 8-pound line, tube jigs, Ned rigs, and small crankbaits. Limits: 5 black bass a day combined, 14 inches on lakes, the 12-to-15-inch slot on rivers &mdash; confirm in the current DNR guide.</p>"""),
+    dict(slug="article-walleye-indiana.html",
+         title="Walleye in Indiana: where, when, and how to catch them",
+         date="December 7, 2026",
+         blurb="Indiana's night fish — the low-light hunter behind the state's most storied record tie. Brookville Lake grows them, the Tippecanoe and Maumee rivers run them, and December is still a walleye month if you fish slow and deep.",
+         body="""<img class="spotimg" src="walleye.jpg" alt="A walleye swimming, olive and gold with dark saddles" /><p class="photocredit">Photo: Walleye &mdash; Eric Engbretson, U.S. Fish and Wildlife Service, public domain, via Wikimedia Commons.</p>
+<p>Walleye are the fish Indiana anglers talk about in low voices, usually after dark. They are the largest member of the perch family in North America, olive and gold with a black spot at the rear of the spiny dorsal fin and a white edge on the tail &mdash; and they are built for the hours most anglers have already gone home. Those glassy, reflective eyes gather what little light is left at dusk and dawn, which is why walleye feed hardest when the light is worst. The state record says everything about how good Indiana walleye water can be: it is a tie at 14 pounds 4 ounces, one fish from the Kankakee River in 1974 and one from the Tippecanoe River in 1977, and nothing has beaten either one in fifty years. Most of the walleye you will actually catch are 15 to 20 inches and one to three pounds &mdash; a 14-inch fish is two to three years old, a 16-incher three to four &mdash; but every cast carries the chance of the fish that ties the record.</p>
+<p>Start at Brookville Lake, because Brookville is not just the best walleye lake in Indiana &mdash; it is where Indiana's walleye come from. Each spring the DNR collects about 30 million walleye eggs at Brookville, which become roughly 25 million fry, 410,000 fingerlings, and 30,000 advanced fingerlings stocked into lakes and rivers across the state. More than 10.5 million fry went out in 2024 alone. The lake's own fishery is the payoff: DNR calls Brookville one of the state's premiere walleye fisheries, with fish over 10 pounds and 30 inches on record in its management reports. Fish it the way the fish live there &mdash; drop-offs and channel edges, main-lake structure, and the tributary arms where baitfish gather. Our <a href="brookville-lake.html">Brookville Lake guide</a> covers the ramps, the shore access, and where to stay if you make a weekend of it.</p>
+<p>The rivers are the other half of the story, and Indiana has two that matter. The Tippecanoe River below Oakdale Dam &mdash; the tailwater below Lake Freeman near Monticello &mdash; supports a natural-reproducing walleye population, one of the few river-run populations in the state, and the Norway Dam tailrace fishes the same way. The Maumee River below Hosey Dam in Fort Wayne is the famous one: DNR electrofishing there found almost one walleye per minute, and anglers regularly take 20 to 30 fish in a short session. The spring run peaks March to April, and the fall feed before ice-up is a second, less-crowded season. Access at Hosey is limited &mdash; steep banks near the Anthony Boulevard bridge, or by boat from a ramp about five miles down River Road &mdash; so plan it, don't wing it. The other lakes fill in the map: Monroe Lake is stocked annually (DNR tracked its walleye with radio tags in a 2008&ndash;09 study), Lake Maxinkuckee got 18,540 fingerlings in October 2026, Mississinewa's tailwater below the dam is strong for spring walleye and saugeye, Salamonie gets fingerlings every year, and Patoka is stocked too. Our <a href="tippecanoe-river.html">Tippecanoe</a>, <a href="maumee-river.html">Maumee</a>, <a href="wabash-river.html">Wabash</a>, and <a href="white-river.html">White River</a> guides cover the river access points; the <a href="monroe-lake.html">Monroe</a>, <a href="maxinkuckee-lake.html">Maxinkuckee</a>, and <a href="patoka-lake.html">Patoka</a> guides cover the lakes.</p>
+<p>Spring is the season the walleye run gets the attention, and for good reason: fish move shallow to spawn in rocky areas and river riffles, and the March-to-April runs on the Maumee and the Tippecanoe are the most concentrated fishing of the year. Summer sends them deep and makes dawn and dusk the hours that matter &mdash; walleye are most active on overcast days and in the first couple of hours after sunset and before sunrise, and a summer midday is the worst time to chase them. Fall is the second-best season after spring: as water drops through the 50s, walleye move shallower and follow baitfish schools along main-lake structure and into tributary arms, and night fishing with jerkbaits over shallow flats can be outstanding in October. December is the month that tests patience, and it is still a walleye month: the fish are deep, grouped up, and slow, but they keep eating. Fish the warmest part of the afternoon, fish 20 to 35 feet, and fish slow &mdash; blade baits and jigging spoons worked vertically, and a jig tipped with a minnow dragged along the bottom. Our <a href="article-fall-fishing-indiana.html">fall fishing guide</a> covers the October walleye bite in full, and the <a href="article-winter-fishing-indiana.html">winter guide</a> covers where the fishing stays good once the water drops below 40 degrees.</p>
+<p>The tackle is deliberately simple, and the jig-and-minnow is still the presentation everything else is measured against: a 1/8- to 3/8-ounce jig head matched to depth and current, tipped with a fathead minnow or half a nightcrawler, dragged or swum slowly along the bottom. Blade baits such as the Heddon Sonar or Silver Buddy, vertically jigged with short, sharp snaps near the bottom, are devastatingly effective in cold water. Trolling crankbaits covers water on the big reservoirs, and on the rivers the classic tailwater approach is a jig drifted downstream at the pace of the current, or cast to current breaks &mdash; eddies, wing dams, points, and bridge pilings &mdash; and retrieved with a lift-and-drop motion. Bottom bouncers and worm harnesses dragged around ledge drop-offs catch fish consistently too. The rod is a medium-light spinning setup from the <a href="best-rod.html">best-rod</a> page, a 2500-size reel from the <a href="best-reel.html">best-reel</a> page, and 6- to 10-pound line from the <a href="best-fishing-line.html">best-fishing-line</a> page; the <a href="tackle.html">tackle guide</a> covers the jigs and crankbaits, and the <a href="fish-finders.html">fish finder guide</a> is what finds the drop-offs and channel edges in the first place. Bank anglers should lean on the tailwaters below the dams and the causeways: that is where walleye come within casting range without a boat.</p>
+<p>Two cousins share the water, and telling them apart matters because the bag limit counts them together. Sauger are the river fish &mdash; darker olive to brown, with dark saddles across the back and scattered dark bars on the spiny dorsal &mdash; common in the larger rivers, especially the Ohio and the Wabash, and the state record is 6 pounds 1 ounce from the Tippecanoe River. Saugeye are the hatchery cross: female walleye eggs from Brookville Lake crossed with male sauger milt from the Ohio River, about 1.1 million fry and 117,000 fingerlings stocked a year, and they survive and grow better than walleye in warm, turbid lakes where walleye stocking had poor results. The saugeye record is 8 pounds 8 ounces from Scottsburg Reservoir. All three &mdash; walleye, sauger, saugeye &mdash; count toward the same six-fish daily bag, so learn the difference before you fill a stringer: walleye are olive-gold with the black dorsal spot and white tail edge, sauger are darker with saddles, saugeye are in between with faint saddles and dark bars or spots. The <a href="species.html">species page</a> carries the site's walleye, sauger, and saugeye entries side by side.</p>
+<p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide is 6 walleye, sauger, and saugeye per day, in combination, with a year-round season. The walleye minimum is where it gets specific: 14 inches for waters south of State Road 26, and 16 inches for waters north of it. There are exceptions worth knowing before you keep a fish &mdash; Bass Lake and Wolf Lake drop back to 14 inches, Lake George is 15 inches, and Wall Lake is 16 inches with a two-fish daily bag. Sauger and saugeye have no statewide size limit, except at Huntingburg Lake, Glenn Flint Lake, and Sullivan Lake, and on the Ohio River, where the minimum is 14 inches. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large females are the fish that make the next generation.</p>
+<p><strong>The short version:</strong> Indiana's night fish, built for low light. Fish Brookville first &mdash; the state's premier walleye lake and the source of its stocking program &mdash; then the Tippecanoe below Oakdale Dam and the Maumee below Hosey Dam in Fort Wayne, with Monroe, Maxinkuckee, Mississinewa, Salamonie, and Patoka filling in the map. Spring means the March-to-April river runs; summer means dawn and dusk; fall means blade baits and jigging spoons in 20 to 35 feet and jerkbaits at night in October; December means slow, deep, and patient in the warmest part of the day. Tackle: medium-light spinning rod, 6- to 10-pound line, a jig tipped with a minnow, and blade baits when the water turns cold. Limit is 6 walleye, sauger, and saugeye a day combined, 14 inches south of SR 26 and 16 inches north &mdash; confirm in the current DNR guide. The record is a tie at 14 pounds 4 ounces, Kankakee 1974 and Tippecanoe 1977, and it has stood for fifty years.</p>"""),
     dict(slug="article-christmas-gifts-anglers.html",
          title="Christmas gifts for anglers",
          date="December 1, 2026",
@@ -1666,6 +1681,10 @@ def christmas_gifts_body():
         "Eight gifts an Indiana angler would actually want &mdash; rods, reels, waders, a fish finder, and a tackle box &mdash; from $17 to $120, all with prices dated to the day they were checked.",
         "Prices as seen on the dates noted on each card.",
         rows, cards)
+    # Dec 7, 2026 daily run: real Patoka Lake photo (visually verified) —
+    # baked into the build so a rebuild keeps it, with og:image to match.
+    section = section.replace("<h2>Quick picks</h2>",
+        '<div class="gearhero"><img src="patoka-lake.jpg" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" loading="lazy" /></div>\n        <p class="photocredit">Photo: Patoka Lake, Indiana — Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>\n        <h2>Quick picks</h2>', 1)
     return section + f"""
         <div class="prose">
 {intro}
@@ -2087,6 +2106,10 @@ PAGES = [
      "title": "Smallmouth Bass in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
      "blurb": "Indiana's river bass — the hardest-fighting fish in the state, from the Tippecanoe's riffles to Brookville's rocky points. Where to find them, what to throw, and the limits that apply.",
      "keys": "smallmouth bass indiana tippecanoe brookville monroe white river wabash tube jig ned rig river slot limits"},
+    {"id": "article-walleye", "url": "article-walleye-indiana.html", "label": "None",
+     "title": "Walleye in Indiana: Where, When, and How to Catch Them | Hoosier Fishing Directory",
+     "blurb": "Indiana's night fish — the low-light hunter behind the state's most storied record tie. Brookville Lake grows them, the Tippecanoe and Maumee rivers run them, and December is still a walleye month.",
+     "keys": "walleye indiana brookville tippecanoe maumee hosey dam oakdale saugeye sauger jig blade bait limits"},
     {"id": "article-spring-crappie", "url": "article-spring-crappie-indiana.html", "label": "None",
      "title": "Spring Crappie Fishing in Indiana | Hoosier Fishing Directory",
      "blurb": "The spawn pulls scattered crappie into shallow, reachable cover — and for a few weeks a year, the bank angler can keep up with the boat.",
@@ -2578,11 +2601,13 @@ def main():
         if a["slug"] == "article-christmas-gifts-anglers.html":
             page(a["slug"],
                  a["title"] + " | Hoosier Fishing Directory",
-                 a["blurb"], christmas_gifts_body())
+                 a["blurb"], christmas_gifts_body(),
+                 og_image="patoka-lake.jpg")
         else:
             page(a["slug"],
                  a["title"] + " | Hoosier Fishing Directory",
-                 a["blurb"], article_body(a))
+                 a["blurb"], article_body(a),
+                 og_image="walleye.jpg" if a["slug"] == "article-walleye-indiana.html" else "monroe-lake-hero.jpg")
 
     for g in ["monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
               "wawasee-lake.html", "maxinkuckee-lake.html", "geist-reservoir.html",
@@ -2739,6 +2764,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #7 is Crappie in Indiana (Dec 5, 2026 daily run — second species deep-dive).
 #8 is Catfish in Indiana (Dec 5, 2026 daily run — third species deep-dive).
 #9 is Smallmouth Bass in Indiana (Dec 6, 2026 daily run — fourth species deep-dive).
+#10 is Walleye in Indiana (Dec 7, 2026 weekly article — fifth species deep-dive).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -2772,6 +2798,7 @@ then request indexing 1-2 pages/day in this order:
 41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
 42. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
 43. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
+44. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

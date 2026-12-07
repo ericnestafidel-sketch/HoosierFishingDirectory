@@ -130,6 +130,7 @@ Home features one lake/river per build — #1 is Monroe Lake (Dec 1, 2026),
 #7 is Crappie in Indiana (Dec 5, 2026 daily run — second species deep-dive).
 #8 is Catfish in Indiana (Dec 5, 2026 daily run — third species deep-dive).
 #9 is Smallmouth Bass in Indiana (Dec 6, 2026 daily run — fourth species deep-dive).
+#10 is Walleye in Indiana (Dec 7, 2026 weekly article — fifth species deep-dive).
 The feature rotates when new pages/articles land, not on a fixed date.
 
 ## Indexing plan (paced — Google's daily quota is small)
@@ -163,6 +164,7 @@ then request indexing 1-2 pages/day in this order:
 41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
 42. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
 43. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
+44. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
