@@ -63,6 +63,15 @@ originals were full-resolution Commons uploads.
 - **ice-fishing.jpg** (1920x1280, 373 KB) — An angler kneeling on a frozen lake, reeling a chain pickerel up through a hole in the ice — article photo for the ice fishing guide, Dec 7, 2026
   - Photographer: Government of New Brunswick — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Ice_fisher_catching_a_fish_NB.jpg
+- **rainbow-trout.jpg** (1920x1371, 345 KB) — Rainbow trout (Oncorhynchus mykiss) swimming underwater, spotted body with a pink lateral stripe — page photo for the trout stocking guide, Dec 7, 2026
+  - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Close_up_of_rainbow_trout_fish_underwater_oncorhynchus_mykiss.jpg
+- **tournament-weighin.jpg** (1920x1272, 535 KB) — Anglers at a tournament weigh-in, holding a bag of fish over a livewell tank under a tent, bass boat behind — page photo for the tournaments calendar, Dec 7, 2026
+  - Photographer: U.S. Army — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:A_team_of_Fishermen_wait_their_turn_to_weigh_in_during_the_9th_Annual_Fishing_for_Freedom_Tournament_141011-A-PU919-135.jpg
+- **family-fishing.jpg** (1598x1068, 212 KB) — Adults and children fishing from a wooden pier over a pond, one adult lifting a net with a fish in it — page photo for the free fishing days guide, Dec 7, 2026
+  - Photographer: public domain (U.S. government photo) — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Adults_and_children_enjoy_afternoon_of_fishing_at_pond.jpg
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
   - Photographer: Forest Service Photography (USDA) — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg

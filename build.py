@@ -81,7 +81,9 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "wabash-river.html", "tippecanoe-river.html", "seasonal-species-calendar.html",
          "maxinkuckee-lake.html", "geist-reservoir.html", "eagle-creek-reservoir.html",
          "white-river.html", "st-joseph-river.html", "maumee-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
-         "contact.html", "about.html", "canoe-kayak-rentals.html"}
+         "contact.html", "about.html", "canoe-kayak-rentals.html",
+         "fishing-tournaments-indiana.html", "free-fishing-days-indiana.html",
+         "trout-stocking-indiana.html"}
 
 def header(current):
     links = "".join(
@@ -452,7 +454,7 @@ def home_body():
           <h2>Start here</h2>
           <p class="sub">The first pages of the fishing directory &mdash; lakes, rivers, species and gear guides, added one verified page at a time.</p>
           <div class="tiles" id="hometiles"></div>
-          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="how.html">How It Works</a></p>
+          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="fishing-tournaments-indiana.html">Tournaments</a> &middot; <a href="free-fishing-days-indiana.html">Free Fishing Days</a> &middot; <a href="trout-stocking-indiana.html">Trout Stocking</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="how.html">How It Works</a></p>
         </section>
 
         <div class="stats" aria-label="Directory at a glance">
@@ -2059,6 +2061,118 @@ def canoe_kayak_rentals_body():
                       "Float a river or paddle a lake without owning a boat — twelve verified Indiana canoe and kayak rentals, from Whitewater River liveries to hourly lake rentals, with shuttle service where it exists.",
                       prose)
 
+def tournaments_body():
+    prose = """<img class="spotimg" src="tournament-weighin.jpg" alt="Anglers at a tournament weigh-in, holding a bag of fish over a livewell tank under a tent, with a bass boat behind them" /><p class="photocredit">Photo: Tournament weigh-in &mdash; U.S. Army, public domain, via Wikimedia Commons.</p>
+<p>Indiana runs bass tournaments from March into October, from the MLF Phoenix Bass Fishing League's Indiana Division down to Tuesday-night club series on small lakes. This page is the calendar for the big circuits — the ones with published 2027 schedules — with the lake, the launch, and where to stay for each event. Dozens of club events run alongside these; the circuits below are the starting point, not the whole map.</p>
+<p><strong>Dates move.</strong> Weather, water levels, and ramp closures shift tournaments, so confirm every date with the organizer before you travel. This calendar is re-checked monthly in the site's routine — last checked December 7, 2026.</p>
+<h2>2027 calendar</h2>
+<table>
+<tr><th>Date</th><th>Event</th><th>Water</th><th>Stay</th></tr>
+<tr><td>Apr 4, 2027</td><td>Hoosier Open, South Division</td><td>Patoka Lake</td><td><a href="patoka-lake.html">Stay near Patoka &rarr;</a></td></tr>
+<tr><td>Apr 17&ndash;18, 2027</td><td>IBF Zone 1 Regional Championship</td><td>Lake James</td><td>&mdash;</td></tr>
+<tr><td>Apr 24, 2027</td><td>MLF Phoenix BFL Indiana #1</td><td>Lake Monroe, Cutright Ramp</td><td><a href="monroe-lake.html">Stay near Monroe &rarr;</a></td></tr>
+<tr><td>Apr 25, 2027</td><td>Hoosier Open, East Division</td><td>Brookville Lake</td><td><a href="brookville-lake.html">Stay near Brookville &rarr;</a></td></tr>
+<tr><td>May 8, 2027</td><td>IBF Zone 1 Open</td><td>Lake Wawasee, DNR Ramp</td><td><a href="wawasee-lake.html">Stay near Wawasee &rarr;</a></td></tr>
+<tr><td>May 15, 2027</td><td>MLF Phoenix BFL Indiana #2</td><td>Patoka Lake</td><td><a href="patoka-lake.html">Stay near Patoka &rarr;</a></td></tr>
+<tr><td>May 22, 2027</td><td>Hoosier Open, East Division</td><td>Brookville Lake</td><td><a href="brookville-lake.html">Stay near Brookville &rarr;</a></td></tr>
+<tr><td>May 23, 2027</td><td>Hoosier Open, South Division</td><td>Lake Monroe</td><td><a href="monroe-lake.html">Stay near Monroe &rarr;</a></td></tr>
+<tr><td>Jun 5, 2027</td><td>Hoosier Open, East Division</td><td>Tanners Creek, Ohio River</td><td>&mdash;</td></tr>
+<tr><td>Jun 13, 2027</td><td>Hoosier Open, South Division</td><td>Rocky Point, Ohio River</td><td>&mdash;</td></tr>
+<tr><td>Jun 19, 2027</td><td>MLF Phoenix BFL Indiana #3</td><td>Lake Monroe, Cutright Ramp</td><td><a href="monroe-lake.html">Stay near Monroe &rarr;</a></td></tr>
+<tr><td>Jul 10, 2027</td><td>MLF Phoenix BFL Indiana #4</td><td>Ohio River, Rocky Point Marina, Cannelton</td><td>&mdash;</td></tr>
+<tr><td>Jul 11, 2027</td><td>Hoosier Open, East Division</td><td>Tanners Creek, Ohio River</td><td>&mdash;</td></tr>
+<tr><td>Jul 18, 2027</td><td>Hoosier Open, South Division</td><td>Lake Monroe</td><td><a href="monroe-lake.html">Stay near Monroe &rarr;</a></td></tr>
+<tr><td>Aug 21, 2027</td><td>MLF Phoenix BFL Indiana #5</td><td>Ohio River, Lawrenceburg Ramp</td><td>&mdash;</td></tr>
+<tr><td>Oct 2, 2027</td><td>IBF Tournament of Champions</td><td>Location to be announced</td><td>&mdash;</td></tr>
+</table>
+<h2>Weeknight series: Fishers of Men, Dogwood Lake</h2>
+<p>The Fishers of Men Weeknight Series runs Tuesday evenings at Dogwood Lake (Glendale Fish &amp; Wildlife Area) — brief meeting at 6:00, fish until 9:00. The 2027 dates: April 6, April 20, May 4, May 18, June 1, June 15, June 29, July 13, July 27, and August 10. A full field of 25 boats pays out to the top five teams plus big bass.</p>
+<h2>How tournaments work in Indiana</h2>
+<p>Most bass tournaments here are five-fish limits, catch-and-release, with the fish weighed live and returned to the water. Entry fees and rules are the circuit's own — check the organizer's site before you enter, and bring an Indiana fishing license: you need one at 18 or older even to fish a tournament. The big circuits have their own pages: MLF's Phoenix BFL Indiana Division schedule, the Hoosier Open series on Facebook, the Indiana Bass Federation at indianabass.com, and Fishers of Men at fomntt.com. Club trails — Michiana, Anglers Choice, Casting Couples, Potato Creek Bass Club and the rest — run dozens of dates on the northern lakes; the DNR's tournament listings and the clubs' own pages are where those live.</p>
+<h2>Fishing the tournament lakes</h2>
+<p>Four of the lakes on this calendar have full guides on this site, with ramps, species, and stays: <a href="monroe-lake.html">Monroe Lake</a>, <a href="patoka-lake.html">Patoka Lake</a>, <a href="brookville-lake.html">Brookville Lake</a>, and <a href="wawasee-lake.html">Lake Wawasee</a>. <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> hosts club events through the season too. The <a href="article-largemouth-bass-indiana.html">largemouth guide</a> and <a href="article-smallmouth-bass-indiana.html">smallmouth guide</a> cover the fish these tournaments chase.</p>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="gear.html">Gear guides</a></p>
+<p class="meta">Sources: MLF's published 2027 Phoenix BFL Indiana schedule; Hoosier Open Tournaments Facebook post, November 2026; Indiana Bass Federation Zone 1 minutes, October 31, 2026; Fishers of Men Dogwood Lake division schedule. Checked December 7, 2026. Dates move — confirm with the organizer before you travel.</p>"""
+    return prose_page("Where to fish", "Indiana fishing tournaments: 2027 calendar",
+                      "Indiana's 2027 bass tournament calendar — MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation and the Fishers of Men weeknight series — with the lake, the launch, and where to stay for each event.",
+                      prose)
+
+def free_fishing_days_body():
+    prose = """<img class="spotimg" src="family-fishing.jpg" alt="Adults and children fishing from a wooden pier over a pond, one adult lifting a net with a fish in it" /><p class="photocredit">Photo: Adults and children fishing at a pond &mdash; public domain, via Wikimedia Commons.</p>
+<p>Four days a year, Indiana residents can fish any public water in the state without a fishing license or a trout/salmon stamp. It is the DNR's open door: the cheapest way to try fishing, take your family out, or introduce a friend to the sport. Everything else still applies — seasons, bag limits, size limits, all of it — so treat it like any other day on the water except the license.</p>
+<h2>2027 dates — not announced yet</h2>
+<p><strong>The DNR has not announced the 2027 Free Fishing Days yet.</strong> This page updates the day the DNR posts them — check back here, or watch the DNR's own <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/free-fishing-days/" target="_blank" rel="noopener">Free Fishing Days page</a>. The pattern in recent years has been four days: one in May, two in June, one in September.</p>
+<h2>2026 dates (past, for reference)</h2>
+<p>For planning purposes, the 2026 dates were: <strong>Saturday, May 10; Saturday–Sunday, June 6–7; and Saturday, September 26.</strong> Those dates are over — do not use them for 2027.</p>
+<h2>Who qualifies</h2>
+<p><strong>Indiana residents.</strong> The DNR defines a resident as someone who has kept a true, fixed, permanent home in Indiana for at least 60 consecutive days and does not claim fishing residency in another state — an Indiana driver's license or state ID is the simplest proof if a conservation officer asks. <strong>Anglers 17 and under never need a license</strong>, free day or not. <strong>Non-residents do not qualify</strong> — visiting anglers 18 and older still need a license on free days (annual nonresident $60, with shorter options available).</p>
+<h2>Where to go</h2>
+<p>Any public water in Indiana: state-owned reservoirs, state parks with lake or river access, and fish and wildlife areas. The DNR stocks fish in urban locations such as city parks across the state, so there is usually a spot close by. Good first-time waters with guides on this site: <a href="monroe-lake.html">Monroe Lake</a>, <a href="patoka-lake.html">Patoka Lake</a>, <a href="brookville-lake.html">Brookville Lake</a>, <a href="wawasee-lake.html">Lake Wawasee</a>, <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a>, and <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a>. The DNR Calendar lists properties hosting free-fishing events on the day. Our <a href="first-trip.html">first-trip page</a> covers license prices, what to bring, and the rules that matter on day one.</p>
+<h2>What to bring — and what if you own no gear</h2>
+<p>A rod and reel, a little tackle, sunscreen, water, and something to sit on. If you own no gear at all, the DNR's Fishing Tackle Loaner Program lends rods, reels, and basic tackle for the day at no cost through participating park offices and nature centers — ask at the property office. For a first-timer, the setup that catches the most fish on these waters is the simplest one: a small hook and a bobber with a worm or a cricket, fished a couple of feet deep near the bank. Bluegill bite it all day, and a bluegill on a bobber is how most Indiana anglers started.</p>
+<h2>The rules that still apply</h2>
+<p>Only the license is waived. Bag limits, size minimums, legal methods, and seasonal rules all apply exactly as they would on any other day — including the trout/salmon stamp waiver, which only covers the stamp, not the trout rules themselves. Fishing without a required license on any other day is a Class C misdemeanor in Indiana. If you like the free day, an annual resident license is $23 and runs April 1 through March 31, at GoOutdoorsIN.com.</p>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="gear.html">Gear guides</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a></p>
+<p class="meta">Sources: Indiana DNR Free Fishing Days page; DNR Free Fishing Days reminder, May 2026. Checked December 7, 2026 — 2027 dates not yet posted by the DNR. This page updates the day they appear.</p>"""
+    return prose_page("Where to fish", "Indiana Free Fishing Days",
+                      "Four days a year, Indiana residents can fish any public water without a license or trout stamp. The 2026 dates are past — the 2027 dates are not announced yet, and this page updates the day the DNR posts them.",
+                      prose)
+
+def trout_stocking_body():
+    prose = """<img class="spotimg" src="rainbow-trout.jpg" alt="A rainbow trout swimming underwater, spotted body with a pink stripe down its side" /><p class="photocredit">Photo: Rainbow trout &mdash; Eric Engbretson, U.S. Fish and Wildlife Service, public domain, via Wikimedia Commons.</p>
+<p><strong>Stocking info checked December 7, 2026</strong> against the DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026). The DNR publishes a new plan each spring — this page updates when it changes, and the update is named in the site's daily report.</p>
+<p>The DNR stocks about 52,000 trout a year across 37 bodies of water in 22 Indiana counties — rainbow trout in the spring and fall, brown trout in May. The fish come from the Curtis Creek Trout Rearing Station near Howe in LaGrange County and average about 11 inches in the spring, 13 to 15 inches in the fall events. Most of it is put-and-take fishing: the trout go in, anglers catch them within days or weeks, and the next stocking refills the water. It is the most accessible trout fishing in the state — no mountain stream required, just a park pond or a small creek, and a trout that bites on a worm under a bobber.</p>
+<h2>When they go in</h2>
+<p><strong>Lakes, early spring (mid-March to mid-April):</strong> lake stockings happen as the ice goes out, and there is no closed season for trout on inland lakes — you can fish a stocked lake the day the fish go in. <strong>Streams, spring:</strong> stocked in the weeks before trout season opens on inland streams, which was Saturday, April 25, 2026. <strong>Brown trout, mid-May.</strong> <strong>Fall stockings, mid-to-late October:</strong> park ponds and urban creeks, timed to the cooling water, with family fishing events at some of them.</p>
+<h2>Lake stockings — early spring 2026</h2>
+<table>
+<tr><th>County</th><th>Lake</th><th>Fish</th></tr>
+<tr><td>Greene</td><td>Airline Pit</td><td>1,000 rainbow</td></tr>
+<tr><td>Greene</td><td>Midland Lake</td><td>1,000 rainbow</td></tr>
+<tr><td>Kosciusko</td><td>Wyland Lake</td><td>350 rainbow</td></tr>
+<tr><td>LaGrange</td><td>Martin Lake</td><td>800 rainbow</td></tr>
+<tr><td>LaGrange</td><td>Oliver Lake</td><td>4,200 rainbow, 3,245 brown</td></tr>
+<tr><td>LaGrange</td><td>Rainbow Pit</td><td>350 rainbow</td></tr>
+<tr><td>Lake</td><td>Fancher Lake</td><td>650 rainbow</td></tr>
+<tr><td>Lawrence</td><td>Spring Mill Lake</td><td>750 rainbow</td></tr>
+<tr><td>Marion</td><td>Delaware Lake</td><td>600 rainbow</td></tr>
+<tr><td>Noble</td><td>Sand Lake</td><td>350 rainbow</td></tr>
+<tr><td>Steuben</td><td>Green Lake</td><td>200 rainbow</td></tr>
+<tr><td>Steuben</td><td>Lake Gage</td><td>2,000 rainbow</td></tr>
+<tr><td>St. Joseph</td><td>Pinhook Park</td><td>400 rainbow</td></tr>
+</table>
+<p>Lake totals: 14,150 rainbow trout, 3,245 brown trout. All numbers are the DNR's targets — the actual count varies with production and access.</p>
+<h2>Stream stockings — spring 2026</h2>
+<table>
+<tr><th>County</th><th>Stream</th><th>Fish</th></tr>
+<tr><td>Allen</td><td>Cedar Creek</td><td>300 brown</td></tr>
+<tr><td>Allen</td><td>Spy Run, Franke Park</td><td>400 rainbow</td></tr>
+<tr><td>Elkhart</td><td>Cobus Creek</td><td>250 rainbow, 750 brown</td></tr>
+<tr><td>Elkhart</td><td>Little Elkhart River</td><td>3,000 rainbow, 3,750 brown</td></tr>
+<tr><td>Elkhart</td><td>Rowe-Eden Ditch</td><td>150 rainbow</td></tr>
+<tr><td>LaGrange</td><td>Pigeon River</td><td>6,000 rainbow</td></tr>
+<tr><td>Franklin</td><td>Brookville Tailwater</td><td>1,500 rainbow</td></tr>
+</table>
+<p>Stream totals: 20,150 rainbow and 8,700 brown in the northern streams; 3,375 rainbow in the southern streams. The Pigeon River is the single biggest stream stocking in the state at 6,000 rainbows, and the Little Elkhart is the brown trout water at 3,750.</p>
+<h2>Fall stockings — October 2026</h2>
+<p>The fall program puts trout in community waters where families can reach them: <strong>Shoaff Park Pond</strong> in Fort Wayne (300 fish), <strong>Spy Run Creek</strong> at Franke Park in Fort Wayne (200), and <strong>Memorial Park</strong> in Huntington, north pond only (225). The fall fish run 13 to 15 inches — bigger than the spring fish — and fishing opens once stocking is done, usually by late October.</p>
+<h2>The rules</h2>
+<p>The bag limit for trout in inland waters — everything except Lake Michigan and its tributaries — is <strong>5 per day, 7-inch minimum</strong>. Anglers 18 and older need a valid Indiana fishing license <strong>and</strong> a trout/salmon stamp, which you can buy at GoOutdoorsIN.com or in the GoOutdoorsIN app. The stamp is waived on <a href="free-fishing-days-indiana.html">Free Fishing Days</a> for Indiana residents. There is no closed season on inland lakes; streams open on the last Saturday in April.</p>
+<h2>How to catch a stocked trout</h2>
+<p>Stocked trout are not wild trout — they were raised on pellets, they hug the bank and the release point, and they bite in the first week after stocking better than any other week of the year. The setup that works: an ultralight rod, 5&frac12; to 6&frac12; feet, with 2- to 4-pound line. A small hook with PowerBait dough or a worm under a bobber, fished a couple of feet deep, is the classic — the dough floats the bait off the bottom where the trout cruise. A small inline spinner like a Mepps Aglia, cast and retrieved slow, covers water when the fish are spread out. Fish mornings and evenings, fish close to where the truck backed up to the water, and keep the first few — stocked trout are meant to be eaten, and the daily limit is five.</p>
+<h2>Gear for stocked trout</h2>
+<p>The gear below is what the section above describes — all Amazon links, and the site earns a small commission if you buy through them. Prices change, so each link goes to the listing to check the current price.</p>
+<ul>
+<li><strong>Berkley PowerBait Trout Dough Bait, 4-pack</strong> — the stocked-trout bait: moldable dough in chartreuse, rainbow, fluorescent orange, and yellow. Roll a ball onto a small hook and fish it under a bobber. <a href="https://www.amazon.com/dp/B07XYRFM7L?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
+<li><strong>Mepps Aglia trout spinner</strong> — the small inline spinner for covering water: cast it out, reel it back slow, and let the blade flash. The trout spinner in the site's own species bait lists. <a href="https://www.amazon.com/dp/B0000AUWQT?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
+<li><strong>PLUSINNO 137-piece lure kit</strong> — the tackle box for a stocked-trout trip: small jigs and spoons sized for panfish and trout, in one kit. <a href="https://www.amazon.com/dp/B0CT25MCP5?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
+</ul>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="free-fishing-days-indiana.html">Free Fishing Days</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
+<p class="meta">Sources: Indiana DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026); DNR trout stocking news releases, April and October 2026. Checked December 7, 2026. The DNR's stocking plan is checked in this site's daily routine and this page updates whenever it changes.</p>"""
+    return prose_page("Where to fish", "Indiana trout stocking: where the DNR stocks trout",
+                      "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
+                      prose)
+
 def seasonal_calendar_body():
     prose = """<h2>When to fish what, in Indiana</h2>
 <p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
@@ -2263,6 +2377,18 @@ PAGES = [
      "title": "Canoe & Kayak Rentals in Indiana: River Liveries & Lake Rentals | Hoosier Fishing Directory",
      "blurb": "Twelve verified Indiana canoe and kayak rentals — Whitewater River and Blue River liveries, White River and Tippecanoe floats, and hourly kayak rentals on Eagle Creek, Geist, Patoka and Maxinkuckee.",
      "keys": "canoe kayak rental indiana livery whitewater blue river white river tippecanoe eagle creek geist patoka"},
+    {"id": "tournaments", "url": "fishing-tournaments-indiana.html", "label": "None",
+     "title": "Indiana Fishing Tournaments: 2027 Calendar & Where to Stay | Hoosier Fishing Directory",
+     "blurb": "Indiana's 2027 bass tournament calendar — MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation and the Fishers of Men weeknight series — with the lake, the launch, and where to stay.",
+     "keys": "indiana fishing tournaments 2027 bass bfl hoosier open ibf monroe patoka brookville wawasee calendar"},
+    {"id": "free-fishing-days", "url": "free-fishing-days-indiana.html", "label": "None",
+     "title": "Indiana Free Fishing Days: Fish Without a License | Hoosier Fishing Directory",
+     "blurb": "Four days a year, Indiana residents can fish any public water without a license or trout stamp. The 2026 dates are past — the 2027 dates are not announced yet.",
+     "keys": "free fishing days indiana dnr license free resident 2027"},
+    {"id": "trout-stocking", "url": "trout-stocking-indiana.html", "label": "None",
+     "title": "Indiana Trout Stocking: Where the DNR Stocks Trout | Hoosier Fishing Directory",
+     "blurb": "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
+     "keys": "trout stocking indiana dnr rainbow brown pigeon river oliver lake brookville tailwater"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2634,6 +2760,18 @@ def main():
          "Canoe & Kayak Rentals in Indiana: River Liveries & Lake Rentals | Hoosier Fishing Directory",
          "Float a river or paddle a lake without owning a boat — twelve verified Indiana canoe and kayak rentals, from Whitewater River liveries to hourly lake rentals, with shuttle service where it exists.",
          canoe_kayak_rentals_body(), faq=RENTALS_FAQ)
+    page("fishing-tournaments-indiana.html",
+         "Indiana Fishing Tournaments: 2027 Calendar & Where to Stay | Hoosier Fishing Directory",
+         "Indiana's 2027 bass tournament calendar — MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation and the Fishers of Men weeknight series — with the lake, the launch, and where to stay for each event.",
+         tournaments_body(), og_image="tournament-weighin.jpg")
+    page("free-fishing-days-indiana.html",
+         "Indiana Free Fishing Days: Fish Without a License | Hoosier Fishing Directory",
+         "Four days a year, Indiana residents can fish any public water without a license or trout stamp. The 2026 dates are past — the 2027 dates are not announced yet, and this page updates the day the DNR posts them.",
+         free_fishing_days_body(), og_image="family-fishing.jpg")
+    page("trout-stocking-indiana.html",
+         "Indiana Trout Stocking: Where the DNR Stocks Trout | Hoosier Fishing Directory",
+         "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
+         trout_stocking_body(), og_image="rainbow-trout.jpg")
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2724,7 +2862,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (46, Dec 7, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026)
+## Pages (49, Dec 7, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured: Ice fishing in Indiana (rotated Dec 7, 2026 — was Walleye in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -2747,6 +2885,9 @@ Contact: hoosierdiamonddirectory@gmail.com
   points, species by season, hazards, gear links; Tippecanoe, White River and St. Joseph River have eats lines)
 - `seasonal-species-calendar.html` — month-by-month what bites where
 - `canoe-kayak-rentals.html` — 12 verified canoe & kayak rentals (8 river liveries with shuttle trips, 4 hourly lake rentals); all links plain, no affiliate programs; sources are each outfitter's own site, checked Dec 4, 2026. Held over as verified-but-not-listed: Whitewater Canoe Rental (Whitewater River, 2nd outfitter), Gilligan's Boats (Patoka Lake, 2nd marina), Chain O'Lakes State Park boat rental (Albion). Left out as unverified: Brookville Lake marinas for kayaks specifically (DNR lists Quakertown Marina + Kent's Harbor for kayak/paddleboard rentals, but Kent's Harbor's own site lists only pontoon/ski boats and points kayakers at Morgan's/Whitewater); Morse Reservoir (no rental found); Tippecanoe River State Park itself (does NOT rent boats — confirmed); Sugar Creek liveries (Crawfordsville area — excluded, site stays anonymous).
+- `fishing-tournaments-indiana.html` — 2027 bass tournament calendar: MLF Phoenix BFL Indiana (5 events), Hoosier Open (7), IBF Zone 1 (3), Fishers of Men Dogwood weeknights (10); lake-stay links on the lake-guide entries; re-checked monthly in the daily routine; sources MLF schedule, Hoosier Open Facebook Nov 2026, IBF Zone 1 minutes Oct 31 2026, Fishers of Men. Dec 7, 2026.
+- `free-fishing-days-indiana.html` — evergreen Free Fishing Days page: 2026 dates listed as past (May 10, Jun 6–7, Sep 26); 2027 dates NOT announced yet by DNR — page updates the day they post. Dec 7, 2026.
+- `trout-stocking-indiana.html` — DNR trout stocking: 2026 plan (52,000 trout, 37 waters, 22 counties), lake + stream + fall tables, rules (5/day, 7 in), gear section with Amazon links (PowerBait B07XYRFM7L, Mepps Aglia trout B0000AUWQT, PLUSINNO kit B0CT25MCP5); DNR plan checked in the daily routine, page updates when it changes. Dec 7, 2026.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
