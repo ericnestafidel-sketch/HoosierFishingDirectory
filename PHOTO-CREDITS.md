@@ -75,6 +75,12 @@ originals were full-resolution Commons uploads.
 - **fishing-tipsaw-lake.jpg** (1920x1440, 225 KB) — Bank fishing from Tipsaw Lake Dam at sunrise, Hoosier National Forest (USDA Forest Service photo)
   - Photographer: Forest Service Photography (USDA) — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Bank_fishing_from_Tipsaw_Lake_Dam_at_sunrise,_Hoosier_National_Forest_(20201023-FS-JTS-2).jpg
+- **fishing-rod-hero.jpg** (1600x1201, 183 KB) — An angler holding a spinning rod over a lake at dusk — hero photo for the best fishing rod guide, Dec 8, 2026
+  - Photographer: Santeri Viinamäki — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Hand_holding_fishing_rod_20170607.jpg
+- **fishing-reel-closeup.jpg** (1600x1064, 160 KB) — A spinning reel on a fishing rod over the water at Mahamaya Lake — hero photo for the best fishing reel guide, Dec 8, 2026
+  - Photographer: Moheen Reeyad — License: CC BY-SA 4.0
+  - Commons: https://commons.wikimedia.org/wiki/File:Fishing_rod_%26_reel,_Mahamaya_Lake_(01).jpg
 
 ## Targets with no real photo found
 - None — all 12 targets (hero + 11) found on Wikimedia Commons. No substitutions made.
