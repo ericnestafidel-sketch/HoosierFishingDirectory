@@ -2423,13 +2423,13 @@ def add_plan_trip(filename):
 
 
 # --- finder data: 12 lakes + 9 rivers, tags from the verified LAKES/RIVERS ---
-# kind, region (North/Central/South), species tags, access tags, nearby cities.
+# kind, region (North/Central/South/East/West), species tags, access tags, nearby cities.
 FINDER_SPOTS = [
     ("Monroe Lake", "monroe-lake.html", "Lake", "South",
      ["bass", "crappie", "walleye", "catfish", "bluegill"], ["boat", "shore"], ["Bloomington"]),
     ("Patoka Lake", "patoka-lake.html", "Lake", "South",
      ["bass", "crappie", "walleye", "catfish", "bluegill", "muskie"], ["boat", "shore"], []),
-    ("Brookville Lake", "brookville-lake.html", "Lake", "South",
+    ("Brookville Lake", "brookville-lake.html", "Lake", "East",
      ["walleye", "bass", "catfish", "muskie", "crappie"], ["boat", "shore"], []),
     ("Lake Wawasee", "wawasee-lake.html", "Lake", "North",
      ["bass", "pike", "bluegill", "crappie", "perch"], ["boat", "shore"], []),
@@ -2449,23 +2449,23 @@ FINDER_SPOTS = [
      ["bass", "bluegill", "crappie", "catfish"], ["boat", "shore"], ["Bloomington"]),
     ("Hardy Lake", "lakes.html", "Lake", "South",
      ["bass", "crappie", "bluegill", "muskie"], ["boat", "shore"], []),
-    ("Wabash River", "wabash-river.html", "River", "South",
+    ("Wabash River", "wabash-river.html", "River", "West",
      ["catfish", "bass", "walleye"], ["boat", "shore"], ["Lafayette"]),
     ("White River, East Fork", "white-river.html", "River", "South",
      ["bass", "catfish", "walleye"], ["boat", "shore", "wade"], []),
     ("White River, West Fork", "white-river.html", "River", "Central",
      ["bass", "catfish"], ["boat", "shore", "wade"], ["Indianapolis"]),
-    ("Tippecanoe River", "tippecanoe-river.html", "River", "Central",
+    ("Tippecanoe River", "tippecanoe-river.html", "River", "West",
      ["bass", "walleye", "catfish"], ["boat", "shore", "wade"], ["Lafayette"]),
     ("St. Joseph River", "st-joseph-river.html", "River", "North",
      ["trout", "bass", "walleye", "pike", "muskie"], ["boat", "shore", "wade"], ["South Bend"]),
-    ("Maumee River", "maumee-river.html", "River", "North",
+    ("Maumee River", "maumee-river.html", "River", "East",
      ["walleye", "bass", "catfish"], ["boat", "shore"], ["Fort Wayne"]),
-    ("Sugar Creek", "rivers.html", "River", "Central",
+    ("Sugar Creek", "rivers.html", "River", "West",
      ["bass", "catfish"], ["shore", "wade"], ["Lafayette"]),
     ("Blue River", "rivers.html", "River", "South",
      ["bass", "catfish"], ["shore", "wade"], []),
-    ("Eel River (northern)", "rivers.html", "River", "North",
+    ("Eel River (northern)", "rivers.html", "River", "East",
      ["bass", "catfish", "pike"], ["boat", "shore", "wade"], ["Fort Wayne"]),
 ]
 
@@ -2505,6 +2505,8 @@ def find_spot_body():
           <button class="fbtn" data-group="region" data-value="North">North</button>
           <button class="fbtn" data-group="region" data-value="Central">Central</button>
           <button class="fbtn" data-group="region" data-value="South">South</button>
+          <button class="fbtn" data-group="region" data-value="East">East</button>
+          <button class="fbtn" data-group="region" data-value="West">West</button>
         </div>
         <div class="fgroup"><b>How are you fishing?</b>
           <button class="fbtn on" data-group="access" data-value="all">Any way</button>
