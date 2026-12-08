@@ -454,7 +454,7 @@ def home_body():
           <h2>Start here</h2>
           <p class="sub">The first pages of the fishing directory &mdash; lakes, rivers, species and gear guides, added one verified page at a time.</p>
           <div class="tiles" id="hometiles"></div>
-          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="fishing-tournaments-indiana.html">Tournaments</a> &middot; <a href="free-fishing-days-indiana.html">Free Fishing Days</a> &middot; <a href="trout-stocking-indiana.html">Trout Stocking</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="how.html">How It Works</a></p>
+          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="how.html">How It Works</a></p>
         </section>
 
         <div class="stats" aria-label="Directory at a glance">
@@ -1005,7 +1005,7 @@ def species_body():
         <div class="grid">
 {cards}
         </div>
-        <p class="affnote">Where to find them: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a></p>
+        <p class="affnote">Where to find them: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a></p>
       </section>"""
 
 # --- gear pages (Dec 1 link pattern from day one) ---------------------------
@@ -1428,7 +1428,7 @@ FIRST_TRIP_PROSE = """<h2>Do you need a license?</h2>
 <li><strong>The rest:</strong> a valid license, pliers or forceps, a stringer or cooler, sunscreen, water, and a bag for your trash.</li>
 </ul>
 <h2>The rules that matter on day one</h2>
-<p>Know the size and bag limits for what you're targeting before you keep a fish &mdash; the <a href="species.html">species page</a> lists them, and the current DNR Fishing Regulation Guide is the final word. Some waters have their own rules: Patoka Lake has a 15-inch minimum on largemouth bass, Hardy Lake a 9-inch minimum on crappie. If you are not sure, release it &mdash; a released fish can be caught again, and a kept fish can't be unkept. DNR runs several Free Fishing Days each year when no license is needed; check in.gov/dnr for the current dates.</p>
+<p>Know the size and bag limits for what you're targeting before you keep a fish &mdash; the <a href="species.html">species page</a> lists them, and the current DNR Fishing Regulation Guide is the final word. Some waters have their own rules: Patoka Lake has a 15-inch minimum on largemouth bass, Hardy Lake a 9-inch minimum on crappie. If you are not sure, release it &mdash; a released fish can be caught again, and a kept fish can't be unkept. DNR runs several Free Fishing Days each year when no license is needed; see <a href="free-fishing-days-indiana.html">Indiana Free Fishing Days</a> for the current dates.</p>
 <h2>Catch and release, done right</h2>
 <p>Wet your hands before handling a fish, hold it horizontally and support its weight, keep it out of the water for seconds rather than minutes, and revive it in the water facing into the current before you let go. Barbless hooks or crimped barbs make release faster and easier on the fish.</p>
 <div class="callout"><strong>The one rule that matters</strong>Go somewhere close, fish something simple, and come home wanting to go again. The fancy gear can wait.</div>"""
@@ -1759,7 +1759,7 @@ def monroe_lake_body():
 <p>Monroe is a big-water lake and a boat opens most of it &mdash; but the Paynetown causeway in spring is one of the few places in Indiana where the bank is genuinely as good as the boat. If you are coming without a boat, fish the causeway in spring, the dam area for catfish, and the SRA shorelines.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
 """ + stays + eats + """
-<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-MonroeLake_Monroe_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Monroe Lake fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-MonroeLake_Monroe_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Monroe Lake fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a>.</p>"""
     return prose_page("Where to fish", "Monroe Lake fishing guide",
                       "Indiana's largest inland lake &mdash; 10,750 acres of crappie, bass, catfish, walleye and hybrid stripers southeast of Bloomington, with 9&ndash;11 ramps and the state's best spring bank fishing at the Paynetown causeway.",
                       prose)
@@ -1780,7 +1780,7 @@ def patoka_lake_body():
 <p>Bring a boat. Patoka's 8,800 acres and limited bank access mean the boat angler fishes the whole lake and the bank angler fishes the SRA edges. A kayak or small jon boat with a trolling motor is enough for the coves and creek arms.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
 """ + stays + eats + """
-<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Patoka_Lake_2019-Dubois-2024-ST-OSR-Angler-1.pdf" target="_blank" rel="noopener">Indiana DNR Patoka Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Patoka_Lake_2019-Dubois-2024-ST-OSR-Angler-1.pdf" target="_blank" rel="noopener">Indiana DNR Patoka Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a>.</p>"""
     return prose_page("Where to fish", "Patoka Lake fishing guide",
                       "Indiana's second-largest reservoir &mdash; 8,800 acres near French Lick, with bass, crappie, catfish, stocked walleye and hybrid stripers, and a lake-specific 15-inch minimum on largemouth bass.",
                       prose)
@@ -1801,7 +1801,7 @@ def brookville_lake_body():
 <p>A boat is the way to fish the walleye water &mdash; the fish hold on drop-offs and structure a cast can't reach. The bank angler's best play is the SRA shorelines in spring and the dam tailwater for trout, which is a wading and bank fishery.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
 """ + stays + eats + """
-<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Brookville_Lake_2022-Franklin-ST-2024-OSR-Angler-25.pdf" target="_blank" rel="noopener">Indiana DNR Brookville Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Brookville_Lake_2022-Franklin-ST-2024-OSR-Angler-25.pdf" target="_blank" rel="noopener">Indiana DNR Brookville Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a>.</p>"""
     return prose_page("Where to fish", "Brookville Lake fishing guide",
                       "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
                       prose)
@@ -1822,7 +1822,7 @@ def wawasee_lake_body():
 <p>Bring a boat if you can &mdash; Wawasee's fish live on weed edges, in bays and around docks a cast from shore can't reach. Without one, fish the public access site thoroughly and pick the weed edge closest to it. A kayak or canoe is enough to work the shallow bays where the pike and bass live in spring.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
 """ + stays + eats + """
-<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-LakeWawasee_Kosciusko_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Lake Wawasee fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a>.</p>"""
+<p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-LakeWawasee_Kosciusko_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Lake Wawasee fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a>.</p>"""
     return prose_page("Where to fish", "Lake Wawasee fishing guide",
                       "Indiana's largest natural lake &mdash; 3,410 acres near Syracuse, with largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp, and weed-flat fishing all summer.",
                       prose)
