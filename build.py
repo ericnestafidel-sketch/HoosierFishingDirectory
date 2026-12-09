@@ -1075,10 +1075,15 @@ def rod_body():
         ("Best step-up", "KastKing Perigee II, 6'6\" Medium", "B07DC7CWPZ", "$44.79"),
         ("Kids & docks", "Ugly Stik Dock Runner, 36\"", "B0BSR4HDPR", "Check price"),
     ]
-    return gear_page("Gear", "Best fishing rod for beginners in Indiana",
+    section = gear_page("Gear", "Best fishing rod for beginners in Indiana",
         "Five rods that cover every Indiana beginner &mdash; bank fishing, ponds, and the first boat trip &mdash; with nothing over $60. Prices below are dated to the day each was actually checked.",
         "Prices as seen on the dates noted on each card.",
         rows, cards)
+    # Dec 8, 2026 daily run: real rod hero photo (visually verified) —
+    # baked into the build so a rebuild keeps it, with og:image to match.
+    section = section.replace('        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.',
+        '        <img class="spotimg" src="fishing-rod-hero.jpg" alt="An angler holding a spinning rod over a lake at dusk" /><p class="photocredit">Photo: Spinning rod over the water &mdash; Santeri Viinam&auml;ki, CC BY-SA 4.0, via Wikimedia Commons.</p>\n        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.', 1)
+    return section
 
 def reel_body():
     cards = [
@@ -1121,10 +1126,15 @@ def reel_body():
         ("Best beginner brand", "Shimano Sienna 2500HG FG", "B07WJ1KT5K", "Check price"),
         ("Big fish", "KastKing Sharky III 3000", "B077JSSXYX", "About $50"),
     ]
-    return gear_page("Gear", "Best fishing reel for beginners in Indiana",
+    section = gear_page("Gear", "Best fishing reel for beginners in Indiana",
         "Four spinning reels that cover every Indiana beginner &mdash; panfish to catfish &mdash; with nothing over $72. Prices below are dated to the day each was actually checked.",
         "Prices as seen on the dates noted on each card.",
         rows, cards)
+    # Dec 8, 2026 daily run: real reel close-up photo (visually verified) —
+    # baked into the build so a rebuild keeps it, with og:image to match.
+    section = section.replace('        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.',
+        '        <img class="spotimg" src="fishing-reel-closeup.jpg" alt="A spinning reel on a fishing rod over the water" /><p class="photocredit">Photo: Spinning rod and reel &mdash; Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons.</p>\n        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.', 1)
+    return section
 
 def tackle_body():
     cards = [
@@ -2687,11 +2697,11 @@ def main():
     page("best-rod.html",
          "Best Fishing Rod for Beginners in Indiana | Hoosier Fishing Directory",
          "Five beginner fishing rods from $25 to $60 &mdash; Ugly Stik GX2, Berkley Cherrywood, KastKing Perigee II and a dock rod.",
-         rod_body())
+         rod_body(), og_image="fishing-rod-hero.jpg")
     page("best-reel.html",
          "Best Fishing Reel for Beginners in Indiana | Hoosier Fishing Directory",
          "Four beginner spinning reels &mdash; Daiwa Crossfire LT, Pflueger President, Shimano Sienna and KastKing Sharky III.",
-         reel_body())
+         reel_body(), og_image="fishing-reel-closeup.jpg")
     page("tackle.html",
          "Fishing Tackle Starter Kit for Indiana | Hoosier Fishing Directory",
          "A first tackle box for about $50 &mdash; kit, soft plastics, crankbait, hooks and bobbers, jig heads.",
@@ -2962,7 +2972,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   approval" in Rakuten — the account's ONLY partnership (Approved filter
   returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
-- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links swapped Dec 7 to tracked Expedia Creator search links (11 towns). Dec 6: all 8 direct hotels re-checked on Expedia — still not listed; Holiday Inn Express Plymouth (tracked link expedia.com/affiliate/IFXqyon) added as a third stay for Lake Maxinkuckee (no hotel in Culver itself is on Expedia; Plymouth is ~15 min away), bringing tracked Expedia hotels to 19. Dec 7: Drury Inn & Suites Lafayette (expedia.com/affiliate/i2iK1ei) + Monticello Inn (expedia.com/affiliate/JDuXPFD) added, bringing tracked Expedia hotels to 21; stay blocks added to the Wabash, Tippecanoe, and White River guides; Lafayette town search link added (expedia.com/affiliate/JWc4M2U). Priceline.com pending via CJ (applied Nov 30; Sale 3% + $2.00, Lead 3%), re-checked Dec 6, still pending. RVShare via CJ: APPROVED Dec 5, 2026 (accepted Dec 5; Sale 4% on completed stays, $7 per new RV listed, 30-day cookie, ~$900 avg booking value) — tracked CJ link (kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F, property 101947178) live on the stay blocks Dec 6, 2026; Dec 7 the ?url= deep-link parameter was added so the link lands on the Indiana RV rentals page (the bare click URL landed on the RVShare homepage). SAILO, INC via Awin: APPROVED Dec 8, 2026 (aid 92667; up to 5% per completed boat rental, 60-day cookie, ~$1,600 avg order, 9% conversion) — one tracked deep link (awin1.com/cread.php?awinmid=92667&awinaffid=3172017&ued=https%3A%2F%2Fwww.sailo.com%2Fboat-rentals%2FIndiana) live on canoe-kayak-rentals.html Dec 8, 2026; no per-lake SAILO pages found/verified, so no lake-guide links; SAILO's own site blocked the browser with Cloudflare Turnstile, so on-page Indiana listings were not visually confirmed — the tracked link was verified to redirect to the correct SAILO Indiana page with tracking params intact.
+- Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links swapped Dec 7 to tracked Expedia Creator search links (11 towns). Dec 6: all 8 direct hotels re-checked on Expedia — still not listed; Holiday Inn Express Plymouth (tracked link expedia.com/affiliate/IFXqyon) added as a third stay for Lake Maxinkuckee (no hotel in Culver itself is on Expedia; Plymouth is ~15 min away), bringing tracked Expedia hotels to 19. Dec 7: Drury Inn & Suites Lafayette (expedia.com/affiliate/i2iK1ei) + Monticello Inn (expedia.com/affiliate/JDuXPFD) added, bringing tracked Expedia hotels to 21; stay blocks added to the Wabash, Tippecanoe, and White River guides; Lafayette town search link added (expedia.com/affiliate/JWc4M2U). Priceline.com via CJ: DECLINED Dec 8, 2026. Do not re-check/use. RVShare via CJ: APPROVED Dec 5, 2026 (accepted Dec 5; Sale 4% on completed stays, $7 per new RV listed, 30-day cookie, ~$900 avg booking value) — tracked CJ link (kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F, property 101947178) live on the stay blocks Dec 6, 2026; Dec 7 the ?url= deep-link parameter was added so the link lands on the Indiana RV rentals page (the bare click URL landed on the RVShare homepage). SAILO, INC via Awin: APPROVED Dec 8, 2026 (aid 92667; up to 5% per completed boat rental, 60-day cookie, ~$1,600 avg order, 9% conversion) — one tracked deep link (awin1.com/cread.php?awinmid=92667&awinaffid=3172017&ued=https%3A%2F%2Fwww.sailo.com%2Fboat-rentals%2FIndiana) live on canoe-kayak-rentals.html Dec 8, 2026; no per-lake SAILO pages found/verified, so no lake-guide links; SAILO's own site blocked the browser with Cloudflare Turnstile, so on-page Indiana listings were not visually confirmed — the tracked link was verified to redirect to the correct SAILO Indiana page with tracking params intact.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
   All 9 Vrbo property links converted to tracked Creator Hub links
   (vrbo.com/affiliate/<code>) Dec 2, 2026 after the Creator Hub password
