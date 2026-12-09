@@ -9,7 +9,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (49, Dec 7, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026)
+## Pages (50, Dec 9, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026, +1 weekly fishing report page Dec 9, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured: Ice fishing in Indiana (rotated Dec 7, 2026 — was Walleye in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -35,6 +35,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `fishing-tournaments-indiana.html` — 2027 bass tournament calendar: MLF Phoenix BFL Indiana (5 events), Hoosier Open (7), IBF Zone 1 (3), Fishers of Men Dogwood weeknights (10); lake-stay links on the lake-guide entries; re-checked monthly in the daily routine; sources MLF schedule, Hoosier Open Facebook Nov 2026, IBF Zone 1 minutes Oct 31 2026, Fishers of Men. Dec 7, 2026.
 - `free-fishing-days-indiana.html` — evergreen Free Fishing Days page: 2026 dates listed as past (May 10, Jun 6–7, Sep 26); 2027 dates NOT announced yet by DNR — page updates the day they post. Dec 7, 2026.
 - `trout-stocking-indiana.html` — DNR trout stocking: 2026 plan (52,000 trout, 37 waters, 22 counties), lake + stream + fall tables, rules (5/day, 7 in), gear section with Amazon links (PowerBait B07XYRFM7L, Mepps Aglia trout B0000AUWQT, PLUSINNO kit B0CT25MCP5); DNR plan checked in the daily routine, page updates when it changes. Dec 7, 2026.
+- `fishing-report-indiana.html` — weekly Indiana fishing report: DNR Fishing Reports table entries (14 waters, dated Nov 24 back to Oct 5, 2026) + USGS gauge flows for 11 rivers (Dec 9, 2026 morning readings), explicit "no fresh report" gaps, never invents a bite; refreshes weekly in the daily routine. Dec 9, 2026.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`

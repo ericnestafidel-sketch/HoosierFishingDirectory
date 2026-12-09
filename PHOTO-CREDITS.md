@@ -82,6 +82,10 @@ originals were full-resolution Commons uploads.
   - Photographer: Moheen Reeyad — License: CC BY-SA 4.0
   - Commons: https://commons.wikimedia.org/wiki/File:Fishing_rod_%26_reel,_Mahamaya_Lake_(01).jpg
 
+- **fishing-report-hero.jpg** (1200x900, 193 KB) — An angler in waders fly fishing a river in autumn, standing in shallow water at the river's edge — hero photo for the weekly Indiana fishing report page, Dec 9, 2026
+  - Photographer: Mike Cline — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:AnglerAboveOjoCalentiBendFireholeRiverOctober2007.jpg
+
 ## Targets with no real photo found
 - None — all 12 targets (hero + 11) found on Wikimedia Commons. No substitutions made.
   - Note: the first Brookville candidate (Brookville-indiana-from-above.jpg, aerial of the town of Brookville) was NOT used — it shows the town, not clearly the lake. Replaced with the Brookville Lake Dam photo above.

@@ -83,7 +83,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "white-river.html", "st-joseph-river.html", "maumee-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
          "contact.html", "about.html", "canoe-kayak-rentals.html",
          "fishing-tournaments-indiana.html", "free-fishing-days-indiana.html",
-         "trout-stocking-indiana.html"}
+         "trout-stocking-indiana.html", "fishing-report-indiana.html"}
 
 def header(current):
     links = "".join(
@@ -661,7 +661,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a></p>
+        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -906,7 +906,7 @@ def rivers_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana rivers &amp; creeks</h1>
         <p class="lede">Nine verified Indiana rivers and creeks &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs &mdash; with the access points, species and seasons that matter. Wade carefully, watch dam releases, and confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="maumee-river.html">Maumee River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a></p>
+        <p class="golinks">Deep guides: <a href="wabash-river.html">Wabash River</a> &middot; <a href="tippecanoe-river.html">Tippecanoe River</a> &middot; <a href="white-river.html">White River</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="maumee-river.html">Maumee River</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -2180,15 +2180,62 @@ def trout_stocking_body():
 <li><strong>Mepps Aglia trout spinner</strong> — the small inline spinner for covering water: cast it out, reel it back slow, and let the blade flash. The trout spinner in the site's own species bait lists. <a href="https://www.amazon.com/dp/B0000AUWQT?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
 <li><strong>PLUSINNO 137-piece lure kit</strong> — the tackle box for a stocked-trout trip: small jigs and spoons sized for panfish and trout, in one kit. <a href="https://www.amazon.com/dp/B0CT25MCP5?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
 </ul>
-<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="free-fishing-days-indiana.html">Free Fishing Days</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="free-fishing-days-indiana.html">Free Fishing Days</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a></p>
 <p class="meta">Sources: Indiana DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026); DNR trout stocking news releases, April and October 2026. Checked December 9, 2026. The DNR's stocking plan is checked in this site's daily routine and this page updates whenever it changes.</p>"""
     return prose_page("Where to fish", "Indiana trout stocking: where the DNR stocks trout",
                       "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
                       prose)
 
+def fishing_report_body():
+    prose = """<img class="spotimg" src="fishing-report-hero.jpg" alt="An angler in waders fly fishing a river in autumn, standing in shallow water at the river's edge" /><p class="photocredit">Photo: Angler on the Firehole River &mdash; Mike Cline, public domain, via Wikimedia Commons.</p>
+<p><strong>Report checked December 9, 2026.</strong> Every entry below is dated and sourced: the fishing reports come from the Indiana DNR's own Fishing Reports table, and the river flows are USGS gauge readings taken the morning of December 9. The DNR collects reports as time permits and updates less often in winter, so several entries below are weeks old — they are the latest word, not today's conditions. Where the DNR has nothing new on a water, this page says so instead of inventing a bite. This page refreshes weekly in the site's routine.</p>
+<h2>This week's DNR reports</h2>
+<table>
+<tr><th>Water</th><th>What the DNR is reporting</th><th>DNR date</th></tr>
+<tr><td>St. Joseph River (below Twin Branch Dam)</td><td>Fresh winter-run steelhead continue to trickle in — 322 counted through the South Bend Fish Ladder in November. Large smallmouth are also using the ladder toward overwintering areas. Ned rigs, football jigs, and blade baits in deeper, slower holes.</td><td>Nov 24, 2026</td></tr>
+<tr><td>Lake Michigan (boat)</td><td>Perch starting to be caught off Gary Light — keep perch caught deeper than 40 feet, because barotrauma kills a large share of fish released from deep water. Lake trout showing up: cast or troll near breakwalls at Port of Indiana, Hammond, Michigan City, and East Chicago, and near the structure in the Indiana Shoals area by the Gong. Smallmouth on the fall feedbag: jerkbaits, goby imitations, and soft plastic/minnow combos. The Michigan City buoy is recovered for the season.</td><td>Nov 24, 2026</td></tr>
+<tr><td>Lake Michigan (shore)</td><td>A few lake trout and whitefish from the piers — small chunks of skein or single eggs on the bottom for whitefish; blade baits, swimbaits, and spoons for the lake trout.</td><td>Date not shown on the DNR page</td></tr>
+<tr><td>Lake Michigan tributaries (Trail Creek, Little Calumet River, Salt Creek)</td><td>A few fresh winter-runs showing up, not many fish yet; a few fish in all the streams, including Deep River. Try skein or small spawn bags. Fall fingerling coho were stocked in Trail Creek and East Branch Little Calumet, and Skamania on Salt Creek — if you are catching a lot of smolts, move on and handle them with care; they are the future of the fishery.</td><td>Nov 24, 2026</td></tr>
+<tr><td>Northwest Indiana Lakes</td><td>Lakes turned over — focus any remaining green vegetation near dropoffs for panfish. Use electronics to find them, then slip bobbers or tightlining.</td><td>Nov 24, 2026</td></tr>
+<tr><td>Lake Monroe</td><td>Water 63–67&deg;F; oxygen good past 15 feet near the dam. Crappie fishing very good — boat and shore anglers catching lots of fish and large fish; from shore, try docks and piers with live minnows or small jigs and soft plastics. Fall electrofishing found lots of largemouth, 2–5 pounds common, plus 4 walleye and 4 hybrid striped bass.</td><td>Oct 30, 2026</td></tr>
+<tr><td>Northern Indiana musky lakes (Webster, Barbee Chain, Bruce, Tippy Chain)</td><td>Fall is among the year's best windows for trophy muskies — baitfish consolidating, water temperatures stabilizing. Deeper edges, remaining green vegetation, transitional structure, large baits; fish over 40 inches possible.</td><td>Nov 12, 2026</td></tr>
+<tr><td>Shadyside Lake</td><td>Hybrid striped bass survey: higher abundance in the north basin, largest over 30 inches and 13 pounds. Chicken livers or baits that mimic shad; quality channel catfish also seen.</td><td>Oct 7, 2026</td></tr>
+<tr><td>Patoka Lake</td><td>Fish transitioning shallow for fall feeding: largemouth on topwater and moving/cranking baits; hybrid striped bass pushing to the shallows along main-lake points; catfish shallow early morning and evenings (chicken liver, punch/stink bait, cut bait, live bait); crappie moving shallow, small jigs and minnows around structure.</td><td>Oct 5, 2026</td></tr>
+<tr><td>West Boggs Lake</td><td>Crappie fishing good. A recent bass tournament produced good largemouth, biggest fish 5.99 pounds.</td><td>Oct 30, 2026</td></tr>
+<tr><td>Clare Lake (Huntington)</td><td>Anglers reporting hybrid striped bass on live bait on the bottom.</td><td>Nov 12, 2026</td></tr>
+<tr><td>West Lakes Chain</td><td>Decent numbers of largemouth and smallmouth bass.</td><td>Nov 13, 2026</td></tr>
+<tr><td>Roush Reservoir</td><td>Crappie fishing good, with success targeting woody structures.</td><td>Nov 13, 2026</td></tr>
+<tr><td>Sylvan Lake</td><td>Consistent largemouth, bluegill, and crappie; largemouth holding around remaining weed edges and docks; bluegill steady on deeper weedlines.</td><td>Nov 18, 2026</td></tr>
+</table>
+<h2>River flows — USGS gauges, December 9, 2026</h2>
+<p>Instantaneous USGS readings from the morning of December 9. Flow is in cubic feet per second (cfs). Gage height is relative to each gauge's own datum, so it is not comparable across rivers. Water temperature is shown only where the gauge reports a current reading.</p>
+<table>
+<tr><th>River (gauge)</th><th>Flow</th><th>Gage height</th><th>Water temp</th><th>Time</th></tr>
+<tr><td>St. Joseph River at Elkhart</td><td>2,680 cfs</td><td>19.39 ft</td><td>&mdash;</td><td>9:30 AM</td></tr>
+<tr><td>Trail Creek at Michigan City</td><td>93 cfs</td><td>2.73 ft</td><td>40.5&deg;F</td><td>9:30 AM</td></tr>
+<tr><td>Little Calumet River at Porter</td><td>163 cfs</td><td>4.98 ft</td><td>&mdash;</td><td>9:45 AM</td></tr>
+<tr><td>Wabash River at Lafayette</td><td>13,300 cfs</td><td>9.22 ft</td><td>&mdash;</td><td>9:30 AM</td></tr>
+<tr><td>White River at Indianapolis</td><td>2,780 cfs</td><td>5.22 ft</td><td>48.2&deg;F</td><td>9:45 AM</td></tr>
+<tr><td>Tippecanoe River near Delphi</td><td>2,410 cfs</td><td>&mdash;</td><td>&mdash;</td><td>9:45 AM</td></tr>
+<tr><td>Maumee River at New Haven</td><td>2,520 cfs</td><td>&mdash;</td><td>&mdash;</td><td>9:30 AM</td></tr>
+<tr><td>Eel River near Logansport</td><td>928 cfs</td><td>&mdash;</td><td>&mdash;</td><td>9:45 AM</td></tr>
+<tr><td>Mississinewa River at Marion</td><td>741 cfs</td><td>&mdash;</td><td>&mdash;</td><td>9:45 AM</td></tr>
+<tr><td>Patoka River at Winslow</td><td>1,400 cfs</td><td>&mdash;</td><td>&mdash;</td><td>9:30 AM</td></tr>
+<tr><td>Cedar Creek near Cedarville</td><td>241 cfs</td><td>2.13 ft</td><td>&mdash;</td><td>9:30 AM</td></tr>
+</table>
+<h2>What we don't know this week</h2>
+<p>The DNR table covers 14 waters. It has <strong>no fresh report</strong> this week for Brookville Lake, Lake Wawasee, Lake Maxinkuckee, Geist Reservoir, Eagle Creek Reservoir, Salamonie Lake, Mississinewa Lake, Hardy Lake, Lake Lemon, the Wabash, White, Tippecanoe, Maumee, and Eel rivers, or the stocked-trout waters — silent does not mean slow, it means the DNR has not reported on them. The Lake Michigan shore entry carries no date on the DNR page, so its freshness is unknown. Several entries above are weeks old (Patoka October 5, Shadyside October 7, Monroe and West Boggs October 30) — treat them as the latest word, not today's conditions. No current reading was available from the Salt Creek gauge. And with changing weather and the delay between reports reaching the DNR and reaching this page, ice reports in particular may be unreliable — the DNR says so itself.</p>
+<h2>How this report is built</h2>
+<p>Two sources, both public: the Indiana DNR's <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fishing-reports" target="_blank" rel="noopener">Indiana Fishing Reports</a> table, and the USGS National Water Information System's instantaneous gauge values. The DNR's own caveat applies — staff collect reports as time permits, winter updates come less often, and a report is a snapshot, not a promise. This page refreshes weekly: the DNR table is re-read, the gauges are re-pulled, the checked date moves, and anything the DNR has not updated stays dated as it was. Nothing here is invented, and a week with no new DNR report will say so plainly.</p>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
+<p class="meta">Sources: Indiana DNR Indiana Fishing Reports page, fetched December 9, 2026; USGS National Water Information System instantaneous values, December 9, 2026, morning readings. Checked December 9, 2026. Refreshes weekly.</p>"""
+    return prose_page("Where to fish", "Indiana fishing report: what's biting this week",
+                      "What the DNR is reporting on Indiana waters this week — steelhead trickling into the St. Joseph, crappie very good on Monroe, muskies on the northern lakes — plus current USGS river flows. Checked December 9, 2026.",
+                      prose)
+
 def seasonal_calendar_body():
     prose = """<h2>When to fish what, in Indiana</h2>
-<p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong></p>
+<p>One page for the whole year &mdash; the runs, spawns and peaks that decide a trip. Seasons shift with the weather: a warm March pulls the crappie spawn early, a cold spring delays it. Limits below are the 2026&ndash;27 guide as reported by sources citing DNR &mdash; <strong>always confirm the current limits in the official DNR Fishing Regulation Guide before you fish.</strong> For what is actually biting right now, see <a href="fishing-report-indiana.html">this week's Indiana fishing report</a>.</p>
 <table class="costs">
 <thead><tr><th>Month</th><th>What's biting</th><th>Where</th></tr></thead>
 <tbody>
@@ -2402,6 +2449,10 @@ PAGES = [
      "title": "Indiana Trout Stocking: Where the DNR Stocks Trout | Hoosier Fishing Directory",
      "blurb": "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
      "keys": "trout stocking indiana dnr rainbow brown pigeon river oliver lake brookville tailwater"},
+    {"id": "fishing-report", "url": "fishing-report-indiana.html", "label": "None",
+     "title": "Indiana Fishing Report: What's Biting This Week | Hoosier Fishing Directory",
+     "blurb": "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 9, 2026; where the DNR is silent, the page says so.",
+     "keys": "indiana fishing report whats biting this week dnr monroe steelhead crappie river flows usgs"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2787,6 +2838,10 @@ def main():
          "Indiana Trout Stocking: Where the DNR Stocks Trout | Hoosier Fishing Directory",
          "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
          trout_stocking_body(), og_image="rainbow-trout.jpg")
+    page("fishing-report-indiana.html",
+         "Indiana Fishing Report: What's Biting This Week | Hoosier Fishing Directory",
+         "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 9, 2026; where the DNR is silent, the page says so.",
+         fishing_report_body(), og_image="fishing-report-hero.jpg")
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2877,7 +2932,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (49, Dec 7, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026)
+## Pages (50, Dec 9, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026, +1 weekly fishing report page Dec 9, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured: Ice fishing in Indiana (rotated Dec 7, 2026 — was Walleye in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
@@ -2903,6 +2958,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `fishing-tournaments-indiana.html` — 2027 bass tournament calendar: MLF Phoenix BFL Indiana (5 events), Hoosier Open (7), IBF Zone 1 (3), Fishers of Men Dogwood weeknights (10); lake-stay links on the lake-guide entries; re-checked monthly in the daily routine; sources MLF schedule, Hoosier Open Facebook Nov 2026, IBF Zone 1 minutes Oct 31 2026, Fishers of Men. Dec 7, 2026.
 - `free-fishing-days-indiana.html` — evergreen Free Fishing Days page: 2026 dates listed as past (May 10, Jun 6–7, Sep 26); 2027 dates NOT announced yet by DNR — page updates the day they post. Dec 7, 2026.
 - `trout-stocking-indiana.html` — DNR trout stocking: 2026 plan (52,000 trout, 37 waters, 22 counties), lake + stream + fall tables, rules (5/day, 7 in), gear section with Amazon links (PowerBait B07XYRFM7L, Mepps Aglia trout B0000AUWQT, PLUSINNO kit B0CT25MCP5); DNR plan checked in the daily routine, page updates when it changes. Dec 7, 2026.
+- `fishing-report-indiana.html` — weekly Indiana fishing report: DNR Fishing Reports table entries (14 waters, dated Nov 24 back to Oct 5, 2026) + USGS gauge flows for 11 rivers (Dec 9, 2026 morning readings), explicit "no fresh report" gaps, never invents a bite; refreshes weekly in the daily routine. Dec 9, 2026.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
