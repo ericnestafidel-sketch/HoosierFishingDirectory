@@ -2931,7 +2931,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 ## Money / affiliates (Dec 6, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
-- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 6, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 6, still pending). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Sportsman's Guide via CJ: DECLINED Dec 7, 2026. Expedia via CJ declined Nov 29, 2026.
+- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 9, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 9, still pending). Easton via CJ: PENDING (3% sale, re-checked Dec 9). Deltran Battery Tender via CJ: PENDING (6% sale, re-checked Dec 9). Academy via CJ: PENDING (1% sale, noted Dec 9). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Sportsman's Guide via CJ: DECLINED Dec 7, 2026. Expedia via CJ declined Nov 29, 2026.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
@@ -2961,15 +2961,14 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
-  30-day, pending); re-checked Dec 6: still Pending Approval (last updated
-  Dec 1), terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
-  SKUs excluded. Incidental Dec 6: Awin's pending list also shows Campspot (US)
-  as Pending — application origin/date unknown, not checked in detail.
+  30-day, pending); re-checked Dec 9: still Pending Approval, terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
+  SKUs excluded. Boat Trader (Awin, "Boats Group" 124170) PENDING, 30-day cookie; Campspot (Awin) PENDING, 2.82% conversion, 90.08% approval rate — both re-checked Dec 9. Awin Dec 1–9: 2 clicks (both Dec 8), 0 sales, $0. CJ Dec 1–9: no clicks/sales, $0.
+  Awin verified-available Dec 9 (NOT applied — Supervisor vetting + Eric approval first): Piscifun 89509, 10%+ commission, 30-day cookie, AOV $75; KastKing 47583, 5% all products, 30-day cookie, AOV $100+; Dakota Lithium 79634, 7%, AOV $1,000, 30-day cookie — but its Awin link status shows "Offline", so treat with caution. Rapala is NOT in CJ (searched Dec 9 — aggregator listings claiming CJ 4491880 are wrong for this account). Columbia Sportswear IS in CJ and available to apply (US 2844548, Sale 8% — aggregators said 10%; 3-mo EPC $49.05) — needs vetting first.
   Rakuten Advertising account EXISTS
   (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
-  Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches),
+  Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches; re-confirmed Dec 9, two more searches),
   so do not keep checking Rakuten for it; watch the Rakuten account for other
-  advertisers. Dec 6: Scheels Sports (MID 53843) still "Partnership pending
+  advertisers. Dec 9: Scheels Sports (MID 53843) still "Partnership pending
   approval" in Rakuten — the account's ONLY partnership (Approved filter
   returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
