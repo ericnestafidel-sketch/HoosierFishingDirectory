@@ -65,7 +65,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
 ## Money / affiliates (Dec 6, 2026)
 
 - Amazon Associates LIVE (tag hoosierdiamon-20). All gear links are Amazon.
-- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 9, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 9, still pending). Easton via CJ: PENDING (3% sale, re-checked Dec 9). Deltran Battery Tender via CJ: PENDING (6% sale, re-checked Dec 9). Academy via CJ: PENDING (1% sale, noted Dec 9). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Sportsman's Guide via CJ: DECLINED Dec 7, 2026. Expedia via CJ declined Nov 29, 2026.
+- Dick's via CJ: PENDING (applied Nov 27, 2026; re-checked Dec 10, still pending, 2% sale; ScoreCard+ enrollment $45/order, 3-day referral period). Rawlings via CJ: PENDING (applied Nov 29, 2% sale per Program Terms — highlights text mentions 3%; re-checked Dec 10, still pending). Easton via CJ: PENDING (3% sale, re-checked Dec 10). Deltran Battery Tender via CJ: PENDING (6% sale, re-checked Dec 10). Columbia via CJ: PENDING (applied Dec 9, 8% sale, re-checked Dec 10). Academy via CJ: DECLINED Dec 9, 2026 (1% sale). No Dick's/Rawlings links yet. Groupon North America via CJ: DECLINED Dec 3, 2026 (actual rate was 1%, not the ~10% quoted in roundups). Sportsman's Guide via CJ: DECLINED Dec 7, 2026. Expedia via CJ declined Nov 29, 2026. CJ Dec 1–10: 11 clicks, $0 revenue, no sales.
 - Bass Pro / Cabela's via Impact: NOT APPLIED — Impact account 8341845 has no
   Brands Marketplace access (same block as Wilson/Walmart/Scheels). Fix route:
   Impact support message in the daily-growth checks. Do not claim approval.
@@ -73,8 +73,8 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   the rescreen did NOT approve Marketplace access: traffic on the domain and
   social accounts "doesn't quite meet the minimum requirements just yet."
   Ticket status is now "Awaiting your response"; Marketplace still blocked, do
-  NOT apply to Bass Pro. Next re-evaluation only once traffic/indexing has
-  grown — replying now with no new traffic evidence would get the same answer.
+  NOT apply to Bass Pro. Re-evaluation requested Dec 10, 2026 (all 6 media
+  properties connected, last synced Nov 28 / Dec 1); awaiting Impact's answer.
   Ticket 933949 merged into 933268 and Closed. Fanatics still Approved (8%&ndash;12%,
   7-day cookie).
 - AvantLink: DENIED Dec 1, 2026 (application 1691901 — "website or affiliate
@@ -95,16 +95,16 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   Fishing Tackle and Bait (1&ndash;5%), Big Bite Baits (no rate shown) —
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
-  30-day, pending); re-checked Dec 9: still Pending Approval, terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
-  SKUs excluded. Boat Trader (Awin, "Boats Group" 124170) PENDING, 30-day cookie; Campspot (Awin) PENDING, 2.82% conversion, 90.08% approval rate — both re-checked Dec 9. Awin Dec 1–9: 2 clicks (both Dec 8), 0 sales, $0. CJ Dec 1–9: no clicks/sales, $0.
-  Awin verified-available Dec 9 (NOT applied — Supervisor vetting + Eric approval first): Piscifun 89509, 10%+ commission, 30-day cookie, AOV $75; KastKing 47583, 5% all products, 30-day cookie, AOV $100+; Dakota Lithium 79634, 7%, AOV $1,000, 30-day cookie — but its Awin link status shows "Offline", so treat with caution. Rapala is NOT in CJ (searched Dec 9 — aggregator listings claiming CJ 4491880 are wrong for this account). Columbia Sportswear IS in CJ and available to apply (US 2844548, Sale 8% — aggregators said 10%; 3-mo EPC $49.05) — needs vetting first.
+  30-day, pending); re-checked Dec 10: still Pending Approval, terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
+  SKUs excluded. Boat Trader (Awin, "Boats Group" 124170) PENDING, 30-day cookie; Campspot (Awin) PENDING, 2.82% conversion, 90.08% approval rate — both re-checked Dec 10. Awin Dec 1–10: 3 clicks (all SAILO), 0 sales, $0.
+  Applied Dec 9 (Supervisor-vetted, terms verified in-network before applying): Piscifun 89509, 10%+ commission, 30-day cookie, AOV $75; KastKing 47583, 5% all products, 30-day cookie, AOV $100+; Columbia Sportswear CJ 2844548, 8% sale — all three still PENDING, re-checked Dec 10. Dakota Lithium 79634, 7%, AOV $1,000, 30-day cookie — HOLD, its Awin link status shows "Offline". Rapala is NOT in CJ (searched Dec 9 — aggregator listings claiming CJ 4491880 are wrong for this account).
   Rakuten Advertising account EXISTS
   (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
   Tackle Direct is NOT on Rakuten (verified Dec 2, three directory searches; re-confirmed Dec 9, two more searches),
   so do not keep checking Rakuten for it; watch the Rakuten account for other
-  advertisers. Dec 9: Scheels Sports (MID 53843) still "Partnership pending
+  advertisers. Dec 10: Scheels Sports (MID 53843) still "Partnership pending
   approval" in Rakuten — the account's ONLY partnership (Approved filter
-  returns zero); public baseline 2–5% last-click by monthly tier. Orvis, Bass Pro Shops &amp; Cabela's Canada,
+  returns zero); public baseline 2–5% last-click by monthly tier. Orvis (MID 38663): Apply button does NOT appear — "Not partnered," program terms not met; publisher profile still 3/4 complete (Eric fills it himself). Bass Pro Shops &amp; Cabela's Canada,
   SAIL, Coolwick and Outback Equipment all "Not partnered." No rates claimed beyond the verified Garmin 2%.
 - Booking.com via CJ: DECLINED 12-04-2026 (verified Dec 5 in an UNFILTERED CJ advertiser list — "Booking.com North America", ID 7864295, Lead 4%). Do not reapply until ~Feb 2027. Stay links SWAPPED Dec 5 to Expedia Creator tracked links (18 hotels) + direct hotel booking URLs (8 not on Expedia); town-level "search all stays" links swapped Dec 7 to tracked Expedia Creator search links (11 towns). Dec 6: all 8 direct hotels re-checked on Expedia — still not listed; Holiday Inn Express Plymouth (tracked link expedia.com/affiliate/IFXqyon) added as a third stay for Lake Maxinkuckee (no hotel in Culver itself is on Expedia; Plymouth is ~15 min away), bringing tracked Expedia hotels to 19. Dec 7: Drury Inn & Suites Lafayette (expedia.com/affiliate/i2iK1ei) + Monticello Inn (expedia.com/affiliate/JDuXPFD) added, bringing tracked Expedia hotels to 21; stay blocks added to the Wabash, Tippecanoe, and White River guides; Lafayette town search link added (expedia.com/affiliate/JWc4M2U). Priceline.com via CJ: DECLINED Dec 8, 2026. Do not re-check/use. RVShare via CJ: APPROVED Dec 5, 2026 (accepted Dec 5; Sale 4% on completed stays, $7 per new RV listed, 30-day cookie, ~$900 avg booking value) — tracked CJ link (kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F, property 101947178) live on the stay blocks Dec 6, 2026; Dec 7 the ?url= deep-link parameter was added so the link lands on the Indiana RV rentals page (the bare click URL landed on the RVShare homepage). SAILO, INC via Awin: APPROVED Dec 8, 2026 (aid 92667; up to 5% per completed boat rental, 60-day cookie, ~$1,600 avg order, 9% conversion) — one tracked deep link (awin1.com/cread.php?awinmid=92667&awinaffid=3172017&ued=https%3A%2F%2Fwww.sailo.com%2Fboat-rentals%2FIndiana) live on canoe-kayak-rentals.html Dec 8, 2026; no per-lake SAILO pages found/verified, so no lake-guide links; SAILO's own site blocked the browser with Cloudflare Turnstile, so on-page Indiana listings were not visually confirmed — the tracked link was verified to redirect to the correct SAILO Indiana page with tracking params intact.
 - Vrbo via Expedia Group Travel Creator Program: ACCEPTED Nov 30, 2026.
