@@ -1,0 +1,5 @@
+# Files that must never be served by the live site (Dec 10, 2026 — build.py was
+# publicly downloadable at /build.py, 385KB, byte-identical to the repo copy).
+# build.py is the local generator only; the live site serves the committed HTML.
+build.py
+README.md
