@@ -83,7 +83,8 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "white-river.html", "st-joseph-river.html", "maumee-river.html", "find-a-spot.html", "best-fishing-lakes-indiana.html",
          "contact.html", "about.html", "canoe-kayak-rentals.html",
          "fishing-tournaments-indiana.html", "free-fishing-days-indiana.html",
-         "trout-stocking-indiana.html", "fishing-report-indiana.html"}
+         "trout-stocking-indiana.html", "fishing-report-indiana.html",
+         "winter-fishing-indiana-2026-27.html"}
 
 def header(current):
     links = "".join(
@@ -440,13 +441,13 @@ def home_body():
         </div>
         <div id="searchresults"></div>
 
-        <div class="feature" aria-label="Featured: Ice fishing in Indiana">
+        <div class="feature" aria-label="Featured: Indiana winter fishing 2026-27">
           <div>
-            <h2>Featured: Ice fishing in Indiana</h2>
-            <p><strong>Hard-water season runs late December through February in northern Indiana</strong> &mdash; the lakes that freeze, the panfish and pike under the ice, and the safety rules that come first: no ice is safe ice, 4 inches of clear ice minimum, test as you walk out.</p>
+            <h2>Featured: Indiana winter fishing 2026&ndash;27</h2>
+            <p><strong>Steelhead are running, first ice is coming, and sauger are stacked below the Ohio River dams</strong> &mdash; the three December fisheries, the Dec 31 trout deadline, and the 2026&ndash;27 ice gear, all on one page. Checked December 10, 2026.</p>
           </div>
           <div class="cta">
-            <a class="btn light" href="article-ice-fishing-indiana.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the ice fishing guide</a>
+            <a class="btn light" href="winter-fishing-indiana-2026-27.html" style="text-decoration:none; display:inline-flex; align-items:center;">Read the winter fishing hub</a>
           </div>
         </div>
 
@@ -2186,6 +2187,31 @@ def trout_stocking_body():
                       "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
                       prose)
 
+def winter_hub_body():
+    prose = """<img class="spotimg" src="winter-hub-hero.jpg" alt="An angler kneeling on a frozen lake, reeling a fish up through a hole in the ice" /><p class="photocredit">Photo: Ice fishing &mdash; Government of New Brunswick, public domain, via Wikimedia Commons.</p>
+<p><strong>Checked December 10, 2026.</strong> Indiana winter fishing is three fisheries at once: steelhead running in the Lake Michigan tributaries right now, first ice coming to the northern lakes, and sauger stacked below the Ohio River dams all winter. This page ties them together &mdash; what the DNR is actually reporting, the safety rules, the two deadlines that land this month, and the gear that is new for 2026&ndash;27. Every fact below is dated and sourced; where the DNR is silent, the page says so instead of inventing a bite.</p>
+<h2>Steelhead are in &mdash; right now</h2>
+<p>The DNR's November 24, 2026 report has fresh winter-run steelhead trickling into the St. Joseph River below Twin Branch Dam &mdash; 322 counted through the South Bend Fish Ladder during November. Large smallmouth are also using the ladder toward overwintering areas; Ned rigs, football jigs, and blade baits in deeper, slower holes. In the Lake Michigan tributaries &mdash; Trail Creek, the Little Calumet River, Salt Creek, and Deep River &mdash; a few fresh winter-runs are showing up, though not many fish yet; try skein or small spawn bags. One warning from the DNR: fall fingerling coho were stocked in Trail Creek and East Branch Little Calumet, and Skamania on Salt Creek &mdash; if you are catching a lot of smolts, move on and handle them with care; they are the future of the fishery. Off the Lake Michigan piers, a few lake trout and whitefish are being caught &mdash; small chunks of skein or single eggs on the bottom for whitefish; blade baits, swimbaits, and spoons for the lake trout. The full DNR table, with every water it covers, is on <a href="fishing-report-indiana.html">this week's Indiana fishing report</a>.</p>
+<h2>First ice in the north &mdash; coming, not here yet</h2>
+<p>Northern Indiana's glacial lakes lock up in most years in late December &mdash; panfish and early-ice pike on foot once they do. As of early December they were still open water: Lake Wawasee was reported at about 42&deg;F. No Indiana lake is safe to walk on today, and the DNR does not declare a statewide "ice is safe" date &mdash; it never will. The DNR's rules, from its <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/ice-fishing-safely/" target="_blank" rel="noopener">ice fishing safety page</a>: no ice is safe ice; drill your own test hole near shore and look for at least 4 inches of clear ice; holes are limited to 12 inches across; shanties must have reflectors on every side. The DNR's own caveat applies to every ice report you read, including ours: with changing weather and the delay between reports reaching the DNR and reaching this page, ice reports may be unreliable. When the ice does come, <a href="article-ice-fishing-indiana.html">the ice fishing guide</a> has the lakes that freeze, the panfish and pike under the ice, and the full safety rules &mdash; and Salamonie Lake fishes on the ice from late December into late February.</p>
+<h2>Sauger below the Ohio River dams &mdash; all winter</h2>
+<p>The most underfished winter water in Indiana is the Ohio River itself. Sauger stack below the Markland, McAlpine (Louisville), Cannelton, and Newburgh dams from October through March: vertical jigging with 1/4&ndash;3/8 oz jigs, blade baits, hair jigs in white, chartreuse, or pink, or minnows. The state record is 6 lb 1 oz, from the Tippecanoe River in 1983; sauger spawn at 40&ndash;50&deg;F, typically February to March in southern Indiana. Limit: 6 walleye, sauger, and saugeye a day combined &mdash; confirm the current size rules in the DNR Fishing Regulation Guide before you keep a fish.</p>
+<h2>Two deadlines land this month</h2>
+<p><strong>December 31 is the last day to keep trout from an inland stream.</strong> From January 1 through April 14, inland trout streams are catch-and-release only, and selected streams close April 15 until 6 a.m. on the last Saturday in April for stocking. Inland lakes: trout may be taken year-round. <strong>Every 2026 annual Indiana fishing license expires March 31, 2027</strong> &mdash; buy the 2027 license before your first spring trip, not after. License prices and where to buy are on the <a href="first-trip.html">first trip page</a>; the stocking plan and where the trout went are on the <a href="trout-stocking-indiana.html">trout stocking page</a>.</p>
+<h2>December bass: deep, slow, grouped</h2>
+<p>The winter pattern every December guide repeats: suspending jerkbaits with 10&ndash;30 second pauses, drop shots, football jigs, and blade baits on deep structure, channel edges, bluffs, and sun-warmed rock. Fish late morning to mid-afternoon, expect few bites but bigger-than-average fish. The number-one mistake is fishing too fast. Monroe, Patoka, and Brookville are the lakes to try it on &mdash; the lake guides have the structure and the access.</p>
+<h2>What's new for 2026&ndash;27</h2>
+<p>The ice gear cycle landed in November, and it is genuinely new: the ION Alpha Pro auger (14.8 lbs, up to 2,400 inches per charge), Clam's rebuilt shelter lineup, the Eskimo FatFish 450i pop-up, Northland Tackle's first hub houses, and Vexilar's Vision X10 live-imaging sonar built for ice. On tackle, the 2026&ndash;27 lists are tungsten, glow, and noisy: Northland Thumper Spoon, Rapala Rippin' Blade, VMC Tungsten Gym Jig. The verified Amazon gear list &mdash; with prices checked on the listings &mdash; is on <a href="article-ice-fishing-indiana.html">the ice fishing guide</a>, and the <a href="article-christmas-gifts-anglers.html">Christmas gift guide</a> (live until December 23) has the 2026 gift winners. New products are named here as news, not as recommendations &mdash; the site's own picks, with checked prices, live on those two pages.</p>
+<h2>2027 is already on the calendar</h2>
+<p>The 2027 tournament dates are public: the Bassmaster Classic runs March 19&ndash;21 at Lake Hartwell, South Carolina ($300,000 first prize); the Elite Series opens February 11&ndash;14 at Lake Okeechobee; MLF Bass Pro Tour Stage 1 is January 14&ndash;17 on the St. Johns River. The full Indiana calendar &mdash; MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation, Fishers of Men &mdash; is on the <a href="fishing-tournaments-indiana.html">2027 tournaments page</a>.</p>
+<h2>What we don't know yet</h2>
+<p>No Indiana lake has been declared safe for ice fishing &mdash; the DNR does not publish first-ice dates, and neither do we. The DNR's latest table is November 24, 2026, and winter updates come less often; several entries on the weekly report are weeks old. Ice reports in particular may be unreliable &mdash; the DNR says so itself. Silent does not mean slow; it means nobody has reported.</p>
+<p class="golinks">Plan the trip: <a href="fishing-report-indiana.html">This week's fishing report</a> &middot; <a href="article-ice-fishing-indiana.html">Ice fishing guide</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="article-christmas-gifts-anglers.html">Christmas gift guide</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a></p>
+<p class="meta">Sources: Indiana DNR Indiana Fishing Reports table, fetched December 10, 2026 (entries dated November 24, 2026); Indiana DNR Ice Fishing Safety page; Indiana DNR 2026&ndash;27 Fishing Regulation Guide (inland trout dates, license expiry); indianafishing.guide sauger guide; bestdaystofish.com Indiana winter report (November 2026&ndash;February 2027); Outdoor News 2026&ndash;27 ice buyer's guide, November 18, 2026; Sportsman's Guide "New Ice Fishing Gear 2026," November 30, 2026; Bassmaster and MLF 2027 schedule announcements. Checked December 10, 2026.</p>"""
+    return prose_page("Winter fishing", "Indiana winter fishing 2026–27: steelhead, first ice & sauger",
+                      "Steelhead are running in the Lake Michigan tributaries, first ice is coming to the northern lakes, and sauger are stacked below the Ohio River dams — plus the Dec 31 trout deadline, the 2026–27 ice gear, and the 2027 tournament dates. Checked December 10, 2026.",
+                      prose)
+
 def fishing_report_body():
     prose = """<img class="spotimg" src="fishing-report-hero.jpg" alt="An angler in waders fly fishing a river in autumn, standing in shallow water at the river's edge" /><p class="photocredit">Photo: Angler on the Firehole River &mdash; Mike Cline, public domain, via Wikimedia Commons.</p>
 <p><strong>Report checked December 9, 2026.</strong> Every entry below is dated and sourced: the fishing reports come from the Indiana DNR's own Fishing Reports table, and the river flows are USGS gauge readings taken the morning of December 9. The DNR collects reports as time permits and updates less often in winter, so several entries below are weeks old — they are the latest word, not today's conditions. Where the DNR has nothing new on a water, this page says so instead of inventing a bite. This page refreshes weekly in the site's routine.</p>
@@ -2227,7 +2253,7 @@ def fishing_report_body():
 <p>The DNR table covers 14 waters. It has <strong>no fresh report</strong> this week for Brookville Lake, Lake Wawasee, Lake Maxinkuckee, Geist Reservoir, Eagle Creek Reservoir, Salamonie Lake, Mississinewa Lake, Hardy Lake, Lake Lemon, the Wabash, White, Tippecanoe, Maumee, and Eel rivers, or the stocked-trout waters — silent does not mean slow, it means the DNR has not reported on them. The Lake Michigan shore entry carries no date on the DNR page, so its freshness is unknown. Several entries above are weeks old (Patoka October 5, Shadyside October 7, Monroe and West Boggs October 30) — treat them as the latest word, not today's conditions. No current reading was available from the Salt Creek gauge. And with changing weather and the delay between reports reaching the DNR and reaching this page, ice reports in particular may be unreliable — the DNR says so itself.</p>
 <h2>How this report is built</h2>
 <p>Two sources, both public: the Indiana DNR's <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fishing-reports" target="_blank" rel="noopener">Indiana Fishing Reports</a> table, and the USGS National Water Information System's instantaneous gauge values. The DNR's own caveat applies — staff collect reports as time permits, winter updates come less often, and a report is a snapshot, not a promise. This page refreshes weekly: the DNR table is re-read, the gauges are re-pulled, the checked date moves, and anything the DNR has not updated stays dated as it was. Nothing here is invented, and a week with no new DNR report will say so plainly.</p>
-<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
+<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Indiana winter fishing 2026&ndash;27</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
 <p class="meta">Sources: Indiana DNR Indiana Fishing Reports page, fetched December 9, 2026; USGS National Water Information System instantaneous values, December 9, 2026, morning readings. Checked December 9, 2026. Refreshes weekly.</p>"""
     return prose_page("Where to fish", "Indiana fishing report: what's biting this week",
                       "What the DNR is reporting on Indiana waters this week — steelhead trickling into the St. Joseph, crappie very good on Monroe, muskies on the northern lakes — plus current USGS river flows. Checked December 9, 2026.",
@@ -2453,6 +2479,10 @@ PAGES = [
      "title": "Indiana Fishing Report: What's Biting This Week | Hoosier Fishing Directory",
      "blurb": "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 9, 2026; where the DNR is silent, the page says so.",
      "keys": "indiana fishing report whats biting this week dnr monroe steelhead crappie river flows usgs"},
+    {"id": "winter-hub", "url": "winter-fishing-indiana-2026-27.html", "label": "None",
+     "title": "Indiana Winter Fishing 2026–27: Steelhead, First Ice & Sauger | Hoosier Fishing Directory",
+     "blurb": "Indiana winter fishing 2026–27 — steelhead running in the Lake Michigan tributaries, first ice coming to the northern lakes, sauger below the Ohio River dams, the Dec 31 trout deadline, and the 2026–27 ice gear. Checked December 10, 2026.",
+     "keys": "indiana winter fishing steelhead first ice sauger ohio river dams trout deadline 2026 2027"},
     {"id": "seasonal-calendar", "url": "seasonal-species-calendar.html", "label": "None",
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2842,6 +2872,10 @@ def main():
          "Indiana Fishing Report: What's Biting This Week | Hoosier Fishing Directory",
          "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 9, 2026; where the DNR is silent, the page says so.",
          fishing_report_body(), og_image="fishing-report-hero.jpg")
+    page("winter-fishing-indiana-2026-27.html",
+         "Indiana Winter Fishing 2026–27: Steelhead, First Ice & Sauger | Hoosier Fishing Directory",
+         "Indiana winter fishing 2026–27 — steelhead running in the Lake Michigan tributaries, first ice coming to the northern lakes, sauger below the Ohio River dams, the Dec 31 trout deadline, and the 2026–27 ice gear. Checked December 10, 2026.",
+         winter_hub_body(), og_image="winter-hub-hero.jpg")
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -2932,9 +2966,9 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (50, Dec 9, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026, +1 weekly fishing report page Dec 9, 2026)
+## Pages (51, Dec 10, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026, +1 weekly fishing report page Dec 9, 2026, +1 winter fishing hub Dec 10, 2026)
 
-- `index.html` — home, hero (Monroe Lake aerial), search, featured: Ice fishing in Indiana (rotated Dec 7, 2026 — was Walleye in Indiana)
+- `index.html` — home, hero (Monroe Lake aerial), search, featured: Indiana winter fishing 2026–27 hub (rotated Dec 10, 2026 — was Ice fishing in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
   Eagle Creek, Wawasee, Maxinkuckee, Morse, Salamonie, Mississinewa, Hardy,
   Lake Lemon) + 5-product gear block (the ported play: hub page carries gear)
@@ -2959,6 +2993,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `free-fishing-days-indiana.html` — evergreen Free Fishing Days page: 2026 dates listed as past (May 10, Jun 6–7, Sep 26); 2027 dates NOT announced yet by DNR — page updates the day they post. Dec 7, 2026.
 - `trout-stocking-indiana.html` — DNR trout stocking: 2026 plan (52,000 trout, 37 waters, 22 counties), lake + stream + fall tables, rules (5/day, 7 in), gear section with Amazon links (PowerBait B07XYRFM7L, Mepps Aglia trout B0000AUWQT, PLUSINNO kit B0CT25MCP5); DNR plan checked in the daily routine, page updates when it changes. Dec 7, 2026.
 - `fishing-report-indiana.html` — weekly Indiana fishing report: DNR Fishing Reports table entries (14 waters, dated Nov 24 back to Oct 5, 2026) + USGS gauge flows for 11 rivers (Dec 9, 2026 morning readings), explicit "no fresh report" gaps, never invents a bite; refreshes weekly in the daily routine. Dec 9, 2026.
+- `winter-fishing-indiana-2026-27.html` — Indiana winter fishing 2026–27 hub: steelhead now (DNR Nov 24, 2026), first ice in the north, sauger below the Ohio River dams, Dec 31 trout deadline, license expiry Mar 31, 2027, 2026–27 ice gear, 2027 tournament dates; featured on the homepage Dec 10, 2026.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`

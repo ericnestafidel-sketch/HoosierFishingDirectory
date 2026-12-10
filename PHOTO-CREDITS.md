@@ -61,6 +61,7 @@ originals were full-resolution Commons uploads.
   - Photographer: Eric Engbretson / U.S. Fish and Wildlife Service — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Ictalurus_punctatus_1.jpg
 - **ice-fishing.jpg** (1920x1280, 373 KB) — An angler kneeling on a frozen lake, reeling a chain pickerel up through a hole in the ice — article photo for the ice fishing guide, Dec 7, 2026
+- **winter-hub-hero.jpg** (1200x800, 118 KB) — Compressed copy of ice-fishing.jpg (same photo, same credit: Government of New Brunswick, public domain, via Wikimedia Commons) — hero for the winter fishing 2026–27 hub page, Dec 10, 2026
   - Photographer: Government of New Brunswick — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:Ice_fisher_catching_a_fish_NB.jpg
 - **rainbow-trout.jpg** (1920x1371, 345 KB) — Rainbow trout (Oncorhynchus mykiss) swimming underwater, spotted body with a pink lateral stripe — page photo for the trout stocking guide, Dec 7, 2026
