@@ -3141,7 +3141,7 @@ The site now has 39 pages — the page bar is met; the traffic bar cleared
 Dec 3 (27 visitors / 48 views in 7 days across 3 days as of Dec 4), and the only blocker
 left is indexing (0 pages indexed as of Dec 4; Search Console last read the
 sitemap Dec 3, when it listed 37 pages — the 39-page sitemap is live now).
-See ADSENSE-READINESS.md for the daily check. DO NOT apply until indexing clears (≥2 pages indexed).
+See ADSENSE-READINESS.md (moved Dec 10, 2026 to ~/workspace/goals/hoosier-fishing-directory-daily-growth/hidden_files/) for the daily check. DO NOT apply until indexing clears (≥2 pages indexed).
 Do NOT use baseball's pub ID (pub-5227007751752536) — that is baseball's.
 
 ## Daily growth routine
@@ -3155,7 +3155,7 @@ re-date only after a real re-check).
 
 ## Sources
 
-Full per-lake/per-river source list: research-report.md in this folder.
+Full per-lake/per-river source list: research-report.md (moved Dec 10, 2026 to ~/workspace/goals/hoosier-fishing-directory-daily-growth/hidden_files/).
 Key sources: Indiana DNR fish surveys and property pages (in.gov), US Army
 Corps, Visit Indiana, DNR license-fees page (updated Sep 4, 2026). Species
 limits are from the 2026-27 Indiana Fishing Regulation Guide as reported by
