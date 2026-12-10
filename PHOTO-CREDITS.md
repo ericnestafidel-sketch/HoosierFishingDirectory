@@ -87,6 +87,10 @@ originals were full-resolution Commons uploads.
   - Photographer: Mike Cline — License: Public domain
   - Commons: https://commons.wikimedia.org/wiki/File:AnglerAboveOjoCalentiBendFireholeRiverOctober2007.jpg
 
+- **waders-hero.jpg** (1200x900, 275 KB) — An angler in tan chest waders fly fishing mid-river in the Gardner River, Yellowstone — hero photo for the best waders guide, Dec 10, 2026 (eye-checked; rejected the "Fishing in waders" Commons file — distant tiny figure in grey water — and the Chippewa River angler — bank silhouette, no waders visible)
+  - Photographer: Mike Cline — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:NymphingTheGardnerRiver2005.jpg
+
 ## Targets with no real photo found
 - None — all 12 targets (hero + 11) found on Wikimedia Commons. No substitutions made.
   - Note: the first Brookville candidate (Brookville-indiana-from-above.jpg, aerial of the town of Brookville) was NOT used — it shows the town, not clearly the lake. Replaced with the Brookville Lake Dam photo above.

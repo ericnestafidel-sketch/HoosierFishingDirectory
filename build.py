@@ -1279,10 +1279,15 @@ def waders_body():
         ("Best breathable", "FROGG TOGGS Hellbender Waders", "B0C9XVKKSQ", "Check price"),
         ("Best cold-water", "HISEA Neoprene Chest Waders", "B07Q7YBMQR", "Check price"),
     ]
-    return gear_page("Gear", "Best waders for Indiana bank fishing",
+    section = gear_page("Gear", "Best waders for Indiana bank fishing",
         "Three waders for Indiana bank fishing &mdash; budget bootfoot, breathable for summer, and neoprene for cold water. Buy by boot size first, then check the chest and waist range in the size chart. Stockingfoot waders need separate wading boots; bootfoot waders do not. Prices below are dated to the day each was actually checked.",
         "Prices as seen on the dates noted on each card.",
         rows, cards)
+    # Dec 10, 2026 daily run: real waders hero photo (visually verified) —
+    # baked into the build so a rebuild keeps it, with og:image to match.
+    section = section.replace('        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.',
+        '        <img class="spotimg" src="waders-hero.jpg" alt="An angler in chest waders fly fishing mid-river in the Gardner River, Yellowstone" /><p class="photocredit">Photo: Fly fishing the Gardner River &mdash; Mike Cline, public domain, via Wikimedia Commons.</p>\n        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.', 1)
+    return section
 
 def line_body():
     # Prices: NO live Amazon price could be verified on Dec 1, 2026 for any
@@ -2133,7 +2138,7 @@ def free_fishing_days_body():
 
 def trout_stocking_body():
     prose = """<img class="spotimg" src="rainbow-trout.jpg" alt="A rainbow trout swimming underwater, spotted body with a pink stripe down its side" /><p class="photocredit">Photo: Rainbow trout &mdash; Eric Engbretson, U.S. Fish and Wildlife Service, public domain, via Wikimedia Commons.</p>
-<p><strong>Stocking info checked December 9, 2026</strong> against the DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026). The DNR publishes a new plan each spring — this page updates when it changes, and the update is named in the site's daily report.</p>
+<p><strong>Stocking info checked December 10, 2026</strong> against the DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026). The DNR publishes a new plan each spring — this page updates when it changes, and the update is named in the site's daily report.</p>
 <p>The DNR stocks about 52,000 trout a year across 37 bodies of water in 22 Indiana counties — rainbow trout in the spring and fall, brown trout in May. The fish come from the Curtis Creek Trout Rearing Station near Howe in LaGrange County and average about 11 inches in the spring, 13 to 15 inches in the fall events. Most of it is put-and-take fishing: the trout go in, anglers catch them within days or weeks, and the next stocking refills the water. It is the most accessible trout fishing in the state — no mountain stream required, just a park pond or a small creek, and a trout that bites on a worm under a bobber.</p>
 <div class="callout"><strong>What to bring to a stocked lake</strong>Ultralight rod, 5&frac12; to 6&frac12; feet, with 2- to 4-pound line. Small hooks, a bobber and split shot. PowerBait dough (chartreuse is the classic) or a worm. A small inline spinner for covering water when the fish spread out. License and trout/salmon stamp if you are 18 or older — or fish a <a href="free-fishing-days-indiana.html">Free Fishing Day</a>. A stringer or creel: stocked trout are meant to be kept, limit 5 a day. The exact products are in the <a href="#gear">gear list below</a>.</div>
 <h2>When they go in</h2>
@@ -2182,7 +2187,7 @@ def trout_stocking_body():
 <li><strong>PLUSINNO 137-piece lure kit</strong> — the tackle box for a stocked-trout trip: small jigs and spoons sized for panfish and trout, in one kit. <a href="https://www.amazon.com/dp/B0CT25MCP5?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
 </ul>
 <p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="free-fishing-days-indiana.html">Free Fishing Days</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a></p>
-<p class="meta">Sources: Indiana DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026); DNR trout stocking news releases, April and October 2026. Checked December 9, 2026. The DNR's stocking plan is checked in this site's daily routine and this page updates whenever it changes.</p>"""
+<p class="meta">Sources: Indiana DNR 2026 Inland Trout Stocking Plan (updated March 20, 2026); DNR trout stocking news releases, April and October 2026. Checked December 10, 2026. The DNR's stocking plan is checked in this site's daily routine and this page updates whenever it changes.</p>"""
     return prose_page("Where to fish", "Indiana trout stocking: where the DNR stocks trout",
                       "The DNR stocks about 52,000 trout a year across 37 waters in 22 counties — rainbow trout in spring and fall, browns in May. Where they go, when they go in, and how to catch them.",
                       prose)
@@ -2795,7 +2800,7 @@ def main():
     page("waders.html",
          "Best Waders for Indiana Bank Fishing | Hoosier Fishing Directory",
          "Three waders for Indiana bank fishing &mdash; TIDEWE bootfoot, FROGG TOGGS breathable, HISEA neoprene.",
-         waders_body())
+         waders_body(), og_image="waders-hero.jpg")
     page("best-fishing-line.html",
          "Best Fishing Line for Indiana Fishing | Hoosier Fishing Directory",
          "Five lines for Indiana lakes and rivers — mono, fluorocarbon, braid, copolymer and a budget spool.",
