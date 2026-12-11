@@ -39,7 +39,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `winter-fishing-indiana-2026-27.html` — Indiana winter fishing 2026–27 hub: steelhead now (DNR Nov 24, 2026), first ice in the north, sauger below the Ohio River dams, Dec 31 trout deadline, license expiry Mar 31, 2027, 2026–27 ice gear, 2027 tournament dates; featured on the homepage Dec 10, 2026.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
-- `how.html`, `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
+- `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
 - `articles.html` + articles: `article-winter-fishing-indiana.html`,
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
   `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
@@ -147,28 +147,28 @@ then request indexing 1-2 pages/day in this order:
 5. `/best-rod.html`  6. `/best-reel.html`  7. `/tackle.html`
 8. `/fish-finders.html`  9. `/first-trip.html`  10. `/gear.html`
 11. `/waders.html`  12. `/articles.html`
-13. `/article-winter-fishing-indiana.html`  14. `/how.html`
-15. `/about.html`  16. `/contact.html`  17. `/privacy.html`  18. `/disclosure.html`
-19. `/best-fishing-line.html`  20. `/best-tackle-box.html`
-21. `/article-best-bass-lures-indiana.html`  22. `/article-spring-crappie-indiana.html`
-23. `/article-fall-fishing-indiana.html`  24. `/monroe-lake.html`
-25. `/patoka-lake.html`  26. `/brookville-lake.html`  27. `/wabash-river.html`
-28. `/tippecanoe-river.html`  29. `/seasonal-species-calendar.html`
-30. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
-31. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
-32. `/maxinkuckee-lake.html` (new Dec 2, 2026)
-33. `/geist-reservoir.html` (new Dec 2, 2026)
-34. `/white-river.html` (new Dec 2, 2026)
-35. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
-36. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
-37. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
-38. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
-39. `/maumee-river.html` (new Dec 4, 2026 daily run)
-40. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
-41. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
-42. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
-43. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
-44. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
+13. `/article-winter-fishing-indiana.html`
+14. `/about.html`  15. `/contact.html`  16. `/privacy.html`  17. `/disclosure.html`
+18. `/best-fishing-line.html`  19. `/best-tackle-box.html`
+20. `/article-best-bass-lures-indiana.html`  21. `/article-spring-crappie-indiana.html`
+22. `/article-fall-fishing-indiana.html`  23. `/monroe-lake.html`
+24. `/patoka-lake.html`  25. `/brookville-lake.html`  26. `/wabash-river.html`
+27. `/tippecanoe-river.html`  28. `/seasonal-species-calendar.html`
+29. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
+30. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
+31. `/maxinkuckee-lake.html` (new Dec 2, 2026)
+32. `/geist-reservoir.html` (new Dec 2, 2026)
+33. `/white-river.html` (new Dec 2, 2026)
+34. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
+35. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
+36. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
+37. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
+38. `/maumee-river.html` (new Dec 4, 2026 daily run)
+39. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
+40. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
+41. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
+42. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
+43. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
