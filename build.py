@@ -29,6 +29,12 @@ STYLE = _hdd_index[_si:_sj]
 # fishing mark: teal water instead of a ball
 STYLE = STYLE.replace("background: #f7f3e8; position: relative;",
                       "background: #2e8b8b; position: relative;")
+# Pin nav to the live fishing version (Dec 11, 2026): baseball template
+# drifted to flex-wrap: wrap; fishing ships read-next only until the nav
+# change is decided, not as a side effect of a rebuild.
+STYLE = STYLE.replace(
+    "nav.pages { display: flex; gap: 2px; flex-wrap: wrap; padding: 8px 0 10px; }",
+    "nav.pages { display: flex; gap: 2px; flex-wrap: nowrap; overflow-x: auto; padding: 8px 0 10px; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 94%, transparent 100%); mask-image: linear-gradient(90deg, #000 94%, transparent 100%); }")
 # purchase-link pattern CSS (Dec 1, 2026 pattern doc)
 STYLE = STYLE.replace("</style>", """
       .buybtn { display:block; background:var(--navy); color:#f3efe3; text-align:center; font-weight:800; font-size:1rem; padding:12px 16px; border-radius:8px; text-decoration:none; margin-top:10px; }
@@ -2551,6 +2557,92 @@ def add_plan_trip(filename):
         print("plan-trip added to", filename)
 
 
+# Read-next blocks (Dec 11, 2026, overnight study: guides ended without one —
+# cheapest bounce fix; 3-5 internal links + read-next). Per-guide related
+# pages, injected before the Source line after Plan Your Trip.
+READ_NEXT = {
+    "monroe-lake.html": [
+        ("monroe-vs-patoka-lake.html", "Monroe vs Patoka Lake, head to head"),
+        ("patoka-lake.html", "Patoka Lake guide"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "patoka-lake.html": [
+        ("monroe-vs-patoka-lake.html", "Monroe vs Patoka Lake, head to head"),
+        ("monroe-lake.html", "Monroe Lake guide"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "brookville-lake.html": [
+        ("article-walleye-indiana.html", "Walleye fishing in Indiana"),
+        ("monroe-lake.html", "Monroe Lake guide"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "wawasee-lake.html": [
+        ("maxinkuckee-lake.html", "Lake Maxinkuckee guide"),
+        ("winter-fishing-indiana-2026-27.html", "Winter fishing in Indiana 2026-27"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "maxinkuckee-lake.html": [
+        ("wawasee-lake.html", "Lake Wawasee guide"),
+        ("winter-fishing-indiana-2026-27.html", "Winter fishing in Indiana 2026-27"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "geist-reservoir.html": [
+        ("eagle-creek-reservoir.html", "Eagle Creek Reservoir guide"),
+        ("fishing-tournaments-indiana.html", "2027 Indiana tournaments calendar"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "eagle-creek-reservoir.html": [
+        ("geist-reservoir.html", "Geist Reservoir guide"),
+        ("article-crappie-indiana.html", "Crappie fishing in Indiana"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "wabash-river.html": [
+        ("tippecanoe-river.html", "Tippecanoe River guide"),
+        ("white-river.html", "White River guide"),
+        ("article-catfish-indiana.html", "Catfish fishing in Indiana"),
+    ],
+    "tippecanoe-river.html": [
+        ("wabash-river.html", "Wabash River guide"),
+        ("canoe-kayak-rentals.html", "Canoe and kayak rentals"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "white-river.html": [
+        ("wabash-river.html", "Wabash River guide"),
+        ("tippecanoe-river.html", "Tippecanoe River guide"),
+        ("article-smallmouth-bass-indiana.html", "Smallmouth bass in Indiana"),
+    ],
+    "st-joseph-river.html": [
+        ("winter-fishing-indiana-2026-27.html", "Winter fishing in Indiana 2026-27"),
+        ("trout-stocking-indiana.html", "Indiana trout stocking"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "maumee-river.html": [
+        ("st-joseph-river.html", "St. Joseph River guide"),
+        ("article-walleye-indiana.html", "Walleye fishing in Indiana"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+}
+
+
+def add_read_next(filename):
+    """Inject the Read next block into a built guide page, right before its
+    Source line (after Plan Your Trip). Regenerated clean every build."""
+    links = READ_NEXT.get(filename)
+    if not links:
+        return
+    p = os.path.join(OUT, filename)
+    html = read(p)
+    marker = '<p class="meta">Source'
+    if marker in html and "Read next" not in html:
+        items = " &middot; ".join(
+            f'<a href="{u}">{label}</a>' for u, label in links)
+        block = f"<h2>Read next</h2>\n<p>{items}.</p>"
+        html = html.replace(marker, block + "\n" + marker, 1)
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(html)
+        print("read-next added to", filename)
+
+
 # --- finder data: 12 lakes + 9 rivers, tags from the verified LAKES/RIVERS ---
 # kind, region (North/Central/South/East/West), species tags, access tags, nearby cities.
 FINDER_SPOTS = [
@@ -2970,6 +3062,8 @@ def main():
               "wabash-river.html", "tippecanoe-river.html", "white-river.html",
               "st-joseph-river.html", "maumee-river.html"]:
         add_plan_trip(g)
+    for g in READ_NEXT:
+        add_read_next(g)
 
     def page_lastmod(u):
         # Real per-page change date for the sitemap: today if this build
