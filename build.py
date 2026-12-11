@@ -2672,6 +2672,35 @@ def add_article_read_next(filename):
         print("article read-next added to", filename)
 
 
+TOP_NEXT_GENERIC = [
+    ("fishing-report-indiana.html", "Fishing report"),
+    ("winter-fishing-indiana-2026-27.html", "Winter fishing"),
+    ("monroe-vs-patoka-lake.html", "Monroe vs Patoka"),
+    ("best-fishing-lakes-indiana.html", "Best lakes"),
+]
+
+
+def add_top_next(filename, links):
+    """First-screen next-click strip (Dec 11, 2026): mobile bounce 91%
+    (7-day) vs desktop 51% — Facebook in-app visitors never reach the
+    bottom read-next, so the next click goes right under the lede."""
+    import re as _re
+    p = os.path.join(OUT, filename)
+    html = read(p)
+    if "quicklinks" in html and "Also useful" in html:
+        return
+    m = _re.search(r'<p class="lede">.*?</p>', html, _re.S)
+    if not m:
+        return
+    items = "".join(f'\n          <a href="{u}">{label}</a>' for u, label in links)
+    strip = (f'\n        <div class="quicklinks" aria-label="Also useful">'
+             f'\n          <span>Also useful:</span>{items}\n        </div>')
+    html = html[:m.end()] + strip + html[m.end():]
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(html)
+    print("top-next added to", filename)
+
+
 # --- finder data: 12 lakes + 9 rivers, tags from the verified LAKES/RIVERS ---
 # kind, region (North/Central/South/East/West), species tags, access tags, nearby cities.
 FINDER_SPOTS = [
@@ -3099,6 +3128,19 @@ def main():
               "fish-finders.html", "waders.html", "best-fishing-line.html",
               "best-tackle-box.html", "gear.html"]:
         add_article_read_next(g)
+    for g, links in READ_NEXT.items():
+        add_top_next(g, links)
+    for a in ARTICLES:
+        add_top_next(a["slug"], TOP_NEXT_GENERIC)
+    for g in ["best-rod.html", "best-reel.html", "tackle.html",
+              "fish-finders.html", "waders.html", "best-fishing-line.html",
+              "best-tackle-box.html", "gear.html", "species.html",
+              "lakes.html", "rivers.html", "winter-fishing-indiana-2026-27.html",
+              "fishing-report-indiana.html", "monroe-vs-patoka-lake.html",
+              "best-fishing-lakes-indiana.html", "find-a-spot.html",
+              "first-trip.html", "canoe-kayak-rentals.html",
+              "trout-stocking-indiana.html", "fishing-tournaments-indiana.html"]:
+        add_top_next(g, [l for l in TOP_NEXT_GENERIC if l[0] != g])
 
     def page_lastmod(u):
         # Real per-page change date for the sitemap: today if this build
