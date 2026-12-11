@@ -29,12 +29,8 @@ STYLE = _hdd_index[_si:_sj]
 # fishing mark: teal water instead of a ball
 STYLE = STYLE.replace("background: #f7f3e8; position: relative;",
                       "background: #2e8b8b; position: relative;")
-# Pin nav to the live fishing version (Dec 11, 2026): baseball template
-# drifted to flex-wrap: wrap; fishing ships read-next only until the nav
-# change is decided, not as a side effect of a rebuild.
-STYLE = STYLE.replace(
-    "nav.pages { display: flex; gap: 2px; flex-wrap: wrap; padding: 8px 0 10px; }",
-    "nav.pages { display: flex; gap: 2px; flex-wrap: nowrap; overflow-x: auto; padding: 8px 0 10px; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 94%, transparent 100%); mask-image: linear-gradient(90deg, #000 94%, transparent 100%); }")
+# Nav flex-wrap: wrap adopted deliberately Dec 11, 2026 (Supervisor: fixed
+# clipping on baseball, consistency wins). Template CSS comes from baseball.
 # purchase-link pattern CSS (Dec 1, 2026 pattern doc)
 STYLE = STYLE.replace("</style>", """
       .buybtn { display:block; background:var(--navy); color:#f3efe3; text-align:center; font-weight:800; font-size:1rem; padding:12px 16px; border-radius:8px; text-decoration:none; margin-top:10px; }
