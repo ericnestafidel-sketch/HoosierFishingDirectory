@@ -414,7 +414,7 @@ STAY_TOWNS = {"Monroe Lake": "Bloomington", "Patoka Lake": "French Lick",
 def home_body():
     return """<section class="page active" data-page="home">
         <div class="hero">
-          <img src="monroe-lake-hero.jpg" alt="Aerial view of Monroe Lake, Indiana's largest inland lake, in fall" />
+          <img src="monroe-lake-hero.jpg" width="1920" height="744" alt="Aerial view of Monroe Lake, Indiana's largest inland lake, in fall" />
           <div class="overlay">
             <h1>Every Indiana fishing answer, in one place.</h1>
             <p>Lakes worth the drive, rivers worth wading, species worth chasing, and gear that fits a beginner's budget &mdash; written for anglers, not marketers.</p>
@@ -1737,7 +1737,7 @@ def christmas_gifts_body():
     # Dec 7, 2026 daily run: real Patoka Lake photo (visually verified) —
     # baked into the build so a rebuild keeps it, with og:image to match.
     section = section.replace("<h2>Quick picks</h2>",
-        '<div class="gearhero"><img src="patoka-lake.jpg" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" loading="lazy" /></div>\n        <p class="photocredit">Photo: Patoka Lake, Indiana — Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>\n        <h2>Quick picks</h2>', 1)
+        '<div class="gearhero"><img src="patoka-lake.jpg" width="1920" height="1280" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" loading="lazy" /></div>\n        <p class="photocredit">Photo: Patoka Lake, Indiana — Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>\n        <h2>Quick picks</h2>', 1)
     return section + f"""
         <div class="prose">
 {intro}
@@ -1751,7 +1751,7 @@ def christmas_gifts_body():
 def monroe_lake_body():
     stays = stay_block("Monroe Lake", STAY_TOWNS["Monroe Lake"], STAYS["Monroe Lake"])
     eats = eat_block("Monroe Lake", EATS["Monroe Lake"])
-    prose = """<img class="spotimg" src="monroe-lake-hero.jpg" alt="Aerial view of Monroe Lake, Indiana's largest inland lake" /><p class="photocredit">Photo: Aerial of Monroe Lake, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
+    prose = """<img class="spotimg" src="monroe-lake-hero.jpg" width="1920" height="744" alt="Aerial view of Monroe Lake, Indiana's largest inland lake" /><p class="photocredit">Photo: Aerial of Monroe Lake, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
 <h2>At a glance</h2>
 <p><strong>Where:</strong> Monroe &amp; Brown counties, about 10 miles southeast of Bloomington. <strong>Size:</strong> 10,750 acres, up to about 59 feet deep &mdash; Indiana's largest inland lake. <strong>Species:</strong> crappie (black &amp; white), largemouth, spotted and smallmouth bass, bluegill, channel &amp; flathead catfish, walleye and hybrid striped bass &mdash; the last two stocked every year.</p>
 <h2>Boat ramps</h2>
@@ -1773,7 +1773,7 @@ def monroe_lake_body():
 def patoka_lake_body():
     stays = stay_block("Patoka Lake", STAY_TOWNS["Patoka Lake"], STAYS["Patoka Lake"])
     eats = eat_block("Patoka Lake", EATS["Patoka Lake"])
-    prose = """<img class="spotimg" src="patoka-lake.jpg" alt="Patoka Lake, Indiana's second-largest reservoir" /><p class="photocredit">Photo: Patoka Lake &mdash; Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>
+    prose = """<img class="spotimg" src="patoka-lake.jpg" width="1920" height="1280" alt="Patoka Lake, Indiana's second-largest reservoir" /><p class="photocredit">Photo: Patoka Lake &mdash; Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>
 <h2>At a glance</h2>
 <p><strong>Where:</strong> Crawford, Dubois &amp; Orange counties, near French Lick and Jasper. <strong>Size:</strong> 8,800 acres &mdash; Indiana's second-largest reservoir. <strong>Species:</strong> largemouth &amp; spotted bass, crappie, bluegill, channel &amp; flathead catfish; walleye, hybrid striped bass and striped bass stocked every year; the occasional muskie.</p>
 <h2>Boat ramps</h2>
@@ -1793,7 +1793,7 @@ def patoka_lake_body():
                       prose)
 
 def monroe_vs_patoka_body():
-    prose = """<img class="spotimg" src="monroe-lake-hero.jpg" alt="Aerial view of Monroe Lake, Indiana's largest inland lake" /><p class="photocredit">Photo: Aerial of Monroe Lake, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
+    prose = """<img class="spotimg" src="monroe-lake-hero.jpg" width="1920" height="744" alt="Aerial view of Monroe Lake, Indiana's largest inland lake" /><p class="photocredit">Photo: Aerial of Monroe Lake, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
 <p>Every southern Indiana angler has stood in the driveway on a Saturday morning and made the same choice. Bloomington and French Lick are about 55 miles apart &mdash; roughly an hour and a quarter by road &mdash; and between them sit the two biggest reservoirs in the state. Monroe Lake is the largest inland lake in Indiana. Patoka Lake is the second-largest reservoir. Both are Army Corps lakes with DNR-run recreation, both are stocked with walleye and hybrid striped bass, and both will humble you if you fish them wrong. The difference is in the details: one is built for variety and bank access, the other for quality bass and crappie from a boat.</p>
 <p><strong>The short verdict:</strong> Monroe if you want variety &mdash; three bass species, the state-record smallmouth, and bank fishing that actually works. Patoka if you want quality largemouth under its 15-inch rule and crappie from a boat. Neither is the wrong answer; they reward different trips.</p>
 <h2>Head to head</h2>
@@ -1819,7 +1819,7 @@ def monroe_vs_patoka_body():
 <p><strong>Bass anglers: Patoka for largemouth quality, Monroe for variety.</strong> Patoka's 15-inch minimum is a quality rule &mdash; it protects largemouth to a bigger size than the statewide 14-inch lake minimum, and the DNR lists largemouth among Patoka's best fishing. Monroe counters with three bass species and the state-record smallmouth, 8 lb 3.6 oz, caught there in March 2024. One big largemouth: <a href="patoka-lake.html">Patoka</a>. Whatever's biting: <a href="monroe-lake.html">Monroe</a>.</p>
 <p><strong>Crappie anglers: Patoka from a boat, Monroe from the bank.</strong> Both lakes hold black and white crappie. Patoka's flooded brush and creek arms are built for boat crappie in spring, staging outside the spawning bays before they move shallow. Monroe's Paynetown causeway is the rare bank spot that fishes as well as a boat when crappie move shallow in spring.</p>
 <p><strong>Kayaks: Monroe.</strong> Everything east of the SR 446 causeway is idle-speed by rule (312 IAC 5-10-8), which makes the whole upper basin quiet water for paddling. Patoka's creek arms fish well from a kayak too, but the main lake is open water with full-size boat traffic and no outboard restriction.</p>
-<img class="spotimg" src="patoka-lake.jpg" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" /><p class="photocredit">Photo: Patoka Lake, Indiana &mdash; Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>
+<img class="spotimg" src="patoka-lake.jpg" width="1920" height="1280" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" /><p class="photocredit">Photo: Patoka Lake, Indiana &mdash; Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>
 <h2>The honest drawbacks</h2>
 <p><strong>Monroe's catch:</strong> it's big water. 10,750 acres is a lot of lake to learn, wind builds waves on the main basin, summer weekends are busy, and the idle-speed east end is a long slow run if you launch at the dam side.</p>
 <p><strong>Patoka's catch:</strong> shore access is limited &mdash; without a boat you're fishing the SRA edges while the best water sits offshore. And the 15-inch rule that grows quality bass also means releasing fish that would be keepers almost anywhere else in Indiana.</p>
