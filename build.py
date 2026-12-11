@@ -4,15 +4,17 @@
 Copies the proven Hoosier Diamond / Softball Directory template (inline CSS,
 sticky navy header, light theme) and assembles fishing pages. Run: python3 build.py
 """
+import datetime
 import json
 import os
+import subprocess
 
 HDD = "/home/hatch/workspace/hoosier-diamond-directory"
 OUT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://hoosier-fishing-directory.vercel.app"
 SITE = "Hoosier Fishing Directory"
 EMAIL = "hoosierdiamonddirectory@gmail.com"
-TODAY = "2026-12-07"
+TODAY = datetime.date.today().isoformat()
 TAG = "hoosierdiamon-20"
 
 def read(p):
@@ -2969,12 +2971,30 @@ def main():
               "st-joseph-river.html", "maumee-river.html"]:
         add_plan_trip(g)
 
+    def page_lastmod(u):
+        # Real per-page change date for the sitemap: today if this build
+        # changed the file (differs from HEAD or untracked), else the last
+        # commit date that touched it. Stale/frozen lastmod deprioritizes
+        # recrawl (education round 2, Dec 11, 2026).
+        try:
+            dirty = subprocess.run(
+                ["git", "status", "--porcelain", "--", u],
+                cwd=OUT, capture_output=True, text=True).stdout.strip()
+            if dirty:
+                return TODAY
+            d = subprocess.run(
+                ["git", "log", "-1", "--format=%cs", "--", u],
+                cwd=OUT, capture_output=True, text=True).stdout.strip()
+            return d or TODAY
+        except Exception:
+            return TODAY
+
     urls = [p["url"] for p in PAGES]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
         loc = DOMAIN + ("/" if u == "index.html" else "/" + u)
-        sm.append(f'  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq></url>')
+        sm.append(f'  <url><loc>{loc}</loc><lastmod>{page_lastmod(u)}</lastmod><changefreq>weekly</changefreq></url>')
     sm.append("</urlset>")
     write_raw("sitemap.xml", "\n".join(sm) + "\n")
     write_raw("robots.txt",
