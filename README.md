@@ -37,6 +37,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `trout-stocking-indiana.html` — DNR trout stocking: 2026 plan (52,000 trout, 37 waters, 22 counties), lake + stream + fall tables, rules (5/day, 7 in), gear section with Amazon links (PowerBait B07XYRFM7L, Mepps Aglia trout B0000AUWQT, PLUSINNO kit B0CT25MCP5); DNR plan checked in the daily routine, page updates when it changes. Dec 7, 2026.
 - `fishing-report-indiana.html` — weekly Indiana fishing report: DNR Fishing Reports table entries (14 waters, dated Nov 24 back to Oct 5, 2026) + USGS gauge flows for 11 rivers (Dec 9, 2026 morning readings), explicit "no fresh report" gaps, never invents a bite; refreshes weekly in the daily routine. Dec 9, 2026.
 - `winter-fishing-indiana-2026-27.html` — Indiana winter fishing 2026–27 hub: steelhead now (DNR Nov 24, 2026), first ice in the north, sauger below the Ohio River dams, Dec 31 trout deadline, license expiry Mar 31, 2027, 2026–27 ice gear, 2027 tournament dates; featured on the homepage Dec 10, 2026.
+- `monroe-vs-patoka-lake.html` — Monroe vs Patoka head-to-head pilot (Dec 11, 2026, Eric-approved from the overnight study): lead story, verdict above the fold, DNR-verified comparison table, verdicts by angler (families/bass/crappie/kayaks), honest drawbacks; linked from both lake guides + lakes hub. Test: beat the site's 73% average bounce and lift Monroe/Patoka guide visits within two weeks (Dec 11–25, 2026); if it fails, stop at one pilot.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
@@ -169,6 +170,7 @@ then request indexing 1-2 pages/day in this order:
 41. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
 42. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
 43. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
+44. `/monroe-vs-patoka-lake.html` (new Dec 11, 2026 — head-to-head pilot)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

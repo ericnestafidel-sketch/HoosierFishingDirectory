@@ -83,7 +83,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "contact.html", "about.html", "canoe-kayak-rentals.html",
          "fishing-tournaments-indiana.html", "free-fishing-days-indiana.html",
          "trout-stocking-indiana.html", "fishing-report-indiana.html",
-         "winter-fishing-indiana-2026-27.html"}
+         "winter-fishing-indiana-2026-27.html", "monroe-vs-patoka-lake.html"}
 
 def header(current):
     links = "".join(
@@ -661,7 +661,7 @@ def lakes_body():
         <div class="crumb">Where to fish</div>
         <h1 class="pagetitle">Indiana fishing lakes</h1>
         <p class="lede">Twelve verified Indiana lakes &mdash; reservoirs and natural lakes, north to south &mdash; with the species, ramps, shore access and rules that actually matter. Every lake below was checked against an Indiana DNR survey, a DNR property page, or a park source. Fishing rules change; confirm size and bag limits in the current DNR Fishing Regulation Guide before you fish.</p>
-        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a></p>
+        <p class="golinks">Ranked: <a href="best-fishing-lakes-indiana.html">Best fishing lakes in Indiana</a> &middot; Filter them: <a href="find-a-spot.html">Find a fishing spot</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; kayak rentals</a> &middot; Deep guides: <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a> &middot; <a href="brookville-lake.html">Brookville Lake</a> &middot; <a href="wawasee-lake.html">Lake Wawasee</a> &middot; <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> &middot; <a href="geist-reservoir.html">Geist Reservoir</a> &middot; <a href="eagle-creek-reservoir.html">Eagle Creek Reservoir</a> &middot; Head to head: <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a></p>
         <div style="height:16px"></div>
         <div class="grid">
 {cards}
@@ -1762,6 +1762,7 @@ def monroe_lake_body():
 <p><strong>Spring:</strong> crappie at the Paynetown causeway and in shallow brush; largemouth bass around the spawn. <strong>Summer:</strong> catfish on summer nights, bluegill around docks and weed edges, bass early and late in the day. <strong>Fall:</strong> bass feed hard as the water cools; walleye and hybrid striped bass are the deeper-water targets. <strong>Winter:</strong> crappie suspend deep over structure. Limits: 5 black bass a day combined, 14-inch minimum on lakes; crappie 25 a day, no size limit; catfish 10 a day combined on lakes. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
 <h2>Boat vs bank</h2>
 <p>Monroe is a big-water lake and a boat opens most of it &mdash; but the Paynetown causeway in spring is one of the few places in Indiana where the bank is genuinely as good as the boat. If you are coming without a boat, fish the causeway in spring, the dam area for catfish, and the SRA shorelines.</p>
+<p>Choosing between Indiana's two biggest reservoirs? Our <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka head-to-head</a> compares them side by side &mdash; ramps, fees, species, and which lake fits your trip.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="waders.html">Waders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
 """ + stays + eats + """
 <p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-MonroeLake_Monroe_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Monroe Lake fish survey (2022)</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a>.</p>"""
@@ -1783,11 +1784,49 @@ def patoka_lake_body():
 <p><strong>Spring:</strong> crappie in shallow cover and around the marina; largemouth bass around the spawn. <strong>Summer:</strong> catfish on summer nights, bluegill around cover, bass early and late. <strong>Fall:</strong> bass feed hard; walleye and hybrid stripers are the deeper targets. The lake-specific rule that matters here: <strong>15-inch minimum on largemouth bass</strong> &mdash; tighter than the statewide 14-inch lake minimum. Crappie 25 a day, no size limit; catfish 10 a day combined on lakes. Always confirm the current limits in the DNR Fishing Regulation Guide before you fish.</p>
 <h2>Boat vs bank</h2>
 <p>Bring a boat. Patoka's 8,800 acres and limited bank access mean the boat angler fishes the whole lake and the bank angler fishes the SRA edges. A kayak or small jon boat with a trolling motor is enough for the coves and creek arms.</p>
+<p>Choosing between Indiana's two biggest reservoirs? Our <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka head-to-head</a> compares them side by side &mdash; ramps, fees, species, and which lake fits your trip.</p>
 <p class="golinks">Gear for this water: <a href="best-rod.html">Best Rod</a> &middot; <a href="best-reel.html">Best Reel</a> &middot; <a href="tackle.html">Tackle Kit</a> &middot; <a href="best-fishing-line.html">Best Line</a> &middot; <a href="fish-finders.html">Fish Finders</a> &middot; <a href="best-tackle-box.html">Best Tackle Box</a></p>
 """ + stays + eats + """
 <p class="meta">Source: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-Patoka_Lake_2019-Dubois-2024-ST-OSR-Angler-1.pdf" target="_blank" rel="noopener">Indiana DNR Patoka Lake fish survey</a>. Back to <a href="lakes.html">all Indiana lakes</a> &middot; <a href="species.html">fish species &amp; limits</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a>.</p>"""
     return prose_page("Where to fish", "Patoka Lake fishing guide",
                       "Indiana's second-largest reservoir &mdash; 8,800 acres near French Lick, with bass, crappie, catfish, stocked walleye and hybrid stripers, and a lake-specific 15-inch minimum on largemouth bass.",
+                      prose)
+
+def monroe_vs_patoka_body():
+    prose = """<img class="spotimg" src="monroe-lake-hero.jpg" alt="Aerial view of Monroe Lake, Indiana's largest inland lake" /><p class="photocredit">Photo: Aerial of Monroe Lake, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
+<p>Every southern Indiana angler has stood in the driveway on a Saturday morning and made the same choice. Bloomington and French Lick are about 55 miles apart &mdash; roughly an hour and a quarter by road &mdash; and between them sit the two biggest reservoirs in the state. Monroe Lake is the largest inland lake in Indiana. Patoka Lake is the second-largest reservoir. Both are Army Corps lakes with DNR-run recreation, both are stocked with walleye and hybrid striped bass, and both will humble you if you fish them wrong. The difference is in the details: one is built for variety and bank access, the other for quality bass and crappie from a boat.</p>
+<p><strong>The short verdict:</strong> Monroe if you want variety &mdash; three bass species, the state-record smallmouth, and bank fishing that actually works. Patoka if you want quality largemouth under its 15-inch rule and crappie from a boat. Neither is the wrong answer; they reward different trips.</p>
+<h2>Head to head</h2>
+<table class="costs">
+<thead><tr><th></th><th>Monroe Lake</th><th>Patoka Lake</th></tr></thead>
+<tbody>
+<tr><td><strong>Size</strong></td><td>10,750 acres &mdash; Indiana's largest inland lake</td><td>8,800 acres &mdash; Indiana's second-largest reservoir</td></tr>
+<tr><td><strong>Where</strong></td><td>Monroe &amp; Brown counties, about 10 miles southeast of Bloomington</td><td>Crawford, Dubois &amp; Orange counties, near French Lick and Jasper</td></tr>
+<tr><td><strong>Max depth</strong></td><td>59 feet</td><td>52 feet</td></tr>
+<tr><td><strong>Species</strong></td><td>Crappie (black &amp; white), largemouth, spotted &amp; smallmouth bass, bluegill, channel &amp; flathead catfish; walleye &amp; hybrid striped bass stocked annually</td><td>Largemouth &amp; spotted bass, crappie, bluegill, channel &amp; flathead catfish; walleye &amp; hybrid striped bass stocked annually, striped bass stocked too; occasional muskie</td></tr>
+<tr><td><strong>Boat ramps</strong></td><td>9 launch ramps (DNR)</td><td>10 concrete ramps + 1 unimproved (DNR)</td></tr>
+<tr><td><strong>Fees</strong></td><td>$7/vehicle at Paynetown &amp; Fairfax, $5 at Hardin Ridge, other ramps free; DNR lake permit $25 motorized / $5 non-motorized</td><td>$7/vehicle at Newton-Stewart; DNR lake permit $25 motorized / $5 non-motorized</td></tr>
+<tr><td><strong>Shore fishing</strong></td><td>Paynetown causeway (spring crappie hotspot), dam area, fishing piers, SRA banks</td><td>Limited &mdash; SRA banks and the marina area in spring; mostly a boat lake</td></tr>
+<tr><td><strong>Bass rule</strong></td><td>Statewide: 5/day combined, 14-inch minimum</td><td>15-inch largemouth minimum (lake-specific), 5/day combined</td></tr>
+<tr><td><strong>Record fish</strong></td><td>State-record smallmouth bass, 8 lb 3.6 oz (2024)</td><td>&mdash;</td></tr>
+<tr><td><strong>Best months</strong></td><td>Spring crappie at the causeway; fall bass, walleye &amp; hybrids</td><td>Spring crappie &amp; bass spawn; fall bass feed</td></tr>
+<tr><td><strong>Bait &amp; tackle</strong></td><td>The Fishin' Shedd, SR 446 at the Paynetown entrance</td><td>Patoka Lake Marina (Birdseye); Jeff's Bait &amp; Guns (Jasper)</td></tr>
+<tr><td><strong>Stay</strong></td><td>Bloomington &mdash; see the <a href="monroe-lake.html">Monroe guide's stays</a></td><td>French Lick &mdash; see the <a href="patoka-lake.html">Patoka guide's stays</a></td></tr>
+</tbody>
+</table>
+<h2>Which lake for which angler</h2>
+<p><strong>Families: Monroe.</strong> The Paynetown causeway gives bank anglers a real shot at spring crappie, there are fishing piers and two swimming beaches, and Bloomington is minutes away for food and beds. Patoka's shore access is limited, so a family without a boat runs out of places to stand. Start with the <a href="monroe-lake.html">Monroe Lake guide</a>.</p>
+<p><strong>Bass anglers: Patoka for largemouth quality, Monroe for variety.</strong> Patoka's 15-inch minimum is a quality rule &mdash; it protects largemouth to a bigger size than the statewide 14-inch lake minimum, and the DNR lists largemouth among Patoka's best fishing. Monroe counters with three bass species and the state-record smallmouth, 8 lb 3.6 oz, caught there in March 2024. One big largemouth: <a href="patoka-lake.html">Patoka</a>. Whatever's biting: <a href="monroe-lake.html">Monroe</a>.</p>
+<p><strong>Crappie anglers: Patoka from a boat, Monroe from the bank.</strong> Both lakes hold black and white crappie. Patoka's flooded brush and creek arms are built for boat crappie in spring, staging outside the spawning bays before they move shallow. Monroe's Paynetown causeway is the rare bank spot that fishes as well as a boat when crappie move shallow in spring.</p>
+<p><strong>Kayaks: Monroe.</strong> Everything east of the SR 446 causeway is idle-speed by rule (312 IAC 5-10-8), which makes the whole upper basin quiet water for paddling. Patoka's creek arms fish well from a kayak too, but the main lake is open water with full-size boat traffic and no outboard restriction.</p>
+<img class="spotimg" src="patoka-lake.jpg" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" /><p class="photocredit">Photo: Patoka Lake, Indiana &mdash; Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>
+<h2>The honest drawbacks</h2>
+<p><strong>Monroe's catch:</strong> it's big water. 10,750 acres is a lot of lake to learn, wind builds waves on the main basin, summer weekends are busy, and the idle-speed east end is a long slow run if you launch at the dam side.</p>
+<p><strong>Patoka's catch:</strong> shore access is limited &mdash; without a boat you're fishing the SRA edges while the best water sits offshore. And the 15-inch rule that grows quality bass also means releasing fish that would be keepers almost anywhere else in Indiana.</p>
+<p class="golinks">Dig deeper: <a href="monroe-lake.html">Monroe Lake guide</a> &middot; <a href="patoka-lake.html">Patoka Lake guide</a> &middot; <a href="lakes.html">All 12 Indiana lakes</a> &middot; <a href="best-fishing-lakes-indiana.html">Best lakes, ranked</a> &middot; <a href="fishing-report-indiana.html">This week's fishing report</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments calendar</a></p>
+<p class="meta">Sources: <a href="https://www.in.gov/dnr/fish-and-wildlife/files/fmp/fw-MonroeLake_Monroe_ST_2022.pdf" target="_blank" rel="noopener">Indiana DNR Monroe Lake fish survey (2022)</a>; Indiana DNR Monroe Lake and Patoka Lake property pages; Indiana DNR Patoka Lake crappie supplemental; 312 IAC 5-10-8 (Monroe idle-speed zones); Indiana DNR record fish list. Checked December 11, 2026. Confirm fees and limits in the current DNR Fishing Regulation Guide before you fish.</p>"""
+    return prose_page("Where to fish", "Monroe Lake vs Patoka Lake: which Indiana lake should you fish?",
+                      "Indiana's two biggest reservoirs, head to head &mdash; Monroe Lake (10,750 acres) vs Patoka Lake (8,800 acres): ramps, fees, species, shore access, and which one fits your Saturday.",
                       prose)
 
 def brookville_lake_body():
@@ -2409,6 +2448,10 @@ PAGES = [
      "title": "Patoka Lake Fishing Guide: Ramps, Species & the 15-Inch Bass Rule | Hoosier Fishing Directory",
      "blurb": "Patoka Lake fishing guide &mdash; Indiana's second-largest reservoir, 8,800 acres, bass, crappie, catfish, stocked walleye and hybrid stripers, 10 concrete ramps.",
      "keys": "patoka lake fishing guide french lick newton-stewart"},
+    {"id": "monroe-vs-patoka", "url": "monroe-vs-patoka-lake.html", "label": "None",
+     "title": "Monroe Lake vs Patoka Lake: Which Indiana Lake Should You Fish? | Hoosier Fishing Directory",
+     "blurb": "Monroe Lake vs Patoka Lake &mdash; Indiana's two biggest reservoirs head to head: 10,750 vs 8,800 acres, ramps, fees, species, shore access, and which lake fits your trip.",
+     "keys": "monroe vs patoka lake comparison which lake indiana fishing"},
     {"id": "brookville-lake", "url": "brookville-lake.html", "label": "None",
      "title": "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
      "blurb": "Brookville Lake fishing guide &mdash; Indiana's premier walleye lake, 5,260 acres, stocked muskie since 1974, white bass, and a trout fishery below the dam.",
@@ -2802,6 +2845,10 @@ def main():
          "Patoka Lake Fishing Guide: Ramps, Species & the 15-Inch Bass Rule | Hoosier Fishing Directory",
          "Indiana's second-largest reservoir &mdash; 8,800 acres near French Lick, with bass, crappie, catfish, stocked walleye and hybrid stripers, and a lake-specific 15-inch minimum on largemouth bass.",
          patoka_lake_body())
+    page("monroe-vs-patoka-lake.html",
+         "Monroe Lake vs Patoka Lake: Which Indiana Lake Should You Fish? | Hoosier Fishing Directory",
+         "Indiana's two biggest reservoirs, head to head &mdash; Monroe Lake (10,750 acres) vs Patoka Lake (8,800 acres): ramps, fees, species, shore access, and which one fits your Saturday.",
+         monroe_vs_patoka_body(), og_image="monroe-lake-hero.jpg")
     page("brookville-lake.html",
          "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
          "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
@@ -2978,6 +3025,7 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `trout-stocking-indiana.html` — DNR trout stocking: 2026 plan (52,000 trout, 37 waters, 22 counties), lake + stream + fall tables, rules (5/day, 7 in), gear section with Amazon links (PowerBait B07XYRFM7L, Mepps Aglia trout B0000AUWQT, PLUSINNO kit B0CT25MCP5); DNR plan checked in the daily routine, page updates when it changes. Dec 7, 2026.
 - `fishing-report-indiana.html` — weekly Indiana fishing report: DNR Fishing Reports table entries (14 waters, dated Nov 24 back to Oct 5, 2026) + USGS gauge flows for 11 rivers (Dec 9, 2026 morning readings), explicit "no fresh report" gaps, never invents a bite; refreshes weekly in the daily routine. Dec 9, 2026.
 - `winter-fishing-indiana-2026-27.html` — Indiana winter fishing 2026–27 hub: steelhead now (DNR Nov 24, 2026), first ice in the north, sauger below the Ohio River dams, Dec 31 trout deadline, license expiry Mar 31, 2027, 2026–27 ice gear, 2027 tournament dates; featured on the homepage Dec 10, 2026.
+- `monroe-vs-patoka-lake.html` — Monroe vs Patoka head-to-head pilot (Dec 11, 2026, Eric-approved from the overnight study): lead story, verdict above the fold, DNR-verified comparison table, verdicts by angler (families/bass/crappie/kayaks), honest drawbacks; linked from both lake guides + lakes hub. Test: beat the site's 73% average bounce and lift Monroe/Patoka guide visits within two weeks (Dec 11–25, 2026); if it fails, stop at one pilot.
 - `first-trip.html` — license prices verified from DNR (resident annual $23,
   nonresident $60, 1-day $10/$15, trout/salmon stamp $11, senior $3)
 - `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
@@ -3110,6 +3158,7 @@ then request indexing 1-2 pages/day in this order:
 41. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
 42. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
 43. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
+44. `/monroe-vs-patoka-lake.html` (new Dec 11, 2026 — head-to-head pilot)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
