@@ -493,6 +493,7 @@ def home_script(pages):
       var FMETA = {{
         {fmeta_js}
       }};
+      function dec(s) {{ var t = document.createElement("textarea"); t.innerHTML = s; return t.value; }}
       FEATURED.forEach(function (id) {{
         var p = PAGES.filter(function (x) {{ return x.id === id; }})[0];
         if (!p) return;
@@ -501,7 +502,7 @@ def home_script(pages):
         a.innerHTML = '<span class="eyebrow"></span><span class="t"></span><span class="d"></span><span class="meta"></span>';
         a.querySelector(".eyebrow").textContent = FMETA[id].eyebrow;
         a.querySelector(".t").textContent = p.title.replace(" | Hoosier Fishing Directory", "");
-        a.querySelector(".d").textContent = p.blurb;
+        a.querySelector(".d").textContent = dec(p.blurb);
         a.querySelector(".meta").textContent = FMETA[id].meta;
         tiles.appendChild(a);
       }});
@@ -524,7 +525,7 @@ def home_script(pages):
           a.className = "tile"; a.href = p.url;
           a.innerHTML = '<span class="t"></span><span class="d"></span>';
           a.querySelector(".t").textContent = p.title.replace(" | Hoosier Fishing Directory", "");
-          a.querySelector(".d").textContent = p.blurb;
+          a.querySelector(".d").textContent = dec(p.blurb);
           wrap.appendChild(a);
         }});
         box.appendChild(wrap);
