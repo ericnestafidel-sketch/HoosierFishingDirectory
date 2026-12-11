@@ -51,7 +51,8 @@ Contact: hoosierdiamonddirectory@gmail.com
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
-  `googlee103a23f0f84c2b7.html` (same Search Console token as the other sites)
+  `googlee103a23f0f84c2b7.html` + `google3be7b6778c001b5d.html` (Search Console
+  verification files for two properties under different accounts — keep both)
 
 ## Photos
 

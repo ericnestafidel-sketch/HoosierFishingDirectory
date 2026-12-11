@@ -2984,6 +2984,11 @@ def main():
     write_raw("ads.txt", "")
     write_raw("googlee103a23f0f84c2b7.html",
               "google-site-verification: googlee103a23f0f84c2b7.html")
+    # Second Search Console property under ericnestafidel@gmail.com (Dec 11,
+    # 2026; the first property lives under a different account). Keep both
+    # files — removing either un-verifies its property.
+    write_raw("google3be7b6778c001b5d.html",
+              "google-site-verification: google3be7b6778c001b5d.html")
     write_raw("README.md", README_TEXT)
 
 README_TEXT = """# Hoosier Fishing Directory
@@ -3039,7 +3044,8 @@ Contact: hoosierdiamonddirectory@gmail.com
   (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
   stays up; cron fishing-christmas-takedown-dec23)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
-  `googlee103a23f0f84c2b7.html` (same Search Console token as the other sites)
+  `googlee103a23f0f84c2b7.html` + `google3be7b6778c001b5d.html` (Search Console
+  verification files for two properties under different accounts — keep both)
 
 ## Photos
 
