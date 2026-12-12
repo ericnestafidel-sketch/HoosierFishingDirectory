@@ -87,7 +87,8 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "contact.html", "about.html", "canoe-kayak-rentals.html",
          "fishing-tournaments-indiana.html", "free-fishing-days-indiana.html",
          "trout-stocking-indiana.html", "fishing-report-indiana.html",
-         "winter-fishing-indiana-2026-27.html", "monroe-vs-patoka-lake.html"}
+         "winter-fishing-indiana-2026-27.html", "monroe-vs-patoka-lake.html",
+         "lake-michigan-pier-fishing-indiana.html"}
 
 def header(current):
     links = "".join(
@@ -1022,7 +1023,7 @@ def species_body():
 {cards}
         </div>
         <h2>Read next</h2>
-        <p><a href="monroe-vs-patoka-lake.html">Monroe vs Patoka Lake, head to head</a> &middot; <a href="fishing-report-indiana.html">Indiana fishing report</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing 2026-27</a> &middot; <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a>.</p>
+        <p><a href="monroe-vs-patoka-lake.html">Monroe vs Patoka Lake, head to head</a> &middot; <a href="fishing-report-indiana.html">Indiana fishing report</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing 2026-27</a> &middot; <a href="lake-michigan-pier-fishing-indiana.html">Lake Michigan pier fishing</a> &middot; <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a>.</p>
       </section>"""
 
 # --- gear pages (Dec 1 link pattern from day one) ---------------------------
@@ -2243,7 +2244,7 @@ def winter_hub_body():
     prose = """<img class="spotimg" src="winter-hub-hero.jpg" alt="An angler kneeling on a frozen lake, reeling a fish up through a hole in the ice" /><p class="photocredit">Photo: Ice fishing &mdash; Government of New Brunswick, public domain, via Wikimedia Commons.</p>
 <p><strong>Checked December 10, 2026.</strong> Indiana winter fishing is three fisheries at once: steelhead running in the Lake Michigan tributaries right now, first ice coming to the northern lakes, and sauger stacked below the Ohio River dams all winter. This page ties them together &mdash; what the DNR is actually reporting, the safety rules, the two deadlines that land this month, and the gear that is new for 2026&ndash;27. Every fact below is dated and sourced; where the DNR is silent, the page says so instead of inventing a bite.</p>
 <h2>Steelhead are in &mdash; right now</h2>
-<p>The DNR's November 24, 2026 report has fresh winter-run steelhead trickling into the St. Joseph River below Twin Branch Dam &mdash; 322 counted through the South Bend Fish Ladder during November. Large smallmouth are also using the ladder toward overwintering areas; Ned rigs, football jigs, and blade baits in deeper, slower holes. In the Lake Michigan tributaries &mdash; Trail Creek, the Little Calumet River, Salt Creek, and Deep River &mdash; a few fresh winter-runs are showing up, though not many fish yet; try skein or small spawn bags. One warning from the DNR: fall fingerling coho were stocked in Trail Creek and East Branch Little Calumet, and Skamania on Salt Creek &mdash; if you are catching a lot of smolts, move on and handle them with care; they are the future of the fishery. Off the Lake Michigan piers, a few lake trout and whitefish are being caught &mdash; small chunks of skein or single eggs on the bottom for whitefish; blade baits, swimbaits, and spoons for the lake trout. The full DNR table, with every water it covers, is on <a href="fishing-report-indiana.html">this week's Indiana fishing report</a>.</p>
+<p>The DNR's December 11, 2026 report has steelhead moving in the St. Joseph River below Twin Branch Dam &mdash; 346 counted through the South Bend Fish Ladder so far in December, with water in the low-to-mid 40s. Large smallmouth are also using the ladder toward overwintering areas; Ned rigs, football jigs, and blade baits in deeper, slower holes. In the Lake Michigan tributaries &mdash; Trail Creek, the Little Calumet River, Salt Creek, and Deep River &mdash; a few fresh winter-runs are showing up, though not many fish yet; try skein or small spawn bags. One warning from the DNR: fall fingerling coho were stocked in Trail Creek and East Branch Little Calumet, and Skamania on Salt Creek &mdash; if you are catching a lot of smolts, move on and handle them with care; they are the future of the fishery. Off the Lake Michigan piers, a few lake trout and whitefish are being caught &mdash; small chunks of skein or single eggs on the bottom for whitefish; blade baits, swimbaits, and spoons for the lake trout. The December pier fishery &mdash; Michigan City and Portage access, hours, and the whitefish setup &mdash; is on the <a href="lake-michigan-pier-fishing-indiana.html">Lake Michigan pier fishing guide</a>. The full DNR table, with every water it covers, is on <a href="fishing-report-indiana.html">this week's Indiana fishing report</a>.</p>
 <h2>First ice in the north &mdash; coming, not here yet</h2>
 <p>Northern Indiana's glacial lakes lock up in most years in late December &mdash; panfish and early-ice pike on foot once they do. As of early December they were still open water: Lake Wawasee was reported at about 42&deg;F. No Indiana lake is safe to walk on today, and the DNR does not declare a statewide "ice is safe" date &mdash; it never will. The DNR's rules, from its <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/ice-fishing-safely/" target="_blank" rel="noopener">ice fishing safety page</a>: no ice is safe ice; drill your own test hole near shore and look for at least 4 inches of clear ice; holes are limited to 12 inches across; shanties must have reflectors on every side. The DNR's own caveat applies to every ice report you read, including ours: with changing weather and the delay between reports reaching the DNR and reaching this page, ice reports may be unreliable. When the ice does come, <a href="article-ice-fishing-indiana.html">the ice fishing guide</a> has the lakes that freeze, the panfish and pike under the ice, and the full safety rules &mdash; and Salamonie Lake fishes on the ice from late December into late February.</p>
 <h2>Sauger below the Ohio River dams &mdash; all winter</h2>
@@ -2263,6 +2264,29 @@ def winter_hub_body():
     return prose_page("Winter fishing", "Indiana winter fishing 2026–27: steelhead, first ice & sauger",
                       "Steelhead are running in the Lake Michigan tributaries, first ice is coming to the northern lakes, and sauger are stacked below the Ohio River dams — plus the Dec 31 trout deadline, the 2026–27 ice gear, and the 2027 tournament dates. Checked December 10, 2026.",
                       prose)
+
+def lake_michigan_pier_body():
+    prose = """<img class="spotimg" src="lake-michigan-pier-hero.jpg" alt="The Michigan City East Pierhead lighthouse and pier on Lake Michigan in winter, waves breaking against the concrete" width="1200" height="836" /><p class="photocredit">Photo: Michigan City East Pierhead Light in winter &mdash; Chris Light, CC BY-SA 4.0, via Wikimedia Commons.</p>
+<p><strong>Checked December 12, 2026.</strong> December is when Indiana's Lake Michigan piers earn their keep: lake whitefish move in close for their December-through-March peak, lake trout cruise the breakwalls, and every rain pushes a few chrome steelhead within casting range. The DNR's December 11, 2026 report has all three happening right now &mdash; a few lake trout and whitefish coming off the piers, and fresh steelhead around after the recent rains. No boat, no ice required: this is shore fishing with a Great Lakes payoff, and it is the best December option in the state that does not depend on a lake freezing.</p>
+<h2>What's biting off the piers right now</h2>
+<p><strong>Whitefish</strong> are the December target. The DNR (December 11, 2026) reports a few being caught from the piers on small chunks of skein or single eggs fished on the bottom. That is the whole technique: a bottom rig, a small piece of skein or a single egg, patience, and a light touch on the hookset &mdash; whitefish mouths are soft and the bite is a whisper. The season runs December through March, so a slow first trip is not the end of the window.</p>
+<p><strong>Lake trout</strong> are the casting fish. The DNR (December 11, 2026) has them coming on blade baits, swimbaits, and spoons from the piers, and boat anglers are catching them near the breakwalls at Michigan City, the Port of Indiana, Hammond, and East Chicago. From shore, work the pier edges and the rock where the breakwall meets open water.</p>
+<p><strong>Steelhead and the odd brown trout</strong> show up after rain. The DNR (December 11, 2026) reports a few chrome steelhead around the piers with the recent rains, taking casting spoons in orange, gold, silver, blue, or green. The same rain pushed a good run of winter-run steelhead into Trail Creek, the Little Calumet, Salt Creek, and Deep River &mdash; skein or small spawn bags, or spinners worked slowly through deeper runs and holes. One DNR warning: fall fingerling coho and steelhead were recently stocked in Trail Creek, Salt Creek, and East Branch Little Calumet. If you are catching a lot of smolts, move &mdash; they are the future of the fishery.</p>
+<p>For scale on the run: 346 steelhead went through the South Bend Fish Ladder on the St. Joseph River so far in December (DNR, December 11, 2026), with water temperatures in the low-to-mid 40s. The <a href="st-joseph-river.html">St. Joseph River guide</a> covers that fishery; the <a href="winter-fishing-indiana-2026-27.html">winter fishing hub</a> ties the whole season together.</p>
+<h2>Where to fish: Michigan City</h2>
+<p><strong>Washington Park pier, Michigan City</strong> is the classic Indiana pier &mdash; the concrete pier runs out to the East Pierhead Light (1904, Indiana's only working lighthouse) at the harbor entrance, with deep water off both sides. The park is open Sunday&ndash;Thursday 5 a.m.&ndash;10 p.m. and Friday&ndash;Saturday 5 a.m.&ndash;midnight (Michigan City Parks Department). Parking fees may still apply after Labor Day depending on staffing and weather; the city's 2026 main-lot rate is $5/hour Monday&ndash;Thursday and $7/hour Friday&ndash;Sunday, so bring a card and check the gate rather than assuming winter parking is free. The pier is exposed: on a windy day waves wash over the concrete and it turns slick fast. If the lake is throwing spray over the pier, fish the harbor side or come back tomorrow &mdash; no whitefish is worth a swim in 40-degree water.</p>
+<h2>Where to fish: Portage</h2>
+<p><strong>Portage Lakefront and Riverwalk</strong> (100 Riverwalk Drive, Portage) is the other December pier: a wheelchair-accessible fishing pier and a restored 900-foot breakwater at the mouth of Burns Waterway, inside Indiana Dunes National Park. The National Park Service lists hours of 6 a.m.&ndash;11 p.m. daily, with the area open at all times to people actively fishing &mdash; so a pre-dawn whitefish start is explicitly allowed here. An Indiana Dunes entrance pass is needed to park. Note the current alert: a portion of the Riverwalk Trail along Burns Waterway is closed for erosion damage, but pier access remains open on either side of the closure (NPS, checked December 2026).</p>
+<h2>Rules that matter</h2>
+<p>You need an Indiana fishing license, and Lake Michigan trout and salmon fishing requires the trout/salmon stamp &mdash; confirm the current price and the aggregate trout-and-salmon limits in the DNR Fishing Regulation Guide before you keep a fish; the <a href="species.html">species page</a> has the limits summary. Whitefish have their own season and limit rules in the guide &mdash; check them, because they are not the same as the trout rules. Dress for standing still in a lake wind: insulated boots, layers, gloves you can tie knots in, and a headlamp for the walk out. Cleats or studded soles earn their place on icy concrete.</p>
+<h2>Caught one off the pier?</h2>
+<p>This week's Catch of the Week is open. Post your catch photo with the lake or river, the species, and your setup in the comments on the <a href="https://facebook.com/61596753075732/posts/pfbid0yLMs6ZJrFrcECrjzTZrDoPX2gieN1wq5Zn191pktkiSymgqwyEF8Th29fRJpCM74l/" target="_blank" rel="noopener">Catch of the Week launch post</a> &mdash; one catch gets featured Friday, December 18, with a link back to the water it came from. A December whitefish off the Michigan City pier would be hard to beat.</p>
+<p class="golinks">Plan the trip: <a href="fishing-report-indiana.html">This week's fishing report</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing 2026&ndash;27</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
+<p class="meta">Sources: Indiana DNR Indiana Fishing Reports table, entries dated December 11, 2026 (Lake Michigan shore, Lake Michigan tributaries, St. Joseph River), fetched December 12, 2026; Michigan City Parks Department Washington Park and parking pages; National Park Service, Portage Lakefront and Riverwalk (hours, fishing access, trail closure). Checked December 12, 2026.</p>"""
+    return prose_page("Lake Michigan", "Lake Michigan pier fishing in Indiana: whitefish, lake trout & steelhead",
+                      "December is pier season on Indiana's Lake Michigan shore: whitefish on skein and single eggs, lake trout on blade baits and spoons, chrome steelhead after rain — Michigan City and Portage access, hours, and rules. Checked December 12, 2026.",
+                      prose)
+
 
 def fishing_report_body():
     prose = """<img class="spotimg" src="fishing-report-hero.jpg" alt="An angler in waders fly fishing a river in autumn, standing in shallow water at the river's edge" /><p class="photocredit">Photo: Angler on the Firehole River &mdash; Mike Cline, public domain, via Wikimedia Commons.</p>
@@ -2539,6 +2563,10 @@ PAGES = [
      "title": "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
      "blurb": "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
      "keys": "fishing seasons indiana calendar month by month walleye crappie steelhead"},
+    {"id": "lake-michigan-pier", "url": "lake-michigan-pier-fishing-indiana.html", "label": "None",
+     "title": "Lake Michigan Pier Fishing in Indiana: Whitefish & Steelhead | Hoosier Fishing Directory",
+     "blurb": "December pier fishing on Indiana's Lake Michigan shore — whitefish and lake trout off the Michigan City and Portage piers, chrome steelhead after rain, and the access rules. Checked December 12, 2026.",
+     "keys": "lake michigan pier fishing indiana whitefish steelhead michigan city portage breakwall december"},
     {"id": "contact", "url": "contact.html", "label": "None",
      "title": "Contact | Hoosier Fishing Directory",
      "blurb": "How to reach the Hoosier Fishing Directory &mdash; corrections, missing lakes, gear questions.",
@@ -2625,6 +2653,12 @@ READ_NEXT = {
     "st-joseph-river.html": [
         ("winter-fishing-indiana-2026-27.html", "Winter fishing in Indiana 2026-27"),
         ("trout-stocking-indiana.html", "Indiana trout stocking"),
+        ("fishing-report-indiana.html", "Indiana fishing report"),
+    ],
+    "lake-michigan-pier-fishing-indiana.html": [
+        ("winter-fishing-indiana-2026-27.html", "Winter fishing in Indiana 2026-27"),
+        ("st-joseph-river.html", "St. Joseph River guide"),
+        ("species.html", "Fish species & limits"),
         ("fishing-report-indiana.html", "Indiana fishing report"),
     ],
     "maumee-river.html": [
@@ -3065,6 +3099,10 @@ def main():
          "Indiana Winter Fishing 2026–27: Steelhead, First Ice & Sauger | Hoosier Fishing Directory",
          "Indiana winter fishing 2026–27 — steelhead running in the Lake Michigan tributaries, first ice coming to the northern lakes, sauger below the Ohio River dams, the Dec 31 trout deadline, and the 2026–27 ice gear. Checked December 10, 2026.",
          winter_hub_body(), og_image="winter-hub-hero.jpg")
+    page("lake-michigan-pier-fishing-indiana.html",
+         "Lake Michigan Pier Fishing in Indiana: Whitefish & Steelhead | Hoosier Fishing Directory",
+         "December pier fishing on Indiana's Lake Michigan shore — whitefish and lake trout off the Michigan City and Portage piers, chrome steelhead after rain, and the access rules. Checked December 12, 2026.",
+         lake_michigan_pier_body(), og_image="lake-michigan-pier-hero.jpg")
     page("seasonal-species-calendar.html",
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
@@ -3118,7 +3156,8 @@ def main():
     for g in ["monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
               "wawasee-lake.html", "maxinkuckee-lake.html", "geist-reservoir.html",
               "wabash-river.html", "tippecanoe-river.html", "white-river.html",
-              "st-joseph-river.html", "maumee-river.html"]:
+              "st-joseph-river.html", "maumee-river.html",
+              "lake-michigan-pier-fishing-indiana.html"]:
         add_plan_trip(g)
     for g in READ_NEXT:
         add_read_next(g)
@@ -3193,7 +3232,7 @@ Static site, built by `python3 build.py`, deployed on Vercel (free Hobby).
 Live: https://hoosier-fishing-directory.vercel.app
 Contact: hoosierdiamonddirectory@gmail.com
 
-## Pages (51, Dec 10, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026, +1 weekly fishing report page Dec 9, 2026, +1 winter fishing hub Dec 10, 2026)
+## Pages (52, Dec 12, 2026 — 18 at launch, +12 in the Dec 1 expansion, +1 Wawasee guide in the Dec 1 daily run, +4 guides Dec 2, 2026, +2 in the Dec 2 competitor-research run, +1 Eagle Creek guide in the Dec 3 daily run, +1 Maumee River guide in the Dec 4 daily run, +1 canoe & kayak rentals page Dec 4, 2026, +1 largemouth bass deep-dive article Dec 5, 2026, +1 crappie deep-dive article Dec 5, 2026, +1 catfish deep-dive article Dec 5, 2026, +1 smallmouth bass deep-dive article Dec 6, 2026, +1 walleye deep-dive article Dec 7, 2026, +1 ice fishing article Dec 7, 2026, +1 tournaments calendar Dec 7, 2026, +1 free fishing days page Dec 7, 2026, +1 trout stocking page Dec 7, 2026, +1 weekly fishing report page Dec 9, 2026, +1 winter fishing hub Dec 10, 2026, +1 Monroe vs Patoka head-to-head Dec 11, 2026, +1 Lake Michigan pier guide Dec 12, 2026)
 
 - `index.html` — home, hero (Monroe Lake aerial), search, featured: Indiana winter fishing 2026–27 hub (rotated Dec 10, 2026 — was Ice fishing in Indiana)
 - `lakes.html` — 12 verified Indiana lakes (Monroe, Patoka, Brookville, Geist,
