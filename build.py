@@ -2294,11 +2294,11 @@ def lake_michigan_pier_body():
 
 def fishing_report_body():
     prose = """<img class="spotimg" src="fishing-report-hero.jpg" alt="An angler in waders fly fishing a river in autumn, standing in shallow water at the river's edge" /><p class="photocredit">Photo: Angler on the Firehole River &mdash; Mike Cline, public domain, via Wikimedia Commons.</p>
-<p><strong>Report checked December 9, 2026.</strong> Every entry below is dated and sourced: the fishing reports come from the Indiana DNR's own Fishing Reports table, and the river flows are USGS gauge readings taken the morning of December 9. The DNR collects reports as time permits and updates less often in winter, so several entries below are weeks old — they are the latest word, not today's conditions. Where the DNR has nothing new on a water, this page says so instead of inventing a bite. This page refreshes weekly in the site's routine.</p>
+<p><strong>Report checked December 13, 2026.</strong> Every entry below is dated and sourced: the fishing reports come from the Indiana DNR's own Fishing Reports table (latest update December 11), and the river flows are USGS gauge readings taken the morning of December 9. The DNR collects reports as time permits and updates less often in winter, so several entries below are weeks old — they are the latest word, not today's conditions. Where the DNR has nothing new on a water, this page says so instead of inventing a bite. This page refreshes weekly in the site's routine.</p>
 <h2>This week's DNR reports</h2>
 <table>
 <tr><th>Water</th><th>What the DNR is reporting</th><th>DNR date</th></tr>
-<tr><td>St. Joseph River (below Twin Branch Dam)</td><td>Fresh winter-run steelhead continue to trickle in — 322 counted through the South Bend Fish Ladder in November. Large smallmouth are also using the ladder toward overwintering areas. Ned rigs, football jigs, and blade baits in deeper, slower holes.</td><td>Nov 24, 2026</td></tr>
+<tr><td>St. Joseph River (below Twin Branch Dam)</td><td>Winter-run steelhead are moving — 346 counted through the South Bend Fish Ladder so far in December, with water in the low-to-mid 40s. Large smallmouth are also using the ladder toward overwintering areas. Ned rigs, football jigs, and blade baits in deeper, slower holes.</td><td>Dec 11, 2026</td></tr>
 <tr><td>Lake Michigan (boat)</td><td>Perch starting to be caught off Gary Light — keep perch caught deeper than 40 feet, because barotrauma kills a large share of fish released from deep water. Lake trout showing up: cast or troll near breakwalls at Port of Indiana, Hammond, Michigan City, and East Chicago, and near the structure in the Indiana Shoals area by the Gong. Smallmouth on the fall feedbag: jerkbaits, goby imitations, and soft plastic/minnow combos. The Michigan City buoy is recovered for the season.</td><td>Nov 24, 2026</td></tr>
 <tr><td>Lake Michigan (shore)</td><td>A few lake trout and whitefish from the piers — small chunks of skein or single eggs on the bottom for whitefish; blade baits, swimbaits, and spoons for the lake trout.</td><td>Date not shown on the DNR page</td></tr>
 <tr><td>Lake Michigan tributaries (Trail Creek, Little Calumet River, Salt Creek)</td><td>A few fresh winter-runs showing up, not many fish yet; a few fish in all the streams, including Deep River. Try skein or small spawn bags. Fall fingerling coho were stocked in Trail Creek and East Branch Little Calumet, and Skamania on Salt Creek — if you are catching a lot of smolts, move on and handle them with care; they are the future of the fishery.</td><td>Nov 24, 2026</td></tr>
@@ -2334,9 +2334,9 @@ def fishing_report_body():
 <h2>How this report is built</h2>
 <p>Two sources, both public: the Indiana DNR's <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/indiana-fishing-reports" target="_blank" rel="noopener">Indiana Fishing Reports</a> table, and the USGS National Water Information System's instantaneous gauge values. The DNR's own caveat applies — staff collect reports as time permits, winter updates come less often, and a report is a snapshot, not a promise. This page refreshes weekly: the DNR table is re-read, the gauges are re-pulled, the checked date moves, and anything the DNR has not updated stays dated as it was. Nothing here is invented, and a week with no new DNR report will say so plainly.</p>
 <p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Indiana winter fishing 2026&ndash;27</a> &middot; <a href="article-ice-fishing-indiana.html">Ice fishing &amp; first-ice watch</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a></p>
-<p class="meta">Sources: Indiana DNR Indiana Fishing Reports page, fetched December 9, 2026; USGS National Water Information System instantaneous values, December 9, 2026, morning readings. Checked December 9, 2026. Refreshes weekly.</p>"""
+<p class="meta">Sources: Indiana DNR Indiana Fishing Reports page, latest update December 11, 2026, checked December 13, 2026; USGS National Water Information System instantaneous values, December 9, 2026, morning readings. Refreshes weekly.</p>"""
     return prose_page("Where to fish", "Indiana fishing report: what's biting this week",
-                      "What the DNR is reporting on Indiana waters this week — steelhead trickling into the St. Joseph, crappie very good on Monroe, muskies on the northern lakes — plus current USGS river flows. Checked December 9, 2026.",
+                      "What the DNR is reporting on Indiana waters this week — steelhead trickling into the St. Joseph, crappie very good on Monroe, muskies on the northern lakes — plus USGS river flows. Checked December 13, 2026.",
                       prose)
 
 def seasonal_calendar_body():
@@ -2557,7 +2557,7 @@ PAGES = [
      "keys": "trout stocking indiana dnr rainbow brown pigeon river oliver lake brookville tailwater"},
     {"id": "fishing-report", "url": "fishing-report-indiana.html", "label": "None",
      "title": "Indiana Fishing Report: What's Biting This Week | Hoosier Fishing Directory",
-     "blurb": "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 9, 2026; where the DNR is silent, the page says so.",
+     "blurb": "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 13, 2026; where the DNR is silent, the page says so.",
      "keys": "indiana fishing report whats biting this week dnr monroe steelhead crappie river flows usgs"},
     {"id": "winter-hub", "url": "winter-fishing-indiana-2026-27.html", "label": "None",
      "title": "Indiana Winter Fishing 2026–27: Steelhead, First Ice & Sauger | Hoosier Fishing Directory",
@@ -3097,7 +3097,7 @@ def main():
          trout_stocking_body(), og_image="rainbow-trout.jpg")
     page("fishing-report-indiana.html",
          "Indiana Fishing Report: What's Biting This Week | Hoosier Fishing Directory",
-         "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 9, 2026; where the DNR is silent, the page says so.",
+         "Indiana's weekly fishing report — what the DNR is reporting on each water, plus current USGS river flows. Checked December 13, 2026; where the DNR is silent, the page says so.",
          fishing_report_body(), og_image="fishing-report-hero.jpg")
     page("winter-fishing-indiana-2026-27.html",
          "Indiana Winter Fishing 2026–27: Steelhead, First Ice & Sauger | Hoosier Fishing Directory",
