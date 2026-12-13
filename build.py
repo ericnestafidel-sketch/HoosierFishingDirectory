@@ -110,7 +110,7 @@ def header(current):
 FOOTER = f"""<footer class="site">
       <div class="wrap">
         <span>Hoosier Fishing Directory &mdash; Indiana fishing lakes, rivers, fish species, and gear guides for anglers of every level.</span>
-        <span>Contact: <a href="contact.html">Contact</a> &middot; <a href="mailto:{EMAIL}">{EMAIL}</a> &middot; <a href="https://hoosier-diamond-directory.vercel.app/" target="_blank" rel="noopener">Hoosier Diamond Directory (baseball)</a> &middot; <a href="https://hoosier-softball-diamond-directory.vercel.app/" target="_blank" rel="noopener">Hoosier Softball Diamond Directory</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="disclosure.html">Affiliate Disclosure</a></span>
+        <span><a href="about.html">About</a> &middot; Contact: <a href="contact.html">Contact</a> &middot; <a href="mailto:{EMAIL}">{EMAIL}</a> &middot; <a href="https://hoosier-diamond-directory.vercel.app/" target="_blank" rel="noopener">Hoosier Diamond Directory (baseball)</a> &middot; <a href="https://hoosier-softball-diamond-directory.vercel.app/" target="_blank" rel="noopener">Hoosier Softball Diamond Directory</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="disclosure.html">Affiliate Disclosure</a></span>
         <span>Listings &amp; prices are typical ranges unless a price is shown, verified before anything goes public. Fishing rules change &mdash; always confirm size and bag limits in the current Indiana DNR Fishing Regulation Guide before you fish.</span>
       </div>
     </footer>"""
@@ -149,6 +149,10 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
     <meta property="og:type" content="website" />
     <meta property="og:url" content="{DOMAIN}/{filename}" />
     <meta property="og:image" content="{DOMAIN}/{og_image}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{title}" />
+    <meta name="twitter:description" content="{description}" />
+    <meta name="twitter:image" content="{DOMAIN}/{og_image}" />
     {schema}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1613,9 +1617,9 @@ ARTICLES = [
 <p>On limits, the statewide rule as printed in the 2026&ndash;27 Indiana Fishing Regulation Guide is 6 walleye, sauger, and saugeye per day, in combination, with a year-round season. The walleye minimum is where it gets specific: 14 inches for waters south of State Road 26, and 16 inches for waters north of it. There are exceptions worth knowing before you keep a fish &mdash; Bass Lake and Wolf Lake drop back to 14 inches, Lake George is 15 inches, and Wall Lake is 16 inches with a two-fish daily bag. Sauger and saugeye have no statewide size limit, except at Huntingburg Lake, Glenn Flint Lake, and Sullivan Lake, and on the Ohio River, where the minimum is 14 inches. Confirm the rule for the exact water you are fishing in the current DNR guide before you keep a fish &mdash; and consider releasing the biggest ones either way, since the large females are the fish that make the next generation.</p>
 <p><strong>The short version:</strong> Indiana's night fish, built for low light. Fish Brookville first &mdash; the state's premier walleye lake and the source of its stocking program &mdash; then the Tippecanoe below Oakdale Dam and the Maumee below Hosey Dam in Fort Wayne, with Monroe, Maxinkuckee, Mississinewa, Salamonie, and Patoka filling in the map. Spring means the March-to-April river runs; summer means dawn and dusk; fall means blade baits and jigging spoons in 20 to 35 feet and jerkbaits at night in October; December means slow, deep, and patient in the warmest part of the day. Tackle: medium-light spinning rod, 6- to 10-pound line, a jig tipped with a minnow, and blade baits when the water turns cold. Limit is 6 walleye, sauger, and saugeye a day combined, 14 inches south of SR 26 and 16 inches north &mdash; confirm in the current DNR guide. The record is a tie at 14 pounds 4 ounces, Kankakee 1974 and Tippecanoe 1977, and it has stood for fifty years.</p>"""),
     dict(slug="article-ice-fishing-indiana.html",
-         title="Ice fishing in Indiana: where to go, what to catch, and how to stay safe on the ice",
+         title="Ice Fishing in Indiana: Lakes, First Ice & Safety",
          date="December 12, 2026",
-         blurb="Hard-water season runs late December through February in northern Indiana. First-ice watch checked December 12, 2026: not established yet. The lakes that freeze, the panfish and pike under the ice, and the safety rules that come first — 4 inches of clear ice, no exceptions.",
+         blurb="Indiana ice fishing: first-ice watch checked December 12, 2026 (not established yet), northern lakes that freeze first, panfish and pike, and DNR safety rules — 4 inches of clear ice minimum.",
          body="""<img class="spotimg" src="ice-fishing.jpg" alt="An angler kneeling on a frozen lake, reeling a fish up through a hole in the ice" width="1200" height="800" /><p class="photocredit">Photo: Ice fishing &mdash; Government of New Brunswick, public domain, via Wikimedia Commons.</p>
 <p>Indiana is not Minnesota, but the northern third of the state fishes hard water every winter. When the glacial lakes of Kosciusko, Steuben, Noble, LaGrange, Elkhart, and Marshall counties freeze over — usually late December through February — thousands of anglers head out for bluegill, crappie, yellow perch, and northern pike through the ice. It is the cheapest fishing of the year: a short rod, a handful of tiny jigs, and a hole in the ice. It is also the only fishing where a mistake can kill you, so the safety rules come first in this guide, before the lakes and the lures.</p>
 <h2>First-ice watch — checked December 12, 2026</h2>
