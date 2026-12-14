@@ -3346,6 +3346,8 @@ def main():
     # files — removing either un-verifies its property.
     write_raw("google3be7b6778c001b5d.html",
               "google-site-verification: google3be7b6778c001b5d.html")
+    # IndexNow (free, Bing/Yandex/etc.) — key file must stay at site root.
+    write_raw("d23a1b08f1e021549c516c628cc2357d.txt", "d23a1b08f1e021549c516c628cc2357d")
     write_raw("README.md", README_TEXT)
 
 README_TEXT = """# Hoosier Fishing Directory
