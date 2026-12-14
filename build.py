@@ -78,7 +78,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "article-crappie-indiana.html",
          "article-catfish-indiana.html",
          "article-smallmouth-bass-indiana.html",
-         "article-walleye-indiana.html",
+         "article-walleye-indiana.html", "article-steelhead-indiana.html",
          "best-fishing-line.html", "best-tackle-box.html",
          "monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
          "wawasee-lake.html",
@@ -141,6 +141,8 @@ ARTICLE_PAGES = {
 }
 TITLE_OVERRIDES['morse-reservoir.html'] = 'Morse Reservoir Fishing Guide: Ramps & Shore Spots'
 META_OVERRIDES['morse-reservoir.html'] = 'Morse Reservoir fishing: 1,500 acres near Cicero and Noblesville, bass, crappie, catfish and hybrid stripers, marina and park ramps, bank fishing at Morse Park.'
+TITLE_OVERRIDES['article-steelhead-indiana.html'] = 'Steelhead in Indiana: Trail Creek, St. Joseph & Winter Runs'
+META_OVERRIDES['article-steelhead-indiana.html'] = 'Steelhead fishing in Indiana: winter-run fish in Trail Creek and the St. Joseph River, public access, spawn bags and spoons, and the $11 trout/salmon stamp.'
 
 def json_ld(filename, title, description, faq=None, og_image='monroe-lake-hero.jpg'):
     """Structured data (Dec 2, 2026): WebPage on every page; FAQPage when the
@@ -1575,6 +1577,17 @@ CONTACT_PROSE = f"""<p>This site is a small independent directory for Indiana fi
 
 # --- articles ---------------------------------------------------------------
 ARTICLES = [
+    dict(slug="article-steelhead-indiana.html",
+         title="Steelhead in Indiana: the winter run most anglers drive past",
+         date="December 14, 2026",
+         blurb="While the reservoirs ice over, chrome steelhead are pushing up Trail Creek and the St. Joseph River. Where the public access is, what to drift, and the stamp you need before you cast.",
+         body="""<p>Most Indiana anglers put the rods away when the reservoirs start skinning over, and that is exactly when one of the state's best fish shows up. Steelhead &mdash; big, lake-run rainbow trout that live in Lake Michigan and run up its tributaries to spawn &mdash; are a December-through-March fishery here, not a summer one. The DNR stocks two strains: Skamania, the summer-run fish that come in from mid-July into fall, and the Michigan winter-run strain, which the DNR puts in the streams from mid-November to mid-March, with the bulk of the return in February and March. If you have never hooked one, understand what you are signing up for: a fresh steelhead in a small creek fights harder than anything else that swims in Indiana, and it will find every snag in the hole on its way out.</p>
+<p>Three tributaries get stocked: Trail Creek at Michigan City, the East Branch of the Little Calumet River in Porter County, and the St. Joseph River through South Bend and Mishawaka. Trail Creek is the one to learn first, because the access is real. The DNR lists 10 public fishing sites on it, two of them handicap accessible &mdash; Hansen Park on E Street, Winding Creek Cove at 8th and Dickson, Fire Station #2 on U.S. 12, the Robert Peo access on Liberty Trail, Karwick Nature Park, the U.S. 35 crossing, Trail Creek Forks at U.S. 20, Johnson Road, and Creek Ridge Park. That matters more than it sounds: most Lake Michigan tributary banks run through private property, and the DNR is blunt that you need the landowner's permission to fish them. On Trail Creek you can park, walk in, and fish legally all day without guessing where the property line is.</p>
+<p>The St. Joseph River is the other name to know, and it fishes differently &mdash; bigger water, more current, and steelhead mixed with salmon through South Bend and Mishawaka. Our <a href="st-joseph-river.html">St. Joseph River guide</a> covers the access and the seasons, and the <a href="rivers.html">rivers page</a> puts it alongside the state's other moving water. The East Branch of the Little Calumet and Salt Creek round out the northwest corner: Salt Creek runs through Imagination Glen and Haven Hollow parks near Portage, with two state-managed public fishing areas near Valparaiso. And when the creeks are blown out or locked up, the lake itself still gives you a shot &mdash; the Michigan City pier and the warmwater discharge at the NIPSCO generating station, just west of the DNR's Lake Michigan office on Water Street, are open to shore anglers, the discharge from sunrise to sunset. Our <a href="lake-michigan-pier-fishing-indiana.html">Lake Michigan pier guide</a> covers that shore game.</p>
+<p>How you fish them is simpler than the fly-shop talk makes it sound. In the creeks, steelhead hold in the deeper runs and the soft water behind boulders and logjams, facing into the current, and they eat what drifts past their nose. The standard rig is a spawn bag, a waxworm, or a small jig drifted under a float at the speed of the current, ticking just above the bottom &mdash; set the float too shallow and you drift over their heads, too deep and you hang up every cast. Small spoons and spinners in silver, chrome, and chartreuse work when fish are fresh and aggressive, especially right after a rain pushes new fish in. On the pier and at the discharges, the DNR's own list is spawn bags, shrimp, nightcrawlers, and small spoons on 6- to 10-pound line, with a long-handled net &mdash; 8 to 12 feet &mdash; because you are often standing well above the water. Bring the net. Losing a steelhead at the wall because your net is six feet short is a story you only want to tell once.</p>
+<p>Timing is about water, not the calendar. A good rain that raises the creek and stains it slightly is the starting gun: fish stage near shore in the lake and rush upstream on the rise, then settle into the holes as it clears. Dead-low, gin-clear water in a hard freeze is the toughest fishing of the winter; a mild afternoon after two days of rain is the best. Dress like you mean it &mdash; you will be standing in near-freezing water or on a windy pier for hours, and the angler who leaves at 10 a.m. with numb hands misses the fish that move at noon. Neoprene waders are the cold-water answer, and the <a href="waders.html">waders guide</a> has the picks; the cold-water pair there is the <a href="https://www.amazon.com/dp/B07Q7YBMQR?tag=hoosierdiamon-20" target="_blank" rel="noopener sponsored">HISEA neoprene chest waders on Amazon</a>. A medium spinning setup from the <a href="best-rod.html">best-rod</a> and <a href="best-reel.html">best-reel</a> pages handles the creek work fine &mdash; you do not need a specialty rod to start, just a smooth drag, because a steelhead's first run will test it.</p>
+<p>Paperwork first, though, because this fishery has a rule the bass lakes don't: to fish for trout or salmon in Indiana you need the trout/salmon stamp on top of your fishing license. On the DNR's current fee page the stamp is $11, the resident annual license is $23, and a one-day resident license that includes trout/salmon privileges is $10 &mdash; a cheap way to try Trail Creek for a Saturday before committing to the season. In Lake Michigan and its tributaries, trout and salmon run under their own limits too, separate from the inland trout rules, so read the Lake Michigan section of the current DNR Fishing Regulation Guide before you keep a fish, and check the <a href="species.html">species page</a> for how the site lays the limits out. Licenses and stamps run April 1 through March 31, which means a stamp bought for the winter run covers you through the best of it in February and March.</p>
+<p>That is the honest pitch: Indiana's steelhead run asks for cold hands, a drive to the northwest corner or South Bend, and a little patience between fish &mdash; and in return it gives you the strongest fish in the state, in moving water, in the months when most anglers are watching fishing shows instead of fishing. Start on Trail Creek at one of the public sites, drift a spawn bag through the deep run below the bridge, and keep your drag loose. Our <a href="winter-fishing-indiana-2026-27.html">winter fishing hub</a> and <a href="article-winter-fishing-indiana.html">winter guide</a> cover the rest of the cold-weather options &mdash; first ice, Ohio River sauger, and the pier bite &mdash; for the days the creeks don't cooperate.</p>"""),
     dict(slug="article-winter-fishing-indiana.html",
          title="Winter fishing in Indiana: where to go when the water gets cold",
          date="December 1, 2026",
@@ -2524,6 +2537,10 @@ PAGES = [
      "title": "Fishing Articles: Indiana Lakes, Gear & Seasonal Tips | Hoosier Fishing Directory",
      "blurb": "One article a week on Indiana fishing &mdash; gear, spots, seasonal fishing, trip planning, and how-tos.",
      "keys": "articles blog news"},
+    {"id": "article-steelhead", "url": "article-steelhead-indiana.html", "label": "None",
+     "title": "Steelhead in Indiana: Trail Creek, St. Joseph & Winter Runs | Hoosier Fishing Directory",
+     "blurb": "While the reservoirs ice over, chrome steelhead push up Trail Creek and the St. Joseph River. Public access, spawn bags, and the $11 trout/salmon stamp.",
+     "keys": "steelhead indiana trail creek michigan city st joseph river winter run skamania spawn bag trout salmon stamp lake michigan"},
     {"id": "article-winter", "url": "article-winter-fishing-indiana.html", "label": "None",
      "title": "Winter Fishing in Indiana: Where to Go When the Water Gets Cold | Hoosier Fishing Directory",
      "blurb": "The boats come out, the crowds go home, and the fish keep eating. Where Indiana fishing stays good all winter.",
@@ -3261,7 +3278,7 @@ def main():
             page(a["slug"],
                  a["title"] + " | Hoosier Fishing Directory",
                  a["blurb"], article_body(a),
-                 og_image={"article-walleye-indiana.html": "walleye.jpg", "article-smallmouth-bass-indiana.html": "smallmouth-bass.jpg", "article-largemouth-bass-indiana.html": "largemouth-bass.jpg", "article-crappie-indiana.html": "crappie.jpg", "article-catfish-indiana.html": "catfish.jpg", "article-ice-fishing-indiana.html": "ice-fishing.jpg"}.get(a["slug"], "monroe-lake-hero.jpg"))
+                 og_image={"article-walleye-indiana.html": "walleye.jpg", "article-smallmouth-bass-indiana.html": "smallmouth-bass.jpg", "article-largemouth-bass-indiana.html": "largemouth-bass.jpg", "article-crappie-indiana.html": "crappie.jpg", "article-catfish-indiana.html": "catfish.jpg", "article-ice-fishing-indiana.html": "ice-fishing.jpg", "article-steelhead-indiana.html": "lake-michigan-pier-hero.jpg"}.get(a["slug"], "monroe-lake-hero.jpg"))
 
     for g in ["monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
               "wawasee-lake.html", "maxinkuckee-lake.html", "geist-reservoir.html",
