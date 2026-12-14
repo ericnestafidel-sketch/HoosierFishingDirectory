@@ -190,6 +190,7 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
             tag = f'<img class="spotimg" src="{img}" width="{w}" height="{h}" alt="{alt}" /><p class="photocredit">Photo: {credit}</p>\n        '
             body = re.sub(r'(<p class="lede">.*?</p>)', r'\1\n        ' + tag, body, count=1, flags=re.S)
     schema = json_ld(filename, title, description, faq, og_image)
+    page_url = DOMAIN + ("/" if filename == "index.html" else "/" + filename)
     html = f"""<!doctype html>
 <html lang="en">
   <head>
@@ -199,11 +200,11 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
     <link rel="icon" href="monroe-lake-hero.jpg" />
     <title>{title}</title>
     <meta name="description" content="{description}" />
-    <link rel="canonical" href="{DOMAIN}/{filename}" />
+    <link rel="canonical" href="{page_url}" />
     <meta property="og:title" content="{title}" />
     <meta property="og:description" content="{description}" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="{DOMAIN}/{filename}" />
+    <meta property="og:url" content="{page_url}" />
     <meta property="og:image" content="{DOMAIN}/{og_image}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{title}" />
