@@ -152,6 +152,13 @@ def json_ld(filename, title, description, faq=None, og_image='monroe-lake-hero.j
                  "url": f"{DOMAIN}/{filename}",
                  "isPartOf": {"@type": "WebSite", "name": SITE, "url": DOMAIN + "/"}}
     out = ['<script type="application/ld+json">' + json.dumps(page_data) + '</script>']
+    if filename != "index.html":
+        crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+                 "itemListElement": [
+                     {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+                     {"@type": "ListItem", "position": 2, "name": title.split(" | Hoosier")[0],
+                      "item": f"{DOMAIN}/{filename}"}]}
+        out.append('<script type="application/ld+json">' + json.dumps(crumb) + '</script>')
     if filename.startswith("article-") or filename in ARTICLE_PAGES:
         art = {"@context": "https://schema.org", "@type": "Article",
                "headline": title.split(" | Hoosier")[0], "description": description,
