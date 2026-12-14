@@ -94,3 +94,12 @@ originals were full-resolution Commons uploads.
 ## Targets with no real photo found
 - None — all 12 targets (hero + 11) found on Wikimedia Commons. No substitutions made.
   - Note: the first Brookville candidate (Brookville-indiana-from-above.jpg, aerial of the town of Brookville) was NOT used — it shows the town, not clearly the lake. Replaced with the Brookville Lake Dam photo above.
+
+## Added Dec 13, 2026 (bottleneck photo-gap fix, eye-checked, max 1200px q78)
+- **tackle-box-hero.jpg** (1200x799, 218KB) — Open tackle box on dock. 350z33, CC BY-SA 3.0. Commons: File:TackleBoxFortDeSoto.JPG
+- **fishing-line-hero.jpg** (1200x960, 161KB) — Braided line spools. George Chernilevsky, CC BY 4.0. Commons: File:Fishing lines 2025 G1.jpg
+- **best-lakes-hero.jpg** (1200x799, 197KB) — Salamonie Lake aerial, Indiana. formulanone, CC BY-SA 2.0. Commons: File:Salamonie Lake and Dam Aerial - Indiana (45574993455).jpg
+- **fall-fishing-hero.jpg** (1200x799, 179KB) — Fall fishing Madison River sunrise. Jacob W. Frank, public domain. Commons: File:Fall fishing on the Madison River at sunrise (3).jpg
+- **winter-fishing-hero.jpg** (1200x815, 84KB) — Winter steelhead, Skagit River. Doug Wilson, public domain. Commons: NARA 552326
+- **spring-crappie-hero.jpg** (1200x900, 246KB) — Black crappie held in boat. USFWS Mountain-Prairie, public domain. Commons: File:Black crappie (5125238967).jpg
+- **maumee-river-hero.jpg** (1200x780, 163KB) — Three Rivers, Fort Wayne, Indiana. Momoneymoproblemz, CC BY-SA 3.0. Commons: File:Three Rivers, Fort Wayne, Indiana.JPG

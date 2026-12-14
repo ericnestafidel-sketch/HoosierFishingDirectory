@@ -7,6 +7,7 @@ sticky navy header, light theme) and assembles fishing pages. Run: python3 build
 import datetime
 import json
 import os
+import re
 import subprocess
 
 HDD = "/home/hatch/workspace/hoosier-diamond-directory"
@@ -164,9 +165,27 @@ def json_ld(filename, title, description, faq=None, og_image='monroe-lake-hero.j
     return "\n    ".join(out)
 
 
+# Dec 13, 2026 bottleneck fix: real Commons heroes for imageless money/seasonal
+# pages (eye-checked files, max 1200px q78). og:image + on-page photo + credit.
+HERO_PHOTOS = {
+ "best-tackle-box.html": ("tackle-box-hero.jpg", 1200, 799, "An open tackle box full of lures, hooks and bobbers on a wooden dock, rod alongside", "Open tackle box on a dock &mdash; 350z33, CC BY-SA 3.0, via Wikimedia Commons."),
+ "best-fishing-line.html": ("fishing-line-hero.jpg", 1200, 960, "Two spools of multicolour braided fishing line stacked", "Spools of braided fishing line &mdash; George Chernilevsky, CC BY 4.0, via Wikimedia Commons."),
+ "best-fishing-lakes-indiana.html": ("best-lakes-hero.jpg", 1200, 799, "Aerial view of Salamonie Lake and dam winding through Indiana farmland", "Salamonie Lake aerial, Indiana &mdash; formulanone, CC BY-SA 2.0, via Wikimedia Commons."),
+ "article-fall-fishing-indiana.html": ("fall-fishing-hero.jpg", 1200, 799, "Two anglers wading and casting in misty golden fall light on a river", "Fall fishing at sunrise &mdash; Jacob W. Frank, public domain, via Wikimedia Commons."),
+ "article-winter-fishing-indiana.html": ("winter-fishing-hero.jpg", 1200, 815, "Anglers in rain gear winter steelhead fishing from a drift boat, rod bent", "Winter steelhead fishing &mdash; Doug Wilson, public domain, via Wikimedia Commons."),
+ "article-spring-crappie-indiana.html": ("spring-crappie-hero.jpg", 1200, 900, "An angler in a boat holding up a large black crappie", "Black crappie &mdash; U.S. Fish and Wildlife Service Mountain-Prairie, public domain, via Wikimedia Commons."),
+ "maumee-river.html": ("maumee-river-hero.jpg", 1200, 780, "The Maumee River at Fort Wayne, Indiana, tree-lined banks under a clear sky", "Three Rivers, Fort Wayne &mdash; Momoneymoproblemz, CC BY-SA 3.0, via Wikimedia Commons."),
+}
+
 def page(filename, title, description, body, extra_head="", faq=None, og_image="monroe-lake-hero.jpg"):
     title = TITLE_OVERRIDES.get(filename, title)
     description = META_OVERRIDES.get(filename, description)
+    if filename in HERO_PHOTOS:
+        img, w, h, alt, credit = HERO_PHOTOS[filename]
+        og_image = img
+        if f'src="{img}"' not in body:
+            tag = f'<img class="spotimg" src="{img}" width="{w}" height="{h}" alt="{alt}" /><p class="photocredit">Photo: {credit}</p>\n        '
+            body = re.sub(r'(<p class="lede">.*?</p>)', r'\1\n        ' + tag, body, count=1, flags=re.S)
     schema = json_ld(filename, title, description, faq, og_image)
     html = f"""<!doctype html>
 <html lang="en">
