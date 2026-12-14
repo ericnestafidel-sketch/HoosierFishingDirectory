@@ -115,7 +115,30 @@ FOOTER = f"""<footer class="site">
       </div>
     </footer>"""
 
-def json_ld(filename, title, description, faq=None):
+# SEO Dec 13 night (Eric): trimmed titles/metas, money/seasonal first.
+TITLE_OVERRIDES = {'about.html': 'About Hoosier Fishing Directory | Indiana Fishing', 'article-catfish-indiana.html': 'Catfish in Indiana: Where, When & How to Catch Them', 'article-crappie-indiana.html': 'Crappie in Indiana: Where, When & How to Catch Them', 'article-fall-fishing-indiana.html': 'Fall Fishing in Indiana: Walleye, Muskie & Bass', 'article-ice-fishing-indiana.html': 'Ice Fishing in Indiana: Lakes, First Ice & Safety', 'article-largemouth-bass-indiana.html': 'Largemouth Bass in Indiana: Where, When & How', 'article-smallmouth-bass-indiana.html': 'Smallmouth Bass in Indiana: Where, When & How', 'article-walleye-indiana.html': 'Walleye in Indiana: Where, When & How to Catch Them', 'article-winter-fishing-indiana.html': 'Winter Fishing in Indiana: Where to Go When Cold', 'articles.html': 'Fishing Articles: Indiana Lakes, Gear & Seasons', 'best-fishing-lakes-indiana.html': 'Best Fishing Lakes in Indiana, Ranked: 12 Lakes', 'best-reel.html': 'Best Fishing Reel for Beginners in Indiana', 'best-rod.html': 'Best Fishing Rod for Beginners in Indiana', 'brookville-lake.html': 'Brookville Lake Fishing Guide: Walleye & Muskie', 'canoe-kayak-rentals.html': 'Canoe & Kayak Rentals in Indiana: River Liveries', 'eagle-creek-reservoir.html': 'Eagle Creek Reservoir Fishing Guide | Indianapolis', 'find-a-spot.html': 'Find Your Fishing Spot in Indiana by Fish & Region', 'first-trip.html': 'Your First Fishing Trip in Indiana: License & Gear', 'fishing-report-indiana.html': "Indiana Fishing Report: What's Biting This Week", 'fishing-tournaments-indiana.html': 'Indiana Fishing Tournaments: 2027 Calendar', 'free-fishing-days-indiana.html': 'Indiana Free Fishing Days: Fish Without a License', 'gear.html': 'Indiana Fishing Gear Guides: Rods, Reels & Waders', 'geist-reservoir.html': 'Geist Reservoir Fishing Guide: Bass & Crappie', 'lake-michigan-pier-fishing-indiana.html': 'Lake Michigan Pier Fishing in Indiana: Steelhead', 'lakes.html': 'Indiana Fishing Lakes: 12 Verified Lakes & Ramps', 'maumee-river.html': 'Maumee River Fishing Guide: Walleye Run & Hosey Dam', 'maxinkuckee-lake.html': 'Lake Maxinkuckee Fishing Guide: Walleye & Bass', 'monroe-lake.html': 'Monroe Lake Fishing Guide: Ramps & Shore Access', 'monroe-vs-patoka-lake.html': 'Monroe Lake vs Patoka Lake: Which to Fish?', 'patoka-lake.html': 'Patoka Lake Fishing Guide: Ramps & Bass Rule', 'rivers.html': 'Indiana Rivers & Creeks for Fishing: Wabash & More', 'seasonal-species-calendar.html': 'Indiana Fishing Seasons: What Bites Each Month', 'species.html': 'Indiana Fish Species: Bass, Crappie & Walleye', 'st-joseph-river.html': 'St. Joseph River Fishing Guide: Steelhead & Salmon', 'tackle.html': 'Fishing Tackle Starter Kit for Indiana', 'tippecanoe-river.html': 'Tippecanoe River Fishing Guide: Smallmouth & Walleye', 'trout-stocking-indiana.html': 'Indiana Trout Stocking: Where the DNR Stocks Trout', 'wabash-river.html': 'Wabash River Fishing Guide: Flatheads & Walleye', 'wawasee-lake.html': 'Lake Wawasee Fishing Guide: Bass, Pike & Panfish', 'white-river.html': 'White River Fishing Guide: Smallmouth & Catfish', 'winter-fishing-indiana-2026-27.html': 'Indiana Winter Fishing 2026-27: Steelhead & Ice'}
+META_OVERRIDES = {'article-catfish-indiana.html': 'Catfish in Indiana: trophy flatheads on the Wabash, channel cats in reservoirs, best baits, seasons, and size and bag limits.', 'article-christmas-gifts-anglers.html': 'Christmas gifts for Indiana anglers: rods, tackle, waders and stocking stuffers, with prices checked and honest picks at every budget.', 'article-crappie-indiana.html': 'Crappie in Indiana: Monroe and Patoka brush piles, spring spawn timing, jigs and minnows, and the 25-fish daily limit explained.', 'article-ice-fishing-indiana.html': 'Ice fishing in Indiana: first-ice watch checked Dec 12, 2026, northern lakes to watch, DNR safety rules, and a pre-season gear checklist.', 'article-smallmouth-bass-indiana.html': 'Smallmouth bass in Indiana: Tippecanoe and White River riffles, best lures, peak seasons, and river slot limits explained.', 'article-walleye-indiana.html': 'Walleye in Indiana: Brookville and Maumee runs, stocked reservoirs, trolling and jigging tactics, seasons, and size limits.', 'article-winter-fishing-indiana.html': 'Winter fishing in Indiana: steelhead tributaries, Lake Michigan piers, sauger below Ohio River dams, and first ice on northern lakes.', 'best-fishing-lakes-indiana.html': 'The 12 Indiana fishing lakes this directory has verified, ranked by size, species, access and shore fishing, with a comparison table.', 'canoe-kayak-rentals.html': 'Float a river or paddle a lake without owning a boat: twelve verified Indiana canoe and kayak rentals, with shuttle service where it exists.', 'eagle-creek-reservoir.html': "Indianapolis's quiet crappie lake: 1,350 acres in Eagle Creek Park, 10-horsepower limit, fishing pier, white crappie, catfish and bass.", 'fishing-report-indiana.html': "Indiana's weekly fishing report: what the DNR reports on each water, plus USGS river flows. Checked December 13, 2026.", 'fishing-tournaments-indiana.html': "Indiana's 2027 bass tournament calendar: MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation and Fishers of Men, with launches and stays.", 'free-fishing-days-indiana.html': 'Four days a year Indiana residents fish public water without a license. 2026 dates are past; 2027 dates update here when DNR posts them.', 'lake-michigan-pier-fishing-indiana.html': "December pier fishing on Indiana's Lake Michigan shore: whitefish, lake trout and chrome steelhead at Michigan City and Portage. Checked Dec 12, 2026.", 'lakes.html': 'Twelve verified Indiana fishing lakes: Monroe, Patoka, Brookville, Geist, Eagle Creek, Wawasee and more, with ramps, species and shore access.', 'maumee-river.html': "Indiana's best spring walleye run: the Maumee from Fort Wayne to the Ohio line, Hosey Dam, sauger, smallmouth and white bass.", 'maxinkuckee-lake.html': "Indiana's second-largest natural lake: 1,910 acres near Culver, growing walleye fishery, bass, and one free public ramp.", 'monroe-lake.html': "Indiana's largest inland lake: 10,750 acres of crappie, bass, catfish and walleye near Bloomington, 9 ramps and Paynetown causeway bank fishing.", 'monroe-vs-patoka-lake.html': "Indiana's two biggest reservoirs head to head: Monroe (10,750 acres) vs Patoka (8,800): ramps, fees, species, shore access and verdicts.", 'patoka-lake.html': "Indiana's second-largest reservoir: 8,800 acres near French Lick, bass, crappie, catfish, stocked walleye and a 15-inch largemouth minimum.", 'st-joseph-river.html': "Indiana's Lake Michigan steelhead river: salmon and steelhead through South Bend and Mishawaka, plus top smallmouth fishing the rest of the year.", 'tippecanoe-river.html': "Indiana's premier smallmouth river: 182 miles from Winamac to Lafayette, Oakdale Dam tailwater walleye and a September-October peak.", 'trout-stocking-indiana.html': 'The DNR stocks about 52,000 trout a year in 37 waters across 22 Indiana counties. Where they go, when, and how to catch them.', 'wawasee-lake.html': "Indiana's largest natural lake: 3,410 acres near Syracuse, largemouth, northern pike, bluegill, perch, one free ramp and weed-flat fishing.", 'white-river.html': "Indiana's central river: 362 miles of smallmouth water through Indianapolis, Williams Dam stretch and trophy flatheads on summer nights.", 'winter-fishing-indiana-2026-27.html': 'Indiana winter fishing 2026-27: steelhead in Lake Michigan tributaries, first ice, Ohio River sauger, Dec 31 trout deadline. Checked Dec 10, 2026.'}
+ARTICLE_PAGES = {
+'monroe-lake.html',
+'patoka-lake.html',
+'monroe-vs-patoka-lake.html',
+'brookville-lake.html',
+'wawasee-lake.html',
+'wabash-river.html',
+'tippecanoe-river.html',
+'maxinkuckee-lake.html',
+'geist-reservoir.html',
+'eagle-creek-reservoir.html',
+'white-river.html',
+'st-joseph-river.html',
+'maumee-river.html',
+'lake-michigan-pier-fishing-indiana.html',
+'winter-fishing-indiana-2026-27.html',
+'fishing-report-indiana.html',
+'best-fishing-lakes-indiana.html'
+}
+
+def json_ld(filename, title, description, faq=None, og_image='monroe-lake-hero.jpg'):
     """Structured data (Dec 2, 2026): WebPage on every page; FAQPage when the
     page carries an FAQ block. Built with json.dumps so quotes stay valid."""
     page_data = {"@context": "https://schema.org", "@type": "WebPage",
@@ -123,6 +146,15 @@ def json_ld(filename, title, description, faq=None):
                  "url": f"{DOMAIN}/{filename}",
                  "isPartOf": {"@type": "WebSite", "name": SITE, "url": DOMAIN + "/"}}
     out = ['<script type="application/ld+json">' + json.dumps(page_data) + '</script>']
+    if filename.startswith("article-") or filename in ARTICLE_PAGES:
+        art = {"@context": "https://schema.org", "@type": "Article",
+               "headline": title.split(" | Hoosier")[0], "description": description,
+               "image": f"{DOMAIN}/{og_image}", "url": f"{DOMAIN}/{filename}",
+               "mainEntityOfPage": f"{DOMAIN}/{filename}",
+               "dateModified": "2026-12-13",
+               "author": {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"},
+               "publisher": {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"}}
+        out.append('<script type="application/ld+json">' + json.dumps(art) + '</script>')
     if faq:
         faq_data = {"@context": "https://schema.org", "@type": "FAQPage",
                     "mainEntity": [{"@type": "Question", "name": q,
@@ -133,7 +165,9 @@ def json_ld(filename, title, description, faq=None):
 
 
 def page(filename, title, description, body, extra_head="", faq=None, og_image="monroe-lake-hero.jpg"):
-    schema = json_ld(filename, title, description, faq)
+    title = TITLE_OVERRIDES.get(filename, title)
+    description = META_OVERRIDES.get(filename, description)
+    schema = json_ld(filename, title, description, faq, og_image)
     html = f"""<!doctype html>
 <html lang="en">
   <head>
@@ -2369,7 +2403,7 @@ def seasonal_calendar_body():
 </table>
 <h2>The rules that don't change with the season</h2>
 <p>Black bass: 5 a day combined, 14-inch minimum on lakes, 12&ndash;15 inch slot protected on rivers (Patoka: 15-inch minimum). Crappie: 25 a day, no size limit statewide, 9-inch minimum at Hardy and Dogwood lakes only. Walleye: 6 a day combined walleye/sauger/saugeye, 14-inch minimum south of SR 26, 16-inch north. Muskie: 1 a day, 36-inch minimum. Trout &amp; salmon aggregate: 5 a day, 14-inch minimum, trout/salmon stamp required. Possession limit statewide is twice the daily bag. A fishing license is required at 18+ &mdash; resident annual $23, nonresident $60, 1-day $10/$15 &mdash; see <a href="first-trip.html">your first trip</a> for the full list.</p>
-<p class="golinks">Plan the trip: <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="rivers.html">Indiana rivers &amp; creeks</a> &middot; <a href="species.html">Fish species &amp; limits</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="articles.html">Articles</a></p>"""
+<p class="golinks">Season guides: <a href="article-fall-fishing-indiana.html">Fall fishing</a> &middot; <a href="article-spring-crappie-indiana.html">Spring crappie</a> &middot; <a href="article-largemouth-bass-indiana.html">Largemouth bass</a> &middot; <a href="lake-michigan-pier-fishing-indiana.html">Lake Michigan pier fishing</a> &middot; <a href="maumee-river.html">Maumee River</a> &middot; <a href="lakes.html">Indiana fishing lakes</a> &middot; <a href="species.html">Fish species &amp; limits</a></p>"""
     return prose_page("When to fish", "Indiana fishing seasons: what bites, month by month",
                       "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
                       prose)
@@ -2624,6 +2658,7 @@ READ_NEXT = {
     ],
     "brookville-lake.html": [
         ("article-walleye-indiana.html", "Walleye fishing in Indiana"),
+        ("maumee-river.html", "Maumee River walleye run"),
         ("monroe-lake.html", "Monroe Lake guide"),
         ("fishing-report-indiana.html", "Indiana fishing report"),
     ],
@@ -2654,6 +2689,7 @@ READ_NEXT = {
     ],
     "tippecanoe-river.html": [
         ("wabash-river.html", "Wabash River guide"),
+        ("maumee-river.html", "Maumee River guide"),
         ("canoe-kayak-rentals.html", "Canoe and kayak rentals"),
         ("fishing-report-indiana.html", "Indiana fishing report"),
     ],
@@ -2672,6 +2708,7 @@ READ_NEXT = {
         ("st-joseph-river.html", "St. Joseph River guide"),
         ("species.html", "Fish species & limits"),
         ("fishing-report-indiana.html", "Indiana fishing report"),
+        ("lake-michigan-pier-fishing-indiana.html", "Lake Michigan pier fishing"),
     ],
     "maumee-river.html": [
         ("st-joseph-river.html", "St. Joseph River guide"),
