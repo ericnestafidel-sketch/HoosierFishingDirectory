@@ -164,7 +164,7 @@ def json_ld(filename, title, description, faq=None, og_image='monroe-lake-hero.j
                "headline": title.split(" | Hoosier")[0], "description": description,
                "image": f"{DOMAIN}/{og_image}", "url": f"{DOMAIN}/{filename}",
                "mainEntityOfPage": f"{DOMAIN}/{filename}",
-               "dateModified": "2026-12-13",
+               "dateModified": TODAY,
                "author": {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"},
                "publisher": {"@type": "Organization", "name": SITE, "url": DOMAIN + "/"}}
         out.append('<script type="application/ld+json">' + json.dumps(art) + '</script>')
