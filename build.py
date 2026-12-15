@@ -1225,10 +1225,12 @@ def reel_body():
     # baked into the build so a rebuild keeps it, with og:image to match.
     section = section.replace('        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.',
         '        <img class="spotimg" src="fishing-reel-closeup.jpg" alt="A spinning reel on a fishing rod over the water" /><p class="photocredit">Photo: Spinning rod and reel &mdash; Moheen Reeyad, CC BY-SA 4.0, via Wikimedia Commons.</p>\n        <p style="font-size:.9rem; margin-bottom:12px;">Prices as seen on the dates noted on each card.', 1)
-    section += """
+    piscifun = """
         <h2>Step up direct: Piscifun Carbon X</h2>
         <p>When you outgrow a starter reel, the Piscifun Carbon X is the direct-from-the-maker step up: a carbon-fiber-body spinning reel in sizes 500&ndash;4000, from $56.99 on Piscifun's own store (checked December 14, 2026; Piscifun runs frequent sales, so check the live price). The 2000 size is the all-round Indiana bass and panfish pick. <a href="https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3172017" target="_blank" rel="noopener sponsored">Shop Piscifun reels direct &rarr;</a> That is a tracked affiliate link through Awin (approved December 14, 2026): a purchase through it earns the site a small commission at no extra cost to you.</p>
 """
+    # Nightly education Dec 14: affiliate block before Read next, not after it.
+    section = section.replace('        <h2>Read next</h2>', piscifun + '        <h2>Read next</h2>', 1)
     return section
 
 def tackle_body():
