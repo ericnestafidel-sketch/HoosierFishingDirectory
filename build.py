@@ -192,6 +192,14 @@ HERO_PHOTOS = {
 def page(filename, title, description, body, extra_head="", faq=None, og_image="monroe-lake-hero.jpg"):
     title = TITLE_OVERRIDES.get(filename, title)
     description = META_OVERRIDES.get(filename, description)
+    # Dec 16 bounce fix: visible next-step strip right under lede
+    if filename != "index.html" and 'class="lede"' in body:
+        strip = ('<p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0">'
+                 '<strong>Keep exploring:</strong> <a href="fishing-report-indiana.html">This week\'s fishing report</a> &middot; '
+                 '<a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; '
+                 '<a href="lakes.html">Indiana lake guides</a> &middot; '
+                 '<a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a></p>\n        ')
+        body = re.sub(r'(<p class="lede">.*?</p>)', r'\1\n        ' + strip, body, count=1, flags=re.S)
     if filename in HERO_PHOTOS:
         img, w, h, alt, credit = HERO_PHOTOS[filename]
         og_image = img
