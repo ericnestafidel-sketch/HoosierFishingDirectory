@@ -98,7 +98,7 @@ Service, public domain). Lakes without a verified Commons photo have no photo.
   revisit once the Sovrn account is approved.
 - Tackle Direct (Rakuten), Garmin: Garmin APPLIED Dec 1 via Awin (2%,
   30-day, pending); re-checked Dec 10: still Pending Approval, terms confirmed 2%, 30-day cookie, 45-day auto-validation, Marine
-  SKUs excluded. Boat Trader (Awin, "Boats Group" 124170) PENDING, 30-day cookie; Campspot (Awin) PENDING, 2.82% conversion, 90.08% approval rate — both re-checked Dec 10. Awin Dec 1–10: 3 clicks (all SAILO), 0 sales, $0.
+  SKUs excluded. Boat Trader (Awin, "Boats Group" 124170) PENDING, 30-day cookie; Campspot (Awin 22326) JOINED Dec 18, 2026 — 3% per booking, 30-day cookie, verified in Awin Dec 20; link placed on canoe-kayak-rentals.html Dec 20. Awin Dec 1–10: 3 clicks (all SAILO), 0 sales, $0.
   Applied Dec 9 (Supervisor-vetted, terms verified in-network before applying): Piscifun 89509, 10%+ commission, 30-day cookie, AOV $75 — APPROVED Dec 14, 2026 (Awin welcome email), tracked link live on best-reel.html same day; KastKing 47583, 5% all products, 30-day cookie, AOV $100+; Columbia Sportswear CJ 2844548, 8% sale — all three still PENDING, re-checked Dec 10. Dakota Lithium 79634, 7%, AOV $1,000, 30-day cookie — HOLD, its Awin link status shows "Offline". Rapala is NOT in CJ (searched Dec 9 — aggregator listings claiming CJ 4491880 are wrong for this account).
   Rakuten Advertising account EXISTS
   (Hoosier Fishing Directory, SID 4786481, site Active, created Dec 2) —
