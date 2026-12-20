@@ -374,6 +374,7 @@ def stay_block(lake, town, stays):
 <p>Stay close to the water and fish the first light. Where a hotel is listed on Expedia, the button below is a tracked affiliate link through the Expedia Creator Program &mdash; a booking through it earns the site a small commission at no extra cost to you. Where a hotel is not on Expedia, the button links straight to the hotel&rsquo;s own booking page. Vrbo links, where shown, are tracked affiliate links through the same program. The RVShare link below is a tracked affiliate link through CJ &mdash; a completed RV rental through it earns the site a small commission at no extra cost to you.</p>
 {cards}
 <p class="meta">Renting an RV for the trip? <a href="https://www.kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F" target="_blank" rel="noopener sponsored">Browse RV rentals on RVShare &rarr;</a> &mdash; pick one up near the lake and stay at a campground or RV park nearby.</p>
+<p class="meta">Bringing your own rig or tent? <a href="https://www.awin1.com/cread.php?awinmid=22326&awinaffid=3172017" target="_blank" rel="noopener sponsored">Book RV parks and campgrounds on Campspot &rarr;</a> &mdash; search near {lake} and check site details before you reserve. Tracked affiliate link through Awin; a completed booking earns the site a small commission at no extra cost to you.</p>
 {town_line}"""
 
 # --- stays: filled from verified research (Expedia Creator tracked links
