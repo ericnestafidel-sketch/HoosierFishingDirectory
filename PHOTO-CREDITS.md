@@ -103,3 +103,6 @@ originals were full-resolution Commons uploads.
 - **winter-fishing-hero.jpg** (1200x815, 84KB) — Winter steelhead, Skagit River. Doug Wilson, public domain. Commons: NARA 552326
 - **spring-crappie-hero.jpg** (1200x900, 246KB) — Black crappie held in boat. USFWS Mountain-Prairie, public domain. Commons: File:Black crappie (5125238967).jpg
 - **maumee-river-hero.jpg** (1200x780, 163KB) — Three Rivers, Fort Wayne, Indiana. Momoneymoproblemz, CC BY-SA 3.0. Commons: File:Three Rivers, Fort Wayne, Indiana.JPG
+- **sauger.jpg** (1200x900, 187 KB) — Sauger held in both hands over a net, dark saddles across the back, spotted spiny dorsal, no white tail tip — article photo for the sauger winter Ohio River article, Dec 21, 2026. Visually verified Dec 21, 2026.
+  - Photographer: USDA NRCS — License: Public domain
+  - Commons: https://commons.wikimedia.org/wiki/File:Sauger_caught_during_a_demonstration_of_fish_sampling_techniques_on_the_Yellowstone_River_near_Forsyth_2012.jpg
