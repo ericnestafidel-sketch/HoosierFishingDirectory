@@ -73,7 +73,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "disclosure.html", "articles.html", "article-winter-fishing-indiana.html",
          "article-best-bass-lures-indiana.html", "article-spring-crappie-indiana.html",
          "article-ice-fishing-indiana.html",
-         "article-fall-fishing-indiana.html", "article-christmas-gifts-anglers.html",
+         "article-fall-fishing-indiana.html",
          "article-largemouth-bass-indiana.html",
          "article-crappie-indiana.html",
          "article-catfish-indiana.html",
@@ -119,7 +119,7 @@ FOOTER = f"""<footer class="site">
 
 # SEO Dec 13 night (Eric): trimmed titles/metas, money/seasonal first.
 TITLE_OVERRIDES = {'article-sauger-indiana.html': 'Sauger Fishing in Indiana: Ohio River Winter Dams', 'about.html': 'About Hoosier Fishing Directory | Indiana Fishing', 'article-catfish-indiana.html': 'Catfish in Indiana: Where, When & How to Catch Them', 'article-crappie-indiana.html': 'Crappie in Indiana: Where, When & How to Catch Them', 'article-fall-fishing-indiana.html': 'Fall Fishing in Indiana: Walleye, Muskie & Bass', 'article-ice-fishing-indiana.html': 'Ice Fishing in Indiana: Lakes, First Ice & Safety', 'article-largemouth-bass-indiana.html': 'Largemouth Bass in Indiana: Where, When & How', 'article-smallmouth-bass-indiana.html': 'Smallmouth Bass in Indiana: Where, When & How', 'article-walleye-indiana.html': 'Walleye in Indiana: Where, When & How to Catch Them', 'article-winter-fishing-indiana.html': 'Winter Fishing in Indiana: Where to Go When Cold', 'articles.html': 'Fishing Articles: Indiana Lakes, Gear & Seasons', 'best-fishing-lakes-indiana.html': 'Best Fishing Lakes in Indiana, Ranked: 12 Lakes', 'best-reel.html': 'Best Fishing Reel for Beginners in Indiana', 'best-rod.html': 'Best Fishing Rod for Beginners in Indiana', 'brookville-lake.html': 'Brookville Lake Fishing Guide: Walleye & Muskie', 'canoe-kayak-rentals.html': 'Canoe & Kayak Rentals in Indiana: River Liveries', 'eagle-creek-reservoir.html': 'Eagle Creek Reservoir Fishing Guide | Indianapolis', 'find-a-spot.html': 'Find Your Fishing Spot in Indiana by Fish & Region', 'first-trip.html': 'Your First Fishing Trip in Indiana: License & Gear', 'fishing-report-indiana.html': "Indiana Fishing Report: What's Biting This Week", 'fishing-tournaments-indiana.html': 'Indiana Fishing Tournaments: 2027 Calendar', 'free-fishing-days-indiana.html': 'Indiana Free Fishing Days: Fish Without a License', 'gear.html': 'Indiana Fishing Gear Guides: Rods, Reels & Waders', 'geist-reservoir.html': 'Geist Reservoir Fishing Guide: Bass & Crappie', 'lake-michigan-pier-fishing-indiana.html': 'Lake Michigan Pier Fishing in Indiana: Steelhead', 'lakes.html': 'Indiana Fishing Lakes: 12 Verified Lakes & Ramps', 'maumee-river.html': 'Maumee River Fishing Guide: Walleye Run & Hosey Dam', 'maxinkuckee-lake.html': 'Lake Maxinkuckee Fishing Guide: Walleye & Bass', 'monroe-lake.html': 'Monroe Lake Fishing Guide: Ramps & Shore Access', 'monroe-vs-patoka-lake.html': 'Monroe Lake vs Patoka Lake: Which to Fish?', 'patoka-lake.html': 'Patoka Lake Fishing Guide: Ramps & Bass Rule', 'rivers.html': 'Indiana Rivers & Creeks for Fishing: Wabash & More', 'seasonal-species-calendar.html': 'Indiana Fishing Seasons: What Bites Each Month', 'species.html': 'Indiana Fish Species: Bass, Crappie & Walleye', 'st-joseph-river.html': 'St. Joseph River Fishing Guide: Steelhead & Salmon', 'tackle.html': 'Fishing Tackle Starter Kit for Indiana', 'tippecanoe-river.html': 'Tippecanoe River Fishing Guide: Smallmouth & Walleye', 'trout-stocking-indiana.html': 'Indiana Trout Stocking: Where the DNR Stocks Trout', 'wabash-river.html': 'Wabash River Fishing Guide: Flatheads & Walleye', 'wawasee-lake.html': 'Lake Wawasee Fishing Guide: Bass, Pike & Panfish', 'white-river.html': 'White River Fishing Guide: Smallmouth & Catfish', 'winter-fishing-indiana-2026-27.html': 'Indiana Winter Fishing 2026-27: Steelhead & Ice'}
-META_OVERRIDES = {'article-sauger-indiana.html': 'Sauger fishing in Indiana: winter jigging below the Ohio River dams at Markland, McAlpine, Cannelton, Newburgh and J.T. Myers, access, and the 14-inch limit.', 'article-catfish-indiana.html': 'Catfish in Indiana: trophy flatheads on the Wabash, channel cats in reservoirs, best baits, seasons, and size and bag limits.', 'article-christmas-gifts-anglers.html': 'Christmas gifts for Indiana anglers: rods, tackle, waders and stocking stuffers, with prices checked and honest picks at every budget.', 'article-crappie-indiana.html': 'Crappie in Indiana: Monroe and Patoka brush piles, spring spawn timing, jigs and minnows, and the 25-fish daily limit explained.', 'article-ice-fishing-indiana.html': 'Ice fishing in Indiana: first-ice watch checked Dec 19, 2026, northern lakes to watch, DNR safety rules, and a pre-season gear checklist.', 'article-smallmouth-bass-indiana.html': 'Smallmouth bass in Indiana: Tippecanoe and White River riffles, best lures, peak seasons, and river slot limits explained.', 'article-walleye-indiana.html': 'Walleye in Indiana: Brookville and Maumee runs, stocked reservoirs, trolling and jigging tactics, seasons, and size limits.', 'article-winter-fishing-indiana.html': 'Winter fishing in Indiana: steelhead tributaries, Lake Michigan piers, sauger below Ohio River dams, and first ice on northern lakes.', 'best-fishing-lakes-indiana.html': 'The 12 Indiana fishing lakes this directory has verified, ranked by size, species, access and shore fishing, with a comparison table.', 'canoe-kayak-rentals.html': 'Float a river or paddle a lake without owning a boat: twelve verified Indiana canoe and kayak rentals, with shuttle service where it exists.', 'eagle-creek-reservoir.html': "Indianapolis's quiet crappie lake: 1,350 acres in Eagle Creek Park, 10-horsepower limit, fishing pier, white crappie, catfish and bass.", 'fishing-report-indiana.html': "Indiana's weekly fishing report: what the DNR reports on each water, plus USGS river flows. Checked December 21, 2026.", 'fishing-tournaments-indiana.html': "Indiana's 2027 bass tournament calendar: MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation and Fishers of Men, with launches and stays.", 'free-fishing-days-indiana.html': 'Four days a year Indiana residents fish public water without a license. 2026 dates are past; 2027 dates update here when DNR posts them.', 'lake-michigan-pier-fishing-indiana.html': "December pier fishing on Indiana's Lake Michigan shore: whitefish, lake trout and chrome steelhead at Michigan City and Portage. Checked Dec 12, 2026.", 'lakes.html': 'Twelve verified Indiana fishing lakes: Monroe, Patoka, Brookville, Geist, Eagle Creek, Wawasee and more, with ramps, species and shore access.', 'maumee-river.html': "Indiana's best spring walleye run: the Maumee from Fort Wayne to the Ohio line, Hosey Dam, sauger, smallmouth and white bass.", 'maxinkuckee-lake.html': "Indiana's second-largest natural lake: 1,910 acres near Culver, growing walleye fishery, bass, and one free public ramp.", 'monroe-lake.html': "Indiana's largest inland lake: 10,750 acres of crappie, bass, catfish and walleye near Bloomington, 9 ramps and Paynetown causeway bank fishing.", 'monroe-vs-patoka-lake.html': "Indiana's two biggest reservoirs head to head: Monroe (10,750 acres) vs Patoka (8,800): ramps, fees, species, shore access and verdicts.", 'patoka-lake.html': "Indiana's second-largest reservoir: 8,800 acres near French Lick, bass, crappie, catfish, stocked walleye and a 15-inch largemouth minimum.", 'st-joseph-river.html': "Indiana's Lake Michigan steelhead river: salmon and steelhead through South Bend and Mishawaka, plus top smallmouth fishing the rest of the year.", 'tippecanoe-river.html': "Indiana's premier smallmouth river: 182 miles from Winamac to Lafayette, Oakdale Dam tailwater walleye and a September-October peak.", 'trout-stocking-indiana.html': 'The DNR stocks about 52,000 trout a year in 37 waters across 22 Indiana counties. Where they go, when, and how to catch them.', 'wawasee-lake.html': "Indiana's largest natural lake: 3,410 acres near Syracuse, largemouth, northern pike, bluegill, perch, one free ramp and weed-flat fishing.", 'white-river.html': "Indiana's central river: 362 miles of smallmouth water through Indianapolis, Williams Dam stretch and trophy flatheads on summer nights.", 'winter-fishing-indiana-2026-27.html': 'Indiana winter fishing 2026-27: steelhead in Lake Michigan tributaries, first ice, Ohio River sauger, Dec 31 trout deadline. Checked Dec 10, 2026.'}
+META_OVERRIDES = {'article-sauger-indiana.html': 'Sauger fishing in Indiana: winter jigging below the Ohio River dams at Markland, McAlpine, Cannelton, Newburgh and J.T. Myers, access, and the 14-inch limit.', 'article-catfish-indiana.html': 'Catfish in Indiana: trophy flatheads on the Wabash, channel cats in reservoirs, best baits, seasons, and size and bag limits.', 'article-crappie-indiana.html': 'Crappie in Indiana: Monroe and Patoka brush piles, spring spawn timing, jigs and minnows, and the 25-fish daily limit explained.', 'article-ice-fishing-indiana.html': 'Ice fishing in Indiana: first-ice watch checked Dec 19, 2026, northern lakes to watch, DNR safety rules, and a pre-season gear checklist.', 'article-smallmouth-bass-indiana.html': 'Smallmouth bass in Indiana: Tippecanoe and White River riffles, best lures, peak seasons, and river slot limits explained.', 'article-walleye-indiana.html': 'Walleye in Indiana: Brookville and Maumee runs, stocked reservoirs, trolling and jigging tactics, seasons, and size limits.', 'article-winter-fishing-indiana.html': 'Winter fishing in Indiana: steelhead tributaries, Lake Michigan piers, sauger below Ohio River dams, and first ice on northern lakes.', 'best-fishing-lakes-indiana.html': 'The 12 Indiana fishing lakes this directory has verified, ranked by size, species, access and shore fishing, with a comparison table.', 'canoe-kayak-rentals.html': 'Float a river or paddle a lake without owning a boat: twelve verified Indiana canoe and kayak rentals, with shuttle service where it exists.', 'eagle-creek-reservoir.html': "Indianapolis's quiet crappie lake: 1,350 acres in Eagle Creek Park, 10-horsepower limit, fishing pier, white crappie, catfish and bass.", 'fishing-report-indiana.html': "Indiana's weekly fishing report: what the DNR reports on each water, plus USGS river flows. Checked December 21, 2026.", 'fishing-tournaments-indiana.html': "Indiana's 2027 bass tournament calendar: MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation and Fishers of Men, with launches and stays.", 'free-fishing-days-indiana.html': 'Four days a year Indiana residents fish public water without a license. 2026 dates are past; 2027 dates update here when DNR posts them.', 'lake-michigan-pier-fishing-indiana.html': "December pier fishing on Indiana's Lake Michigan shore: whitefish, lake trout and chrome steelhead at Michigan City and Portage. Checked Dec 12, 2026.", 'lakes.html': 'Twelve verified Indiana fishing lakes: Monroe, Patoka, Brookville, Geist, Eagle Creek, Wawasee and more, with ramps, species and shore access.', 'maumee-river.html': "Indiana's best spring walleye run: the Maumee from Fort Wayne to the Ohio line, Hosey Dam, sauger, smallmouth and white bass.", 'maxinkuckee-lake.html': "Indiana's second-largest natural lake: 1,910 acres near Culver, growing walleye fishery, bass, and one free public ramp.", 'monroe-lake.html': "Indiana's largest inland lake: 10,750 acres of crappie, bass, catfish and walleye near Bloomington, 9 ramps and Paynetown causeway bank fishing.", 'monroe-vs-patoka-lake.html': "Indiana's two biggest reservoirs head to head: Monroe (10,750 acres) vs Patoka (8,800): ramps, fees, species, shore access and verdicts.", 'patoka-lake.html': "Indiana's second-largest reservoir: 8,800 acres near French Lick, bass, crappie, catfish, stocked walleye and a 15-inch largemouth minimum.", 'st-joseph-river.html': "Indiana's Lake Michigan steelhead river: salmon and steelhead through South Bend and Mishawaka, plus top smallmouth fishing the rest of the year.", 'tippecanoe-river.html': "Indiana's premier smallmouth river: 182 miles from Winamac to Lafayette, Oakdale Dam tailwater walleye and a September-October peak.", 'trout-stocking-indiana.html': 'The DNR stocks about 52,000 trout a year in 37 waters across 22 Indiana counties. Where they go, when, and how to catch them.', 'wawasee-lake.html': "Indiana's largest natural lake: 3,410 acres near Syracuse, largemouth, northern pike, bluegill, perch, one free ramp and weed-flat fishing.", 'white-river.html': "Indiana's central river: 362 miles of smallmouth water through Indianapolis, Williams Dam stretch and trophy flatheads on summer nights.", 'winter-fishing-indiana-2026-27.html': 'Indiana winter fishing 2026-27: steelhead in Lake Michigan tributaries, first ice, Ohio River sauger, Dec 31 trout deadline. Checked Dec 10, 2026.'}
 ARTICLE_PAGES = {
 'monroe-lake.html',
 'patoka-lake.html',
@@ -1578,7 +1578,7 @@ DISCLOSURE_PROSE = f"""<p>Last updated: December 6, 2026.</p>
 <h2>How it works</h2>
 <p>Some of the product links on the gear pages &mdash; rods, reels, tackle, fish finders, waders &mdash; are affiliate links. If you click one and buy, the retailer pays this site a small commission at no extra cost to you. The price you pay is the same either way. Picks are chosen first, for fit and value; the link is added second. A link never makes a bad rod a good pick.</p>
 <h2>Current status &mdash; read this before you click</h2>
-<p>As of December 6, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>RVShare via CJ is live</strong> &mdash; approved December 5, 2026 (4% commission on completed stays, $7 for every new RV listed, 30-day cookie); the RV rental links on the stay blocks are tracked affiliate links through CJ. <strong>SAILO via Awin is live</strong> &mdash; approved December 8, 2026 (up to 5% commission on completed boat rentals, 60-day cookie); the SAILO link on the rentals page is a tracked affiliate link through Awin. <strong>Piscifun via Awin is live</strong> &mdash; approved December 14, 2026 (10% or higher commission, 30-day cookie); the Piscifun links on the best-reel guide and the Christmas gift guide are tracked affiliate links through Awin. <strong>Boats Group (Boat Trader) via Awin is live</strong> &mdash; approved December 17, 2026 (3% commission and $8 lead groups, 30-day cookie); the Boat Trader link on the rentals page is a tracked affiliate link through Awin. <strong>Campspot via Awin is live</strong> &mdash; joined December 18, 2026 (3% commission on completed bookings, 30-day cookie); the Campspot link on the rentals page is a tracked affiliate link through Awin. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ was DECLINED December 4, 2026</strong>, so there are no Booking.com links on property cards; the town-level &ldquo;search all stays&rdquo; links are tracked Expedia Creator links (converted December 7, 2026). Do not reapply until around February 2027. <strong>Expedia hotel links are live through the Expedia Group Travel Creator Program</strong> (converted December 5, 2026): 21 hotels link to tracked Expedia affiliate links, and 8 hotels not listed on Expedia link straight to the hotel&rsquo;s own booking page, which earns nothing. The 8 were re-checked on Expedia on December 6, 2026 and are still not listed there; the nearest Expedia-listed hotel to Lake Maxinkuckee (Holiday Inn Express Plymouth, about 15 minutes away) was added the same day. Two more tracked hotels were added December 7, 2026 &mdash; Drury Inn &amp; Suites Lafayette and Monticello Inn &mdash; with stay blocks on the Wabash, Tippecanoe, and White River guides. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026; re-evaluation requested December 10, 2026 and DECLINED December 14, 2026 &mdash; Impact said domain and social traffic does not yet meet Marketplace minimums and invited a reapplication after 6 months of growth; direct brand invitations remain possible) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. <strong>Sportsman&rsquo;s Guide via CJ was DECLINED December 7, 2026</strong>. <strong>Academy Sports via CJ was DECLINED December 9, 2026</strong>. <strong>Orvis via Rakuten cannot be applied to</strong>: the account shows the program does not meet its terms (an account-level block, confirmed December 7, 2026); no Orvis application has been filed and no Orvis links are on this site. This page will be updated when any of that changes.</p>
+<p>As of December 6, 2026, this site uses the same affiliate accounts as its sister sites, Hoosier Diamond Directory (baseball), Hoosier Softball Diamond Directory, and Hoosier Small-Town Weekends &mdash; one Amazon Associates account, one CJ account, one Impact account, one Awin account, and one AvantLink application (denied December 1, 2026) &mdash; so purchases and commissions pool together under the same accounts. <strong>Amazon Associates is live</strong>: gear links that point to Amazon carry the shared tracking tag (hoosierdiamon-20). <strong>Vrbo is live through the Expedia Group Travel Creator Program</strong> (accepted November 30, 2026), which covers Expedia, Hotels.com and Vrbo; Vrbo property links are tracked affiliate links through the Creator Hub (converted December 2, 2026). <strong>RVShare via CJ is live</strong> &mdash; approved December 5, 2026 (4% commission on completed stays, $7 for every new RV listed, 30-day cookie); the RV rental links on the stay blocks are tracked affiliate links through CJ. <strong>SAILO via Awin is live</strong> &mdash; approved December 8, 2026 (up to 5% commission on completed boat rentals, 60-day cookie); the SAILO link on the rentals page is a tracked affiliate link through Awin. <strong>Piscifun via Awin is live</strong> &mdash; approved December 14, 2026 (10% or higher commission, 30-day cookie); the Piscifun links on the best-reel guide are tracked affiliate links through Awin. <strong>Boats Group (Boat Trader) via Awin is live</strong> &mdash; approved December 17, 2026 (3% commission and $8 lead groups, 30-day cookie); the Boat Trader link on the rentals page is a tracked affiliate link through Awin. <strong>Campspot via Awin is live</strong> &mdash; joined December 18, 2026 (3% commission on completed bookings, 30-day cookie); the Campspot link on the rentals page is a tracked affiliate link through Awin. <strong>Garmin via Awin is pending</strong> &mdash; applied December 1, 2026 (2% on eligible products, 30-day cookie). <strong>Dick&rsquo;s Sporting Goods via the shared CJ account is pending</strong> &mdash; applied November 27, 2026 and awaiting manual review &mdash; so there are no Dick&rsquo;s links on this site yet. <strong>Rawlings via CJ is pending</strong> (applied November 29, 2026). <strong>Booking.com via CJ was DECLINED December 4, 2026</strong>, so there are no Booking.com links on property cards; the town-level &ldquo;search all stays&rdquo; links are tracked Expedia Creator links (converted December 7, 2026). Do not reapply until around February 2027. <strong>Expedia hotel links are live through the Expedia Group Travel Creator Program</strong> (converted December 5, 2026): 21 hotels link to tracked Expedia affiliate links, and 8 hotels not listed on Expedia link straight to the hotel&rsquo;s own booking page, which earns nothing. The 8 were re-checked on Expedia on December 6, 2026 and are still not listed there; the nearest Expedia-listed hotel to Lake Maxinkuckee (Holiday Inn Express Plymouth, about 15 minutes away) was added the same day. Two more tracked hotels were added December 7, 2026 &mdash; Drury Inn &amp; Suites Lafayette and Monticello Inn &mdash; with stay blocks on the Wabash, Tippecanoe, and White River guides. <strong>Pure Fishing and Simms Fishing via AvantLink are not available</strong>: the AvantLink publisher application (submitted December 1, 2026, website ownership verified the same day) was DENIED December 1, 2026 &mdash; AvantLink said the website or affiliate model did not appear to be a fit for its network. No merchant application to Pure Fishing (listed 10% content / 6% loyalty, 14-day cookie) or Simms (listed 10% headline, 30-day cookie) can be made until an AvantLink account exists; the only route AvantLink offered is a merchant invitation, so the site will re-apply once it is more established. No Pure Fishing or Simms links are on this site. <strong>Bass Pro Shops / Cabela&rsquo;s via Impact is not applied</strong>: the shared Impact account (8341845) was created through Fanatics&rsquo; signup link and has no Brands Marketplace access, the same block that kept Wilson, Walmart and Scheels unreachable, so Bass Pro cannot be reached until that access is fixed through Impact support (ticket #933268, opened December 1, 2026; re-evaluation requested December 10, 2026 and DECLINED December 14, 2026 &mdash; Impact said domain and social traffic does not yet meet Marketplace minimums and invited a reapplication after 6 months of growth; direct brand invitations remain possible) &mdash; no rate is claimed and no pages are built around it. <strong>Tackle Warehouse has no affiliate program we could find</strong> &mdash; checked in Awin and AvantLink, nothing listed. <strong>Karl&rsquo;s Bait &amp; Tackle was not found in Awin</strong> and its network is unverified. <strong>Tackle Direct is not on Rakuten</strong> (checked December 2, 2026), so it cannot be applied to there; its program, if any, is on another network. <strong>Sportsman&rsquo;s Guide via CJ was DECLINED December 7, 2026</strong>. <strong>Academy Sports via CJ was DECLINED December 9, 2026</strong>. <strong>Orvis via Rakuten cannot be applied to</strong>: the account shows the program does not meet its terms (an account-level block, confirmed December 7, 2026); no Orvis application has been filed and no Orvis links are on this site. This page will be updated when any of that changes.</p>
 <h2>Featured listings and sponsorships</h2>
 <p>No lake, lodge, restaurant or business currently pays for a featured spot on this site. If one ever does, it will be labeled as featured or sponsored on the listing itself &mdash; a paid spot never reads as an earned recommendation. Restaurants on this site pay nothing and earn the site nothing.</p>
 <h2>Questions</h2>
@@ -1754,11 +1754,6 @@ ARTICLES = [
 <li><strong>KEMIMOTO Insulated Ice Fishing Shelter, 2&ndash;3 person</strong> — the pop-up shelter for cold days: insulated double-layer 300D Oxford fabric, 71 by 71 inches and 79 inches tall, with 8 stakes and 4 ropes. Pops open, packs into its carry bag. <a href="https://www.amazon.com/dp/B0H4V27NQM?tag=hoosierdiamon-20" rel="noopener sponsored">Check price on Amazon &rarr;</a></li>
 </ul>
 <p><strong>The short version:</strong> northern Indiana freezes late December through February, and the glacial lakes are the ice-fishing lakes — Wawasee, Maxinkuckee, Lake James, Tippecanoe Lake, Sylvan, Clear Lake, Big Long, Summit, Skinner, and Hamilton, with J.C. Murphey's special 25-fish panfish limit worth knowing. Safety comes first and it is not negotiable: no ice is safe ice, 4 inches of clear ice minimum, test as you walk out, never go alone, wear a flotation coat, carry ice picks. Fish tiny jigs tipped with maggots for bluegill and crappie, spoons and blade baits for walleye, tip-ups with shiners for pike. Limits match open water — crappie 25 a day, walleye 6 a day combined — confirm in the current DNR guide. December is early ice: fish the bays and coves close to shore, and check conditions before every trip.</p>"""),
-    dict(slug="article-christmas-gifts-anglers.html",
-         title="Christmas gifts for anglers",
-         date="December 1, 2026",
-         blurb="Eight gifts an Indiana angler would actually want — rods, reels, waders, a fish finder, and a tackle box — from $17 to $120, all with prices dated to the day they were checked.",
-         body="""<p>Buying for an angler is easy once you know one thing: anglers always want gear, and they are terrible at buying it for themselves. Every gift below is a pick from this site's own gear guides — the same rods, reels, waders and finder already verified here — so nothing on this list is a guess. Prices are dated to the day each was actually checked, and every link is an Amazon link: the site is in Amazon Associates, and a purchase through one of these links earns the site a small commission at no extra cost to the buyer.</p>"""),
 ]
 
 def article_body(a):
@@ -1791,103 +1786,6 @@ def articles_index_body():
 {items}
       </section>"""
 
-def christmas_gifts_body():
-    # Gift guide: reuses only picks already verified on the site's gear pages
-    # (same ASINs, same prices, same check dates). Amazon links ONLY — no
-    # Pure Fishing or Simms links: those programs are not approved yet.
-    intro = """<p>Buying for an angler is easy once you know one thing: anglers always want gear, and they are terrible at buying it for themselves. Every gift below is a pick from this site's own gear guides &mdash; the same rods, reels, waders and finder already verified here &mdash; so nothing on this list is a guess. Prices are dated to the day each was actually checked, and every link is an Amazon link: the site is in Amazon Associates, and a purchase through one of these links earns the site a small commission at no extra cost to the buyer.</p>
-<p><strong>Three days to Christmas (checked December 22, 2026):</strong> at three days out, in-store pickup is the safer play &mdash; if you order online, check the delivery estimate at checkout before you pay, because this page cannot promise a Christmas arrival, and the dated prices below were seen in November, so confirm the live price too. One direct-from-the-maker option joined the list this week: the Piscifun Carbon X spinning reel, from $56.99 on Piscifun's own store (checked December 14, 2026; frequent sales, so check the live price), sizes 500&ndash;4000 with the 2000 as the all-round Indiana bass and panfish pick. <a href="https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3172017" target="_blank" rel="noopener sponsored">Shop Piscifun reels direct &rarr;</a> That is a tracked affiliate link through Awin (approved December 14, 2026).</p>
-<p>Three rules for picking from this list. Under $25: the tackle box or the Cherrywood rod. Under $75: any reel or the Perigee II rod. The splurge: the Striker 4 finder, the one gift that changes how someone fishes. If you are not sure what they already own, buy the tackle box &mdash; nobody has too many hooks.</p>"""
-    cards = [
-        gear_card("Best under-$20 gift",
-            "PLUSINNO Fishing Lures, 137-Piece Tackle Box",
-            "The total beginner who needs everything at once",
-            ["One $17 box covers crankbaits, spoons, hooks and weights &mdash; an instant starter kit",
-             "The cheapest way to put a whole tackle box under the tree"],
-            "The lures are budget-grade &mdash; replace the hooks on the crankbaits if you fish them hard.",
-            "One box, and you're fishing today.",
-            "B0CT25MCP5", "About $17", "Price seen at ~$17; check Amazon for the current price."),
-        gear_card("Best stocking stuffer",
-            "Berkley Cherrywood HD Spinning Rod, 5'6\" Light, 2-Piece",
-            "The new angler, or the kid who just started",
-            ["The cheapest credible rod in this guide, with a classic cork handle",
-             "Light and fast &mdash; you feel every bluegill bite"],
-            "Light power is wrong for bass in heavy cover or big catfish &mdash; this is a panfish rod first.",
-            "Spend $25, catch fish all summer.",
-            "B08DDF63TH", "$24.52", "Price seen Nov 23, 2026; check Amazon for the current price."),
-        gear_card("Best reel gift",
-            "Daiwa Crossfire LT Spinning Reel, 2000",
-            "Any angler whose reel is older than their rod",
-            ["Lightweight LT design with a smooth Digigear",
-             "Under $30, and the 2000 size is right for Indiana bass and panfish"],
-            "It is a budget reel &mdash; rinse it after muddy or sandy days and it lasts; neglect it and it won't.",
-            "The reel to pair with any rod on the best-rod page.",
-            "B07VDN7X7F", "$29.20", "Price seen Nov 30, 2026; check Amazon for the current price."),
-        gear_card("Best step-up gift",
-            "KastKing Perigee II Spinning Rod, 6'6\" Medium, Fast, 2-Piece",
-            "The angler ready to feel more bites",
-            ["Light Toray 24-ton carbon blank with Fuji guides",
-             "Sensitive enough to feel bites, still affordable"],
-            "A step up in price from the Cherrywood without a step up in toughness &mdash; treat it better than an Ugly Stik.",
-            "The rod to buy when the cheap rod starts holding you back.",
-            "B07DC7CWPZ", "$44.79", "Price seen Nov 23, 2026; check Amazon for the current price."),
-        gear_card("Best big-fish gift",
-            "KastKing Sharky III Spinning Reel, Size 3000",
-            "The catfish-and-carp angler, or anyone who hooks surprises",
-            ["Big 39.5 lb carbon-fiber drag and a sealed-feel build for the money",
-             "Forgiving if a beginner hooks a catfish or carp"],
-            "Heavier and overkill for pure panfish &mdash; don't pair it with a light rod.",
-            "Insurance for the day a big fish finds your bait.",
-            "B077JSSXYX", "About $50", "Price seen ~$49.99, Sept 2026; check Amazon for the current price."),
-        gear_card("Best cold-water gift",
-            "TIDEWE Bootfoot Chest Waders",
-            "The bank angler who fishes before the water warms up",
-            ["The cheapest full bootfoot wader &mdash; no separate boots to buy",
-             "Light, and the best-selling budget wader on Amazon"],
-            "Check the size chart before you buy &mdash; buy by boot size first, then check the chest and waist range.",
-            "Waders turn a cold bank session into a comfortable one.",
-            "B0779Q787S", "$59.99", "Price seen Nov 24, 2026; check Amazon for the current price."),
-        gear_card("Best buy-once gift",
-            "Pflueger President Spinning Reel, Size 25 (new model)",
-            "The angler who fishes all season and wants one reel for years",
-            ["The classic best-value reel &mdash; 10 bearings and a sealed drag",
-             "Smooth enough to last years; size 25 suits 6'6\"&ndash;7' rods"],
-            "Costs more than twice the Crossfire &mdash; buy it when you know you'll fish all season, not for one trip.",
-            "Buy once, fish for years.",
-            "B0CJZF2MV9", "$71.97", "Price seen Nov 23, 2026; check Amazon for the current price."),
-        gear_card("Best splurge gift",
-            "Garmin Striker 4 Fish Finder with Transducer, 3.5\"",
-            "The boat angler who still guesses where the fish are",
-            ["The cheapest real GPS + CHIRP finder &mdash; small and simple, perfect for a kayak or jon boat",
-             "Transducer included; shows depth, structure and fish on a 3.5-inch display"],
-            "The screen is small &mdash; fine on a kayak or jon boat, tight on a big console. It was $159.99 before the price drop.",
-            "The one gift that changes how someone fishes.",
-            "B017NI17HQ", "$119.99", "Price seen Nov 19, 2026 (was $159.99); check Amazon for the current price."),
-    ]
-    rows = [
-        ("Under $20", "PLUSINNO 137-Piece Tackle Box", "B0CT25MCP5", "About $17"),
-        ("Stocking stuffer", "Berkley Cherrywood HD Rod, 5'6\"", "B08DDF63TH", "$24.52"),
-        ("Best reel gift", "Daiwa Crossfire LT 2000", "B07VDN7X7F", "$29.20"),
-        ("Step-up gift", "KastKing Perigee II Rod, 6'6\"", "B07DC7CWPZ", "$44.79"),
-        ("Big-fish gift", "KastKing Sharky III 3000", "B077JSSXYX", "About $50"),
-        ("Cold-water gift", "TIDEWE Bootfoot Chest Waders", "B0779Q787S", "$59.99"),
-        ("Buy-once gift", "Pflueger President, Size 25", "B0CJZF2MV9", "$71.97"),
-        ("Splurge gift", "Garmin Striker 4 Fish Finder", "B017NI17HQ", "$119.99"),
-    ]
-    section = gear_page("Articles", "Christmas gifts for anglers",
-        "Eight gifts an Indiana angler would actually want &mdash; rods, reels, waders, a fish finder, and a tackle box &mdash; from $17 to $120, all with prices dated to the day they were checked.",
-        "Prices as seen on the dates noted on each card.",
-        rows, cards)
-    # Dec 7, 2026 daily run: real Patoka Lake photo (visually verified) —
-    # baked into the build so a rebuild keeps it, with og:image to match.
-    section = section.replace("<h2>Quick picks</h2>",
-        '<div class="gearhero"><img src="patoka-lake.jpg" width="1200" height="800" alt="Patoka Lake, Indiana — calm water with a heron standing in the shallows" loading="lazy" /></div>\n        <p class="photocredit">Photo: Patoka Lake, Indiana — Sarah Ewart, CC BY-SA 3.0, via Wikimedia Commons.</p>\n        <h2>Quick picks</h2>', 1)
-    return section + f"""
-        <div class="prose">
-{intro}
-        <p>Still not sure? The <a href="best-rod.html">best-rod guide</a> and the <a href="tackle.html">tackle starter kit</a> cover the same picks in more detail, and the <a href="first-trip.html">first-trip guide</a> is the thing to print out and put in the box with the rod. Merry Christmas &mdash; and tight lines in the new year.</p>
-        </div>
-"""
 
 # --- build ------------------------------------------------------------------
 # LAKES/RIVERS/STAYS/EATS data above). No new claims, no new prices, no new
@@ -2401,12 +2299,12 @@ def winter_hub_body():
 <h2>December bass: deep, slow, grouped</h2>
 <p>The winter pattern every December guide repeats: suspending jerkbaits with 10&ndash;30 second pauses, drop shots, football jigs, and blade baits on deep structure, channel edges, bluffs, and sun-warmed rock. Fish late morning to mid-afternoon, expect few bites but bigger-than-average fish. The number-one mistake is fishing too fast. Monroe, Patoka, and Brookville are the lakes to try it on &mdash; the lake guides have the structure and the access.</p>
 <h2>What's new for 2026&ndash;27</h2>
-<p>The ice gear cycle landed in November, and it is genuinely new: the ION Alpha Pro auger (14.8 lbs, up to 2,400 inches per charge), Clam's rebuilt shelter lineup, the Eskimo FatFish 450i pop-up, Northland Tackle's first hub houses, and Vexilar's Vision X10 live-imaging sonar built for ice. On tackle, the 2026&ndash;27 lists are tungsten, glow, and noisy: Northland Thumper Spoon, Rapala Rippin' Blade, VMC Tungsten Gym Jig. The verified Amazon gear list &mdash; with prices checked on the listings &mdash; is on <a href="article-ice-fishing-indiana.html">the ice fishing guide</a>, and the <a href="article-christmas-gifts-anglers.html">Christmas gift guide</a> (live until December 23) has the 2026 gift winners. New products are named here as news, not as recommendations &mdash; the site's own picks, with checked prices, live on those two pages.</p>
+<p>The ice gear cycle landed in November, and it is genuinely new: the ION Alpha Pro auger (14.8 lbs, up to 2,400 inches per charge), Clam's rebuilt shelter lineup, the Eskimo FatFish 450i pop-up, Northland Tackle's first hub houses, and Vexilar's Vision X10 live-imaging sonar built for ice. On tackle, the 2026&ndash;27 lists are tungsten, glow, and noisy: Northland Thumper Spoon, Rapala Rippin' Blade, VMC Tungsten Gym Jig. The verified Amazon gear list &mdash; with prices checked on the listings &mdash; is on <a href="article-ice-fishing-indiana.html">the ice fishing guide</a>. New products are named here as news, not as recommendations &mdash; the site's own picks, with checked prices, live on that page.</p>
 <h2>2027 is already on the calendar</h2>
 <p>The 2027 tournament dates are public: the Bassmaster Classic runs March 19&ndash;21 at Lake Hartwell, South Carolina ($300,000 first prize); the Elite Series opens February 11&ndash;14 at Lake Okeechobee; MLF Bass Pro Tour Stage 1 is January 14&ndash;17 on the St. Johns River. The full Indiana calendar &mdash; MLF Phoenix BFL, Hoosier Open, Indiana Bass Federation, Fishers of Men &mdash; is on the <a href="fishing-tournaments-indiana.html">2027 tournaments page</a>.</p>
 <h2>What we don't know yet</h2>
 <p>No Indiana lake has been declared safe for ice fishing &mdash; the DNR does not publish first-ice dates, and neither do we. The DNR's latest table is November 24, 2026, and winter updates come less often; several entries on the weekly report are weeks old. Ice reports in particular may be unreliable &mdash; the DNR says so itself. Silent does not mean slow; it means nobody has reported.</p>
-<p class="golinks">Plan the trip: <a href="fishing-report-indiana.html">This week's fishing report</a> &middot; <a href="article-ice-fishing-indiana.html">Ice fishing guide</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="article-christmas-gifts-anglers.html">Christmas gift guide</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a></p>
+<p class="golinks">Plan the trip: <a href="fishing-report-indiana.html">This week's fishing report</a> &middot; <a href="article-ice-fishing-indiana.html">Ice fishing guide</a> &middot; <a href="trout-stocking-indiana.html">Trout stocking</a> &middot; <a href="fishing-tournaments-indiana.html">2027 tournaments</a> &middot; <a href="seasonal-species-calendar.html">Fishing seasons, month by month</a> &middot; <a href="first-trip.html">First trip &mdash; license &amp; kit</a> &middot; <a href="st-joseph-river.html">St. Joseph River</a> &middot; <a href="monroe-lake.html">Monroe Lake</a> &middot; <a href="patoka-lake.html">Patoka Lake</a></p>
 <p class="meta">Sources: Indiana DNR Indiana Fishing Reports table, fetched December 10, 2026 (entries dated November 24, 2026); Indiana DNR Ice Fishing Safety page; Indiana DNR 2026&ndash;27 Fishing Regulation Guide (inland trout dates, license expiry); indianafishing.guide sauger guide; bestdaystofish.com Indiana winter report (November 2026&ndash;February 2027); Outdoor News 2026&ndash;27 ice buyer's guide, November 18, 2026; Sportsman's Guide "New Ice Fishing Gear 2026," November 30, 2026; Bassmaster and MLF 2027 schedule announcements. Checked December 10, 2026.</p>"""
     return prose_page("Winter fishing", "Indiana winter fishing 2026–27: steelhead, first ice & sauger",
                       "Steelhead are running in the Lake Michigan tributaries, first ice is coming to the northern lakes, and sauger are stacked below the Ohio River dams — plus the Dec 31 trout deadline, the 2026–27 ice gear, and the 2027 tournament dates. Checked December 10, 2026.",
@@ -2637,10 +2535,6 @@ PAGES = [
      "title": "Best Tackle Box for Indiana Fishing | Hoosier Fishing Directory",
      "blurb": "Five ways to carry tackle — a hard box, a soft bag, a backpack, a two-tier tray system and a budget box.",
      "keys": "best tackle box indiana plano kastking"},
-    {"id": "article-christmas", "url": "article-christmas-gifts-anglers.html", "label": "None",
-     "title": "Christmas Gifts for Anglers | Hoosier Fishing Directory",
-     "blurb": "Eight gifts an Indiana angler would actually want — rods, reels, waders, a fish finder, and a tackle box — from $17 to $120, all with prices dated to the day they were checked.",
-     "keys": "christmas gifts anglers holiday rod reel fish finder"},
     {"id": "monroe-lake", "url": "monroe-lake.html", "label": "None",
      "title": "Monroe Lake Fishing Guide: Ramps, Species & Shore Access | Hoosier Fishing Directory",
      "blurb": "Monroe Lake fishing guide &mdash; Indiana's largest inland lake, 10,750 acres, crappie, bass, catfish, walleye and hybrid stripers, 9&ndash;11 ramps and the Paynetown causeway in spring.",
@@ -3317,16 +3211,10 @@ def main():
          "One article a week on Indiana fishing &mdash; gear, spots, seasonal fishing, trip planning, and how-tos.",
          articles_index_body())
     for a in ARTICLES:
-        if a["slug"] == "article-christmas-gifts-anglers.html":
-            page(a["slug"],
-                 a["title"] + " | Hoosier Fishing Directory",
-                 a["blurb"], christmas_gifts_body(),
-                 og_image="patoka-lake.jpg")
-        else:
-            page(a["slug"],
-                 a["title"] + " | Hoosier Fishing Directory",
-                 a["blurb"], article_body(a),
-                 og_image={"article-walleye-indiana.html": "walleye.jpg", "article-smallmouth-bass-indiana.html": "smallmouth-bass.jpg", "article-largemouth-bass-indiana.html": "largemouth-bass.jpg", "article-crappie-indiana.html": "crappie.jpg", "article-catfish-indiana.html": "catfish.jpg", "article-ice-fishing-indiana.html": "ice-fishing.jpg", "article-steelhead-indiana.html": "lake-michigan-pier-hero.jpg", "article-sauger-indiana.html": "sauger.jpg"}.get(a["slug"], "monroe-lake-hero.jpg"))
+        page(a["slug"],
+             a["title"] + " | Hoosier Fishing Directory",
+             a["blurb"], article_body(a),
+             og_image={"article-walleye-indiana.html": "walleye.jpg", "article-smallmouth-bass-indiana.html": "smallmouth-bass.jpg", "article-largemouth-bass-indiana.html": "largemouth-bass.jpg", "article-crappie-indiana.html": "crappie.jpg", "article-catfish-indiana.html": "catfish.jpg", "article-ice-fishing-indiana.html": "ice-fishing.jpg", "article-steelhead-indiana.html": "lake-michigan-pier-hero.jpg", "article-sauger-indiana.html": "sauger.jpg"}.get(a["slug"], "monroe-lake-hero.jpg"))
 
     for g in ["monroe-lake.html", "patoka-lake.html", "brookville-lake.html",
               "wawasee-lake.html", "maxinkuckee-lake.html", "geist-reservoir.html",
@@ -3443,13 +3331,13 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
 - `articles.html` + articles: `article-winter-fishing-indiana.html`,
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
-  `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
+  `article-fall-fishing-indiana.html`,
   `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-catfish-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run — species deep-dive)
-  (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
-  stays up; cron fishing-christmas-takedown-dec23)
+  (Christmas gift guide removed from the site Dec 23, 2026 — the Facebook
+  post stays up)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
   `googlee103a23f0f84c2b7.html` + `google3be7b6778c001b5d.html` (Search Console
   verification files for two properties under different accounts — keep both)
@@ -3556,22 +3444,21 @@ then request indexing 1-2 pages/day in this order:
 22. `/article-fall-fishing-indiana.html`  23. `/monroe-lake.html`
 24. `/patoka-lake.html`  25. `/brookville-lake.html`  26. `/wabash-river.html`
 27. `/tippecanoe-river.html`  28. `/seasonal-species-calendar.html`
-29. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
-30. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
-31. `/maxinkuckee-lake.html` (new Dec 2, 2026)
-32. `/geist-reservoir.html` (new Dec 2, 2026)
-33. `/white-river.html` (new Dec 2, 2026)
-34. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
-35. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
-36. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
-37. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
-38. `/maumee-river.html` (new Dec 4, 2026 daily run)
-39. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
-40. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
-41. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
-42. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
-43. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
-44. `/monroe-vs-patoka-lake.html` (new Dec 11, 2026 — head-to-head pilot)
+29. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
+30. `/maxinkuckee-lake.html` (new Dec 2, 2026)
+31. `/geist-reservoir.html` (new Dec 2, 2026)
+32. `/white-river.html` (new Dec 2, 2026)
+33. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
+34. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
+35. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
+36. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
+37. `/maumee-river.html` (new Dec 4, 2026 daily run)
+38. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
+39. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
+40. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
+41. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
+42. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
+43. `/monroe-vs-patoka-lake.html` (new Dec 11, 2026 — head-to-head pilot)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch

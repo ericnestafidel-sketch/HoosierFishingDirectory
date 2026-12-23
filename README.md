@@ -43,13 +43,13 @@ Contact: hoosierdiamonddirectory@gmail.com
 - `about.html`, `privacy.html`, `disclosure.html`, `contact.html`
 - `articles.html` + articles: `article-winter-fishing-indiana.html`,
   `article-best-bass-lures-indiana.html`, `article-spring-crappie-indiana.html`,
-  `article-fall-fishing-indiana.html`, `article-christmas-gifts-anglers.html`,
+  `article-fall-fishing-indiana.html`,
   `article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-crappie-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-catfish-indiana.html` (new Dec 5, 2026 daily run — species deep-dive),
   `article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run — species deep-dive)
-  (Christmas guide comes down from the site Dec 23, 2026 — the Facebook post
-  stays up; cron fishing-christmas-takedown-dec23)
+  (Christmas gift guide removed from the site Dec 23, 2026 — the Facebook
+  post stays up)
 - `sitemap.xml`, `robots.txt`, `ads.txt` (empty until AdSense applies),
   `googlee103a23f0f84c2b7.html` + `google3be7b6778c001b5d.html` (Search Console
   verification files for two properties under different accounts — keep both)
@@ -156,22 +156,21 @@ then request indexing 1-2 pages/day in this order:
 22. `/article-fall-fishing-indiana.html`  23. `/monroe-lake.html`
 24. `/patoka-lake.html`  25. `/brookville-lake.html`  26. `/wabash-river.html`
 27. `/tippecanoe-river.html`  28. `/seasonal-species-calendar.html`
-29. `/article-christmas-gifts-anglers.html` (last — comes down Dec 23, 2026)
-30. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
-31. `/maxinkuckee-lake.html` (new Dec 2, 2026)
-32. `/geist-reservoir.html` (new Dec 2, 2026)
-33. `/white-river.html` (new Dec 2, 2026)
-34. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
-35. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
-36. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
-37. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
-38. `/maumee-river.html` (new Dec 4, 2026 daily run)
-39. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
-40. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
-41. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
-42. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
-43. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
-44. `/monroe-vs-patoka-lake.html` (new Dec 11, 2026 — head-to-head pilot)
+29. `/wawasee-lake.html` (new Dec 1, 2026 daily run)
+30. `/maxinkuckee-lake.html` (new Dec 2, 2026)
+31. `/geist-reservoir.html` (new Dec 2, 2026)
+32. `/white-river.html` (new Dec 2, 2026)
+33. `/st-joseph-river.html` (new Dec 2, 2026 daily run)
+34. `/best-fishing-lakes-indiana.html` (new Dec 2, 2026 — ranked best-of page, 12 lakes + FAQ + FAQPage schema)
+35. `/find-a-spot.html` (new Dec 2, 2026 — client-side finder: 12 lakes + 9 rivers by species, region, access, nearby city)
+36. `/eagle-creek-reservoir.html` (new Dec 3, 2026 daily run)
+37. `/maumee-river.html` (new Dec 4, 2026 daily run)
+38. `/article-largemouth-bass-indiana.html` (new Dec 5, 2026 daily run)
+39. `/article-crappie-indiana.html` (new Dec 5, 2026 daily run)
+40. `/article-catfish-indiana.html` (new Dec 5, 2026 daily run)
+41. `/article-smallmouth-bass-indiana.html` (new Dec 6, 2026 daily run)
+42. `/article-walleye-indiana.html` (new Dec 7, 2026 weekly article)
+43. `/monroe-vs-patoka-lake.html` (new Dec 11, 2026 — head-to-head pilot)
 Expect indexing to take weeks; the sitemap does most of the work over time.
 
 ## AdSense watch
