@@ -3045,7 +3045,7 @@ def main():
     page("rivers.html",
          "Indiana Rivers & Creeks for Fishing: Wabash, White, Tippecanoe & More | Hoosier Fishing Directory",
          "Nine verified Indiana rivers and creeks for fishing &mdash; smallmouth streams, catfish rivers, and the Lake Michigan steelhead runs.",
-         rivers_body())
+         rivers_body(), og_image="wabash-river.jpg")
     page("best-fishing-lakes-indiana.html",
          "Best Fishing Lakes in Indiana, Ranked: 12 Verified Lakes | Hoosier Fishing Directory",
          "The 12 Indiana fishing lakes this directory has verified, ranked by size, species, access and shore fishing — with a comparison table and answers to the questions anglers actually ask.",
@@ -3097,7 +3097,7 @@ def main():
     page("patoka-lake.html",
          "Patoka Lake Fishing Guide: Ramps, Species & the 15-Inch Bass Rule | Hoosier Fishing Directory",
          "Indiana's second-largest reservoir &mdash; 8,800 acres near French Lick, with bass, crappie, catfish, stocked walleye and hybrid stripers, and a lake-specific 15-inch minimum on largemouth bass.",
-         patoka_lake_body())
+         patoka_lake_body(), og_image="patoka-lake.jpg")
     page("monroe-vs-patoka-lake.html",
          "Monroe Lake vs Patoka Lake: Which Indiana Lake Should You Fish? | Hoosier Fishing Directory",
          "Indiana's two biggest reservoirs, head to head &mdash; Monroe Lake (10,750 acres) vs Patoka Lake (8,800 acres): ramps, fees, species, shore access, and which one fits your Saturday.",
@@ -3105,27 +3105,27 @@ def main():
     page("brookville-lake.html",
          "Brookville Lake Fishing Guide: Walleye, Muskie & Tailwater Trout | Hoosier Fishing Directory",
          "Indiana's premier walleye lake &mdash; 5,260 acres near Brookville, with stocked muskie since 1974, white bass, and a trout fishery in the tailwater below the dam.",
-         brookville_lake_body())
+         brookville_lake_body(), og_image="brookville-lake-dam.jpg")
     page("wawasee-lake.html",
          "Lake Wawasee Fishing Guide: Bass, Pike & Panfish on Indiana's Largest Natural Lake | Hoosier Fishing Directory",
          "Indiana's largest natural lake &mdash; 3,410 acres near Syracuse, with largemouth bass, northern pike, bluegill, redear and yellow perch, one free public ramp, and weed-flat fishing all summer.",
-         wawasee_lake_body())
+         wawasee_lake_body(), og_image="lake-wawasee.jpg")
     page("wabash-river.html",
          "Wabash River Fishing Guide: Trophy Flatheads, Walleye & Smallmouth | Hoosier Fishing Directory",
          "Indiana's big catfish river &mdash; trophy flatheads at Davis Ferry Park, spring walleye and sauger, and smallmouth in the rocky riffles of the upper river.",
-         wabash_river_body())
+         wabash_river_body(), og_image="wabash-river.jpg")
     page("tippecanoe-river.html",
          "Tippecanoe River Fishing Guide: Smallmouth, Walleye & Dam Tailwaters | Hoosier Fishing Directory",
          "Indiana's premier smallmouth river &mdash; 182 miles from Winamac to Lafayette, with the best smallmouth and walleye water in the Oakdale Dam tailwater and a September&ndash;October peak.",
-         tippecanoe_river_body())
+         tippecanoe_river_body(), og_image="tippecanoe-river.jpg")
     page("maxinkuckee-lake.html",
          "Lake Maxinkuckee Fishing Guide: Walleye, Bass & One Free Ramp | Hoosier Fishing Directory",
          "Indiana's second-largest natural lake &mdash; 1,910 acres near Culver, up to 86 feet deep, with a growing walleye fishery, smallmouth and largemouth bass, and one free public ramp.",
-         maxinkuckee_lake_body())
+         maxinkuckee_lake_body(), og_image="lake-maxinkuckee.jpg")
     page("geist-reservoir.html",
          "Geist Reservoir Fishing Guide: Bass, Crappie & Docks near Indianapolis | Hoosier Fishing Directory",
          "Indianapolis's metro bass lake &mdash; 1,890 acres at Fishers, with dock bass, tournament weekends, crappie around the bridges, and catfish over 20 pounds.",
-         geist_reservoir_body())
+         geist_reservoir_body(), og_image="geist-reservoir.jpg")
     page("morse-reservoir.html",
          "Morse Reservoir Fishing Guide: Ramps, Shore Spots & Species | Hoosier Fishing Directory",
          "Morse Reservoir fishing: 1,500 acres near Cicero and Noblesville, bass, crappie, catfish and hybrid stripers, marina and park ramps, bank fishing at Morse Park.",
@@ -3133,15 +3133,15 @@ def main():
     page("eagle-creek-reservoir.html",
          "Eagle Creek Reservoir Fishing Guide: Crappie, Catfish & Bass in Indianapolis | Hoosier Fishing Directory",
          "Indianapolis's quiet crappie lake &mdash; 1,350 acres in Eagle Creek Park, with a 10-horsepower limit, a fishing pier, white crappie to 12 inches, and channel catfish and bass.",
-         eagle_creek_reservoir_body())
+         eagle_creek_reservoir_body(), og_image="eagle-creek-reservoir.jpg")
     page("white-river.html",
          "White River Fishing Guide: Smallmouth, Catfish & Williams Dam | Hoosier Fishing Directory",
          "Indiana's central river &mdash; 362 miles of smallmouth water through Indianapolis, with the Williams Dam stretch on the East Fork and trophy flatheads on summer nights.",
-         white_river_body())
+         white_river_body(), og_image="white-river.jpg")
     page("st-joseph-river.html",
          "St. Joseph River Fishing Guide: Steelhead, Salmon & Smallmouth | Hoosier Fishing Directory",
          "Indiana's Lake Michigan steelhead river &mdash; salmon and steelhead runs through downtown South Bend and Mishawaka, plus one of the state's best smallmouth fisheries the rest of the year.",
-         st_joseph_river_body())
+         st_joseph_river_body(), og_image="st-joseph-river.jpg")
     page("maumee-river.html",
          "Maumee River Fishing Guide: Walleye Run, Hosey Dam & Smallmouth | Hoosier Fishing Directory",
          "Indiana's best spring walleye run &mdash; the Maumee from Fort Wayne to the Ohio line, with Hosey Dam below Anthony Blvd, sauger, smallmouth and white bass on the 24-mile Indiana stretch.",
