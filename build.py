@@ -355,6 +355,19 @@ TOWN_SEARCH_LINKS = {
     "Lafayette": "https://expedia.com/affiliate/JWc4M2U",
 }
 
+# Dated decision tables (Dec 27, 2026): verdict-first rows above the cards
+# on the top-traffic lake guide, tracked options first, no stale prices.
+STAY_DECISION = {
+    "Lake Maxinkuckee": """<p><strong>The short version (checked Dec 27, 2026):</strong> no hotel in Culver itself is on Expedia, so the tracked chain option is in Plymouth, about 15 minutes away. Stay in Culver to walk to the lake; stay in Plymouth for a chain hotel with breakfast and a pool.</p>
+<table><thead><tr><th>Best for</th><th>Stay</th><th>Why</th><th>Book</th></tr></thead><tbody>
+<tr><td>Chain hotel, tracked rates</td><td>Holiday Inn Express Plymouth</td><td>Closest Expedia-listed hotel, ~15 min, indoor pool, breakfast included</td><td><a href="https://expedia.com/affiliate/IFXqyon" target="_blank" rel="noopener sponsored">Check rates &rarr;</a></td></tr>
+<tr><td>Walk to the lake</td><td>Inn By the Lake, Culver</td><td>Boutique inn a short walk from the water; books direct, not on Expedia</td><td><a href="https://www.innbtl.com/" target="_blank" rel="noopener">Book direct &rarr;</a></td></tr>
+<tr><td>House near the lake</td><td>Culver house on Vrbo</td><td>4-bed house, 8-minute walk to Lake Maxinkuckee; rates change by date</td><td><a href="https://vrbo.com/affiliate/sNXjAhP" target="_blank" rel="noopener sponsored">Check dates &rarr;</a></td></tr>
+<tr><td>Big group (sleeps 24)</td><td>The Clemens Vonnegut Jr. House</td><td>Historic Culver vacation home for a full crew; books direct</td><td><a href="https://vonneguthouse.com/" target="_blank" rel="noopener">Book direct &rarr;</a></td></tr>
+<tr><td>Compare everything</td><td>All Culver stays on Expedia</td><td>Every tracked listing near the lake in one search</td><td><a href="https://expedia.com/affiliate/1Mrpxpe" target="_blank" rel="noopener sponsored">Search Culver &rarr;</a></td></tr>
+</tbody></table>\n""",
+}
+
 def stay_block(lake, town, stays):
     """stays: list of (name, kind, booking_ss, vrbo_url_or_None, note).
     booking_ss is no longer used for property cards (kept in the data);
@@ -373,7 +386,7 @@ def stay_block(lake, town, stays):
     town_line = f'<p class="meta">Staying in {town}? <a href="{town_link}" target="_blank" rel="noopener sponsored">Search all stays in {town} on Expedia &rarr;</a></p>' if town_link else ""
     return f"""<h3>Where to stay near {lake}</h3>
 <p>Stay close to the water and fish the first light. Where a hotel is listed on Expedia, the button below is a tracked affiliate link through the Expedia Creator Program &mdash; a booking through it earns the site a small commission at no extra cost to you. Where a hotel is not on Expedia, the button links straight to the hotel&rsquo;s own booking page. Vrbo links, where shown, are tracked affiliate links through the same program. The RVShare link below is a tracked affiliate link through CJ &mdash; a completed RV rental through it earns the site a small commission at no extra cost to you.</p>
-{cards}
+{STAY_DECISION.get(lake, "")}{cards}
 <p class="meta">Renting an RV for the trip? <a href="https://www.kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F" target="_blank" rel="noopener sponsored">Browse RV rentals on RVShare &rarr;</a> &mdash; pick one up near the lake and stay at a campground or RV park nearby.</p>
 <p class="meta">Bringing your own rig or tent? <a href="https://www.awin1.com/cread.php?awinmid=22326&awinaffid=3172017" target="_blank" rel="noopener sponsored">Book RV parks and campgrounds on Campspot &rarr;</a> &mdash; search near {lake} and check site details before you reserve. Tracked affiliate link through Awin; a completed booking earns the site a small commission at no extra cost to you.</p>
 {town_line}"""
@@ -428,15 +441,15 @@ STAYS = {
          "Resort with rooms and a cabin on the lake."),
     ],
     "Lake Maxinkuckee": [
-        ("Inn By the Lake", "Boutique inn / B&B in Culver",
-         "Inn By the Lake, Culver", "https://vrbo.com/affiliate/sNXjAhP",
-         "Boutique inn in Culver, a short walk from the lake. Also on Vrbo: a 4-bed Culver house, an 8-minute walk to Lake Maxinkuckee, from $669/night (as shown Dec 1, 2026)."),
-        ("The Clemens Vonnegut Jr. House", "Historic vacation home (sleeps 24)",
-         "Vonnegut House, Culver", None,
-         "Historic vacation home in Culver for big groups."),
         ("Holiday Inn Express Hotel & Suites Plymouth", "Hotel in Plymouth",
          "Holiday Inn Express Plymouth, Plymouth", None,
          "Closest chain hotel to the lake, about 15 minutes away in Plymouth, with an indoor pool and breakfast included."),
+        ("Inn By the Lake", "Boutique inn / B&B in Culver",
+         "Inn By the Lake, Culver", "https://vrbo.com/affiliate/sNXjAhP",
+         "Boutique inn in Culver, a short walk from the lake. Also on Vrbo: a 4-bed Culver house, an 8-minute walk to Lake Maxinkuckee (rates change by date; checked Dec 27, 2026)."),
+        ("The Clemens Vonnegut Jr. House", "Historic vacation home (sleeps 24)",
+         "Vonnegut House, Culver", None,
+         "Historic vacation home in Culver for big groups."),
     ],
     "Eagle Creek Reservoir": [
         ("Clarion Inn & Suites Northwest", "Hotel in Indianapolis",
