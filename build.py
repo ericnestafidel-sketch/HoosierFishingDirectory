@@ -358,7 +358,7 @@ TOWN_SEARCH_LINKS = {
 # Dated decision tables (Dec 27, 2026): verdict-first rows above the cards
 # on the top-traffic lake guide, tracked options first, no stale prices.
 STAY_DECISION = {
-    "Lake Maxinkuckee": """<p><strong>The short version (checked Dec 27, 2026):</strong> no hotel in Culver itself is on Expedia, so the tracked chain option is in Plymouth, about 15 minutes away. Stay in Culver to walk to the lake; stay in Plymouth for a chain hotel with breakfast and a pool.</p>
+    "Lake Maxinkuckee": """<p><strong>The short version (checked Dec 27, 2026):</strong> no hotel in Culver itself is on Expedia, so the tracked chain option is in Plymouth, about 15 minutes away. Stay in Culver to walk to the lake; stay in Plymouth for a chain hotel with breakfast and a pool. <strong>Pick a weekend</strong> &mdash; Jan 8&ndash;10, Jan 15&ndash;17, or Jan 22&ndash;24, 2027 &mdash; then check rates for those dates; enter your dates on the booking page, since rates change by date.</p>
 <table><thead><tr><th>Best for</th><th>Stay</th><th>Why</th><th>Book</th></tr></thead><tbody>
 <tr><td>Chain hotel, tracked rates</td><td>Holiday Inn Express Plymouth</td><td>Closest Expedia-listed hotel, ~15 min, indoor pool, breakfast included</td><td><a href="https://expedia.com/affiliate/IFXqyon" target="_blank" rel="noopener sponsored">Check rates &rarr;</a></td></tr>
 <tr><td>Walk to the lake</td><td>Inn By the Lake, Culver</td><td>Boutique inn a short walk from the water; books direct, not on Expedia</td><td><a href="https://www.innbtl.com/" target="_blank" rel="noopener">Book direct &rarr;</a></td></tr>
