@@ -2434,9 +2434,9 @@ def seasonal_calendar_body():
                       prose)
 
 def trivia_body():
-    return """<section class="hero">
+    return """<section>
         <p class="eyebrow">Daily game</p>
-        <h1>Indiana Fishing Trivia</h1>
+        <h1 class="pagetitle">Indiana Fishing Trivia</h1>
         <p class="lede">One Indiana fishing question a day. Pick an answer, see the story behind it, and keep your streak alive &mdash; a new question lands at midnight Eastern.</p>
         <img class="spotimg" src="family-fishing.jpg" width="1200" height="802" alt="Anglers fishing from a wooden pier over a pond, one lifting a net" />
         <p class="photocredit">Photo: fishing from a pond pier &mdash; public domain, via Wikimedia Commons.</p>
