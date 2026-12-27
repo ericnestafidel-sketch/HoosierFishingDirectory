@@ -195,11 +195,16 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
     description = META_OVERRIDES.get(filename, description)
     # Dec 16 bounce fix: visible next-step strip right under lede
     if filename != "index.html" and 'class="lede"' in body:
-        strip = ('<p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0">'
-                 '<strong>Keep exploring:</strong> <a href="fishing-report-indiana.html">This week\'s fishing report</a> &middot; '
+        # Dec 27 bounce fix: page-specific next steps above the fold on top pages
+        next_steps = {
+            "maxinkuckee-lake.html": '<strong>Next step:</strong> <a href="#stays">Pick a January weekend &amp; check stays</a> &middot; <a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; <a href="fishing-report-indiana.html">This week\'s report</a>',
+            "article-ice-fishing-indiana.html": '<strong>Next step:</strong> <a href="maxinkuckee-lake.html">Lake Maxinkuckee guide &amp; stays</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a> &middot; <a href="fishing-report-indiana.html">This week\'s report</a>',
+        }.get(filename, '<strong>Keep exploring:</strong> <a href="fishing-report-indiana.html">This week\'s fishing report</a> &middot; '
                  '<a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; '
                  '<a href="lakes.html">Indiana lake guides</a> &middot; '
-                 '<a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a></p>\n        ')
+                 '<a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a>')
+        strip = ('<p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0">'
+                 + next_steps + '</p>\n        ')
         body = re.sub(r'(<p class="lede">.*?</p>)', r'\1\n        ' + strip, body, count=1, flags=re.S)
     if filename in HERO_PHOTOS:
         img, w, h, alt, credit = HERO_PHOTOS[filename]
@@ -384,7 +389,7 @@ def stay_block(lake, town, stays):
         cards += f"""<div class="staycard"><h4>{name}</h4><p>{kind} &mdash; {note}</p><p>{stay_line}{vrbo_line}</p></div>"""
     town_link = TOWN_SEARCH_LINKS.get(town)
     town_line = f'<p class="meta">Staying in {town}? <a href="{town_link}" target="_blank" rel="noopener sponsored">Search all stays in {town} on Expedia &rarr;</a></p>' if town_link else ""
-    return f"""<h3>Where to stay near {lake}</h3>
+    return f"""<h3 id="stays">Where to stay near {lake}</h3>
 <p>Stay close to the water and fish the first light. Where a hotel is listed on Expedia, the button below is a tracked affiliate link through the Expedia Creator Program &mdash; a booking through it earns the site a small commission at no extra cost to you. Where a hotel is not on Expedia, the button links straight to the hotel&rsquo;s own booking page. Vrbo links, where shown, are tracked affiliate links through the same program. The RVShare link below is a tracked affiliate link through CJ &mdash; a completed RV rental through it earns the site a small commission at no extra cost to you.</p>
 {STAY_DECISION.get(lake, "")}{cards}
 <p class="meta">Renting an RV for the trip? <a href="https://www.kqzyfj.com/click-101947178-15734916?url=https%3A%2F%2Frvshare.com%2Frv-rental%2Findiana%2F" target="_blank" rel="noopener sponsored">Browse RV rentals on RVShare &rarr;</a> &mdash; pick one up near the lake and stay at a campground or RV park nearby.</p>
@@ -526,7 +531,9 @@ def home_body():
         <p class="photocredit">Photo: Monroe Lake aerial, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
 
         <div class="quicklinks" aria-label="Popular searches">
-          <span>Popular:</span>
+          <span>Next step:</span>
+          <a href="maxinkuckee-lake.html">Lake Maxinkuckee &amp; January stays</a>
+          <a href="article-ice-fishing-indiana.html">First-ice watch</a>
           <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka</a>
           <a href="fishing-report-indiana.html">Fishing report</a>
           <a href="lakes.html">Lakes</a>
