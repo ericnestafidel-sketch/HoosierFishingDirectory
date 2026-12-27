@@ -65,6 +65,7 @@ NAV = [
     ("gear.html", "Gear"),
     ("first-trip.html", "First Trip"),
     ("articles.html", "Articles"),
+    ("daily-trivia.html", "Daily Trivia"),
 ]
 
 BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
@@ -90,7 +91,7 @@ BUILT = {"index.html", "lakes.html", "rivers.html", "species.html", "gear.html",
          "fishing-tournaments-indiana.html", "free-fishing-days-indiana.html",
          "trout-stocking-indiana.html", "fishing-report-indiana.html",
          "winter-fishing-indiana-2026-27.html", "monroe-vs-patoka-lake.html",
-         "lake-michigan-pier-fishing-indiana.html", "morse-reservoir.html"}
+         "lake-michigan-pier-fishing-indiana.html", "morse-reservoir.html", "daily-trivia.html"}
 
 def header(current):
     links = "".join(
@@ -572,7 +573,7 @@ def home_body():
           <h2>Start here</h2>
           <p class="sub">The first pages of the fishing directory &mdash; lakes, rivers, species and gear guides, added one verified page at a time.</p>
           <div class="tiles" id="hometiles"></div>
-          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a></p>
+          <p class="golinks">More: <a href="lakes.html">Lakes</a> &middot; <a href="rivers.html">Rivers &amp; Creeks</a> &middot; <a href="canoe-kayak-rentals.html">Canoe &amp; Kayak Rentals</a> &middot; <a href="species.html">Fish Species</a> &middot; <a href="gear.html">Gear</a> &middot; <a href="first-trip.html">First Trip</a> &middot; <a href="articles.html">Articles</a> &middot; <a href="daily-trivia.html">Daily Trivia</a></p>
         </section>
 
         <div class="stats" aria-label="Directory at a glance">
@@ -2432,11 +2433,91 @@ def seasonal_calendar_body():
                       "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
                       prose)
 
+def trivia_body():
+    return """<section class="hero">
+        <p class="eyebrow">Daily game</p>
+        <h1>Indiana Fishing Trivia</h1>
+        <p class="lede">One Indiana fishing question a day. Pick an answer, see the story behind it, and keep your streak alive &mdash; a new question lands at midnight Eastern.</p>
+        <img class="spotimg" src="family-fishing.jpg" width="1200" height="802" alt="Anglers fishing from a wooden pier over a pond, one lifting a net" />
+        <p class="photocredit">Photo: fishing from a pond pier &mdash; public domain, via Wikimedia Commons.</p>
+        <div id="trivia" style="background:#eef6f3;border:1px solid #cfe3da;border-radius:12px;padding:18px;margin:18px 0">
+          <p class="meta" id="tdate"></p>
+          <h2 id="tq" style="margin-top:6px"></h2>
+          <div id="tchoices"></div>
+          <p id="tresult" aria-live="polite" style="font-weight:700"></p>
+          <p id="texplain"></p>
+          <p id="tnext"></p>
+          <p><button class="btn" id="tshare" type="button" style="display:none">Share my result</button></p>
+          <p class="meta" id="tscore"></p>
+        </div>
+        <h2>Keep exploring</h2>
+        <p><a href="lakes.html">Indiana lake guides</a> &middot; <a href="fishing-report-indiana.html">This week&rsquo;s fishing report</a> &middot; <a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; <a href="find-a-spot.html">Find a spot</a></p>
+        <p class="meta">Questions come from facts verified in this directory&rsquo;s guides. Fishing rules change &mdash; confirm limits in the current Indiana DNR Fishing Regulation Guide.</p>
+      </section>
+      <script>
+      var QS=[
+       {q:"Which is Indiana's largest inland lake?",c:["Patoka Lake","Monroe Lake","Brookville Lake","Lake Wawasee"],a:1,e:"Monroe Lake covers 10,750 acres southeast of Bloomington.",u:"monroe-lake.html",n:"Read the Monroe Lake guide"},
+       {q:"Which is Indiana's largest natural lake?",c:["Lake Maxinkuckee","Geist Reservoir","Lake Wawasee","Morse Reservoir"],a:2,e:"Lake Wawasee covers 3,410 acres near Syracuse.",u:"wawasee-lake.html",n:"Read the Lake Wawasee guide"},
+       {q:"Patoka Lake has a lake-specific minimum length for largemouth bass. What is it?",c:["12 inches","14 inches","15 inches","18 inches"],a:2,e:"Patoka's largemouth minimum is 15 inches.",u:"patoka-lake.html",n:"Read the Patoka Lake guide"},
+       {q:"How many acres is Lake Maxinkuckee, Indiana's second-largest natural lake?",c:["1,350","1,910","3,410","8,800"],a:1,e:"Maxinkuckee is 1,910 acres near Culver, with one free public ramp.",u:"maxinkuckee-lake.html",n:"Read the Maxinkuckee guide"},
+       {q:"Eagle Creek Reservoir in Indianapolis has a horsepower limit of what?",c:["10 hp","25 hp","50 hp","No limit"],a:0,e:"Eagle Creek is a 10-horsepower lake, which keeps it quiet.",u:"eagle-creek-reservoir.html",n:"Read the Eagle Creek guide"},
+       {q:"Brookville Lake is best known statewide for which stocked fish?",c:["Steelhead","Walleye","Sauger","Rainbow trout only"],a:1,e:"Brookville is Indiana's premier walleye lake, with muskie stocked since 1974.",u:"brookville-lake.html",n:"Read the Brookville Lake guide"},
+       {q:"The Maumee River's famous spring run in Indiana is mainly for which fish?",c:["Muskie","Walleye","Blue catfish","Northern pike"],a:1,e:"The Maumee walleye run pushes up from Lake Erie each spring past Hosey Dam.",u:"maumee-river.html",n:"Read the Maumee River guide"},
+       {q:"How long is Indiana's Tippecanoe River?",c:["62 miles","112 miles","182 miles","362 miles"],a:2,e:"The Tippecanoe runs 182 miles from Winamac to Lafayette.",u:"tippecanoe-river.html",n:"Read the Tippecanoe guide"},
+       {q:"Sauger below the Ohio River dams have what minimum length in Indiana?",c:["10 inches","12 inches","14 inches","15 inches"],a:2,e:"Indiana sauger must be at least 14 inches.",u:"article-sauger-indiana.html",n:"Read the sauger guide"},
+       {q:"About how many trout does the Indiana DNR stock in a year?",c:["5,200","25,000","52,000","120,000"],a:2,e:"About 52,000 trout go into 37 waters across 22 counties.",u:"trout-stocking-indiana.html",n:"See where trout are stocked"},
+       {q:"How many Free Fishing Days does Indiana offer residents each year?",c:["Two","Four","Seven","Ten"],a:1,e:"Four days a year, residents fish public water without a license.",u:"free-fishing-days-indiana.html",n:"Check Free Fishing Days"},
+       {q:"Which river is Indiana's premier smallmouth river?",c:["Wabash River","White River","Tippecanoe River","Maumee River"],a:2,e:"The Tippecanoe's riffles and Oakdale Dam tailwater lead the state for smallmouth.",u:"tippecanoe-river.html",n:"Read the Tippecanoe guide"},
+       {q:"Geist Reservoir, the metro bass lake, sits by which community?",c:["Culver","Fishers","French Lick","Syracuse"],a:1,e:"Geist is 1,890 acres at Fishers, northeast of Indianapolis.",u:"geist-reservoir.html",n:"Read the Geist guide"},
+       {q:"Morse Reservoir near Cicero and Noblesville covers about how many acres?",c:["750","1,500","3,410","5,260"],a:1,e:"Morse is about 1,500 acres, with bank fishing at Morse Park.",u:"morse-reservoir.html",n:"Read the Morse guide"},
+       {q:"Steelhead anglers in Indiana also need which stamp?",c:["Trout/salmon stamp","Migratory bird stamp","Lake stamp","No stamp ever"],a:0,e:"A trout/salmon stamp is required in addition to a fishing license.",u:"article-steelhead-indiana.html",n:"Read the steelhead guide"},
+       {q:"Which lake is Indiana's second-largest reservoir?",c:["Monroe Lake","Patoka Lake","Brookville Lake","Geist Reservoir"],a:1,e:"Patoka is 8,800 acres near French Lick, second only to Monroe.",u:"patoka-lake.html",n:"Read the Patoka guide"},
+       {q:"The White River runs about how many miles through Indiana?",c:["182","240","362","510"],a:2,e:"The White River is 362 miles of smallmouth and catfish water.",u:"white-river.html",n:"Read the White River guide"},
+       {q:"Monroe Lake's famous spring bank-fishing spot for crappie is where?",c:["Hosey Dam","Paynetown causeway","Oakdale Dam","Morse Park"],a:1,e:"The Paynetown causeway is Monroe's spring crappie hotspot.",u:"monroe-lake.html",n:"Read the Monroe guide"},
+       {q:"Which fish stacks below Ohio River dams all winter?",c:["Sauger","Muskie","Bluegill","Yellow perch"],a:0,e:"Sauger stack in the tailwaters below the Ohio River dams in winter.",u:"article-sauger-indiana.html",n:"Read the sauger guide"},
+       {q:"Trail Creek steelhead run near which Lake Michigan city?",c:["Portage","Michigan City","Gary","South Bend"],a:1,e:"Trail Creek meets Lake Michigan at Michigan City.",u:"article-steelhead-indiana.html",n:"Read the steelhead guide"}
+      ];
+      var now=new Date(), et=new Date(now.toLocaleString("en-US",{timeZone:"America/New_York"}));
+      var day=Math.floor(Date.UTC(et.getFullYear(),et.getMonth(),et.getDate())/86400000);
+      var item=QS[((day%QS.length)+QS.length)%QS.length];
+      var key="hfd-trivia-"+et.getFullYear()+"-"+(et.getMonth()+1)+"-"+et.getDate();
+      document.getElementById("tdate").textContent="Today's question \\u00b7 "+et.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+      document.getElementById("tq").textContent=item.q;
+      var box=document.getElementById("tchoices"), saved=null;
+      try{saved=JSON.parse(localStorage.getItem(key)||"null");}catch(e){}
+      function stats(){try{return JSON.parse(localStorage.getItem("hfd-trivia-stats")||'{"played":0,"correct":0,"streak":0,"last":0}');}catch(e){return{played:0,correct:0,streak:0,last:0};}}
+      function showScore(){var s=stats();document.getElementById("tscore").textContent="Score: "+s.correct+" correct of "+s.played+" played \\u00b7 streak "+s.streak+" day"+(s.streak===1?"":"s");}
+      function reveal(pick,record){
+        var btns=box.querySelectorAll("button");
+        btns.forEach(function(b,i){b.disabled=true;if(i===item.a){b.style.background="#1d6b4f";b.style.color="#fff";}else if(i===pick){b.style.background="#a33";b.style.color="#fff";}});
+        var right=pick===item.a;
+        document.getElementById("tresult").textContent=right?"Correct!":"Not quite \\u2014 the answer is "+item.c[item.a]+".";
+        document.getElementById("texplain").textContent=item.e;
+        document.getElementById("tnext").innerHTML='<a href="'+item.u+'">'+item.n+' \\u2192</a> \\u00b7 Come back tomorrow for a new question.';
+        var sh=document.getElementById("tshare");sh.style.display="";
+        sh.onclick=function(){var s=stats();var txt="Indiana Fishing Trivia: I got today's question "+(right?"right":"wrong")+" (streak "+s.streak+"). Can you beat it? https://hoosier-fishing-directory.vercel.app/daily-trivia.html";
+          if(navigator.share){navigator.share({title:"Indiana Fishing Trivia",text:txt});}
+          else if(navigator.clipboard){navigator.clipboard.writeText(txt);sh.textContent="Copied \\u2014 paste it anywhere";}};
+        if(record){var s=stats();s.played++;if(right)s.correct++;s.streak=(right?(s.last===day-1?s.streak+1:1):0);s.last=day;
+          try{localStorage.setItem("hfd-trivia-stats",JSON.stringify(s));localStorage.setItem(key,JSON.stringify({pick:pick}));}catch(e){}}
+        showScore();
+      }
+      item.c.forEach(function(choice,i){var b=document.createElement("button");b.type="button";b.className="btn";b.textContent=choice;
+        b.style.cssText="display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px";
+        b.onclick=function(){reveal(i,true);};box.appendChild(b);});
+      if(saved&&typeof saved.pick==="number"){reveal(saved.pick,false);}else{showScore();}
+      </script>"""
+
+
 PAGES = [
     {"id": "home", "url": "index.html", "label": "Home",
      "title": "Hoosier Fishing Directory | Indiana Fishing Lakes, Rivers & Gear",
      "blurb": "Indiana fishing in one place: 12 lakes, 9 rivers and creeks, 10 fish species, and beginner gear guides with prices dated to the day they were checked.",
      "keys": "home fishing indiana lakes rivers"},
+    {"id": "daily-trivia", "url": "daily-trivia.html", "label": "Daily Trivia",
+     "title": "Indiana Fishing Trivia: One Question a Day | Hoosier Fishing Directory",
+     "blurb": "One Indiana fishing question a day &mdash; lakes, rivers, species and rules. Pick an answer, keep your streak, share your result.",
+     "keys": "trivia game quiz daily question indiana fishing"},
     {"id": "lakes", "url": "lakes.html", "label": "Lakes",
      "title": "Indiana Fishing Lakes: 12 Verified Lakes with Ramps & Species | Hoosier Fishing Directory",
      "blurb": "Twelve verified Indiana fishing lakes &mdash; Monroe, Patoka, Brookville, Geist, Eagle Creek, Wawasee and more &mdash; with species, boat ramps, shore access and places to stay.",
@@ -3198,6 +3279,10 @@ def main():
          "Indiana Fishing Seasons: What Bites, Month by Month | Hoosier Fishing Directory",
          "The whole Indiana fishing year on one page &mdash; walleye runs, crappie spawns, smallmouth peaks, steelhead runs and ice fishing, month by month.",
          seasonal_calendar_body())
+    page("daily-trivia.html",
+         "Indiana Fishing Trivia: One Question a Day | Hoosier Fishing Directory",
+         "One Indiana fishing question a day — lakes, rivers, species and rules. Pick an answer, keep your streak, and share your result.",
+         trivia_body(), og_image="family-fishing.jpg")
     page("first-trip.html",
          "Your First Fishing Trip in Indiana: License, Gear & Where to Go | Hoosier Fishing Directory",
          "First fishing trip in Indiana: license prices, where to go first, what to bring, and the rules that matter on day one.",
