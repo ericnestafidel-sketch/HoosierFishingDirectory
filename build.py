@@ -203,17 +203,21 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
         # Dec 27 bounce fix: page-specific next steps above the fold on top pages
         next_steps = {
             "maxinkuckee-lake.html": '<strong>Next step:</strong> <a href="#stays">Pick a January weekend &amp; check stays</a> &middot; <a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; <a href="fishing-report-indiana.html">This week\'s report</a>',
-            "article-ice-fishing-indiana.html": '<strong>Next step:</strong> <a href="maxinkuckee-lake.html">Lake Maxinkuckee guide &amp; stays</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a> &middot; <a href="fishing-report-indiana.html">This week\'s report</a>',
+            "article-ice-fishing-indiana.html": '<strong>Next step:</strong> <a href="gear.html">Indiana gear guides</a> &middot; <a href="best-rod.html">Beginner rod &amp; combo picks</a> &middot; <a href="lakes.html">Northern lake guides</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a>',
+            "article-bluegill-indiana.html": '<strong>Next step:</strong> <a href="best-rod.html">Light panfish rod picks</a> &middot; <a href="gear.html">Indiana gear guides</a> &middot; <a href="lakes.html">Bluegill lake guides</a> &middot; <a href="article-ice-fishing-indiana.html">First-ice watch</a>',
         }.get(filename, '<strong>Keep exploring:</strong> <a href="fishing-report-indiana.html">This week\'s fishing report</a> &middot; '
                  '<a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; '
                  '<a href="lakes.html">Indiana lake guides</a> &middot; '
                  '<a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a>')
         strip = ('<p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0">'
                  + next_steps + '</p>\n        ')
-        # Dec 29 early-CTA test: one button + disclosure under next-step (Monroe/Patoka only; Maxinkuckee excluded for Dec 30 judge)
+        # Dec 29 early-CTA test: one button + disclosure under next-step (Monroe/Patoka; Maxinkuckee excluded for Dec 30 judge)
+        # Dec 29 money steering: bluegill (9 visitors, high bounce) + ice reuse each page's existing affiliate link verbatim
         early_cta = {
             "monroe-lake.html": '<a class="buybtn" href="https://expedia.com/affiliate/6ZI3hxL" target="_blank" rel="noopener sponsored">Planning a Monroe trip? Check Bloomington stays on Expedia &rarr;</a><p class="meta">Tracked affiliate link through the Expedia Creator Program &mdash; a booking through it earns the site a small commission at no extra cost to you. Full stay list below.</p>\n        ',
             "patoka-lake.html": '<a class="buybtn" href="https://expedia.com/affiliate/zc7tvrM" target="_blank" rel="noopener sponsored">Planning a Patoka trip? Check French Lick stays on Expedia &rarr;</a><p class="meta">Tracked affiliate link through the Expedia Creator Program &mdash; a booking through it earns the site a small commission at no extra cost to you. Full stay list below.</p>\n        ',
+            "article-bluegill-indiana.html": '<a class="buybtn" href="https://www.amazon.com/dp/B0CT25MCP5?tag=hoosierdiamon-20" target="_blank" rel="noopener sponsored">Winter bluegill kit: small jigs &amp; spoons, check price on Amazon &rarr;</a><p class="meta">Amazon affiliate link &mdash; a purchase through it earns the site a small commission at no extra cost to you. Rig details below.</p>\n        ',
+            "article-ice-fishing-indiana.html": '<a class="buybtn" href="https://www.amazon.com/dp/B0FLDRZZH8?tag=hoosierdiamon-20" target="_blank" rel="noopener sponsored">First-ice ready: tungsten jig kit, check price on Amazon &rarr;</a><p class="meta">Amazon affiliate link &mdash; a purchase through it earns the site a small commission at no extra cost to you. Full quick picks below.</p>\n        ',
         }.get(filename, '')
         strip = strip + early_cta
         body = re.sub(r'(<p class="lede">.*?</p>)', r'\1\n        ' + strip, body, count=1, flags=re.S)
