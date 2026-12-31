@@ -49,6 +49,15 @@ STYLE = STYLE.replace("</style>", """
       .staycard { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; background:var(--surface); }
       .staycard h4 { margin:0 0 4px; font-size:1rem; }
       .staycard p { font-size:.92rem; margin:0 0 6px; }
+      .nextsteps { margin:16px 0 18px; }
+      .nextsteps h2 { font-size:1.08rem; margin:0 0 8px; }
+      .nextsteps-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+      .nextstep-card { display:block; background:#eef6f3; border:1px solid #b9d8ca; border-radius:12px; padding:13px 14px; color:var(--ink); text-decoration:none; min-height:92px; }
+      .nextstep-card:hover, .nextstep-card:focus-visible { background:#e2f1ea; border-color:#2e8b8b; }
+      .nextstep-card strong { display:block; color:var(--navy); font-size:1rem; line-height:1.25; margin-bottom:5px; }
+      .nextstep-card span { display:block; color:var(--muted); font-size:.88rem; line-height:1.35; }
+      .nextstep-card em { display:block; color:#176b6b; font-style:normal; font-weight:800; font-size:.86rem; margin-top:8px; }
+      @media (max-width:700px) { .nextsteps-grid { grid-template-columns:1fr; } .nextstep-card { min-height:0; } }
 </style>""")
 
 _ni = _hdd_index.find("/* mobile nav toggle")
@@ -213,8 +222,31 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
                  '<a href="article-ice-fishing-indiana.html">First-ice watch</a> &middot; '
                  '<a href="lakes.html">Indiana lake guides</a> &middot; '
                  '<a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a>')
-        strip = ('<p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0">'
-                 + next_steps + '</p>\n        ')
+        # Dec 31 bounce fix: top landing pages get three intent choices as
+        # large tap targets instead of a generic four-link text strip.
+        landing_cards = {
+            "article-ice-fishing-indiana.html": (
+                "Planning a first-ice trip? Pick your next step",
+                [("wawasee-lake.html", "Pick the lake", "Start with Lake Wawasee, then compare the other northern waters that freeze first.", "Open the Wawasee guide &rarr;"),
+                 ("fishing-report-indiana.html", "Check conditions first", "See the latest DNR entries and river readings before you plan around ice.", "Read this week's report &rarr;"),
+                 ("gear.html", "Get the right gear", "Rods, reels, line, tackle and waders for a safe, simple first trip.", "Browse gear guides &rarr;")]),
+            "article-bluegill-indiana.html": (
+                "Want to catch more bluegill? Pick your next step",
+                [("lakes.html", "Find a bluegill lake", "Compare Indiana lakes by species, ramps and shore access.", "Compare lake guides &rarr;"),
+                 ("article-crappie-indiana.html", "Fish the same schools", "Crappie often hold near winter bluegill — here is the 25-fish rule and where to look.", "Read the crappie guide &rarr;"),
+                 ("best-rod.html", "Use lighter tackle", "A light panfish setup makes small jigs and hand-size fish much more fun.", "See rod picks &rarr;")]),
+        }
+        if filename in landing_cards:
+            heading, cards = landing_cards[filename]
+            strip = (f'<nav class="nextsteps" aria-label="Next steps"><h2>{heading}</h2>'
+                     '<div class="nextsteps-grid">'
+                     + "".join(f'<a class="nextstep-card" href="{url}"><strong>{title}</strong>'
+                               f'<span>{text}</span><em>{cta}</em></a>'
+                               for url, title, text, cta in cards)
+                     + '</div></nav>\n        ')
+        else:
+            strip = ('<p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0">'
+                     + next_steps + '</p>\n        ')
         # Dec 29 early-CTA test: one button + disclosure under next-step (Monroe/Patoka; Maxinkuckee excluded for Dec 30 judge)
         # Dec 29 money steering: bluegill (9 visitors, high bounce) + ice reuse each page's existing affiliate link verbatim
         early_cta = {
@@ -551,21 +583,20 @@ def home_body():
         </div>
         <p class="photocredit">Photo: Monroe Lake aerial, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
 
+        <nav class="nextsteps" aria-label="Next steps">
+          <h2>What are you trying to do?</h2>
+          <div class="nextsteps-grid">
+            <a class="nextstep-card" href="fishing-report-indiana.html"><strong>Fish this week</strong><span>Start with the latest DNR entries, river readings and first-ice status.</span><em>Read the fishing report &rarr;</em></a>
+            <a class="nextstep-card" href="find-a-spot.html"><strong>Pick a place</strong><span>Match a lake or river to the fish, region and access you want.</span><em>Find your spot &rarr;</em></a>
+            <a class="nextstep-card" href="gear.html"><strong>Get set up</strong><span>Beginner rods, reels, tackle, line and waders without overspending.</span><em>Browse gear guides &rarr;</em></a>
+          </div>
+        </nav>
         <div class="quicklinks" aria-label="Popular searches">
-          <span>Next step:</span>
-          <a href="maxinkuckee-lake.html">Lake Maxinkuckee &amp; January stays</a>
+          <span>Popular:</span>
           <a href="article-ice-fishing-indiana.html">First-ice watch</a>
+          <a href="article-bluegill-indiana.html">Bluegill</a>
           <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka</a>
-          <a href="fishing-report-indiana.html">Fishing report</a>
-          <a href="lakes.html">Lakes</a>
           <a href="best-fishing-lakes-indiana.html">Best lakes</a>
-          <a href="find-a-spot.html">Find a spot</a>
-          <a href="rivers.html">Rivers</a>
-          <a href="canoe-kayak-rentals.html">Rentals</a>
-          <a href="species.html">Walleye</a>
-          <a href="best-rod.html">Best rod</a>
-          <a href="first-trip.html">First trip</a>
-          <a href="fish-finders.html">Fish finders</a>
         </div>
         <div id="searchresults"></div>
 
@@ -3006,6 +3037,8 @@ def add_top_next(filename, links):
     import re as _re
     p = os.path.join(OUT, filename)
     html = read(p)
+    if filename in {"article-ice-fishing-indiana.html", "article-bluegill-indiana.html"}:
+        return  # Dec 31 landing cards replace this generic strip
     if "quicklinks" in html and "Also useful" in html:
         return
     m = _re.search(r'<p class="lede">.*?</p>', html, _re.S)

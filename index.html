@@ -334,6 +334,15 @@
       .staycard { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; background:var(--surface); }
       .staycard h4 { margin:0 0 4px; font-size:1rem; }
       .staycard p { font-size:.92rem; margin:0 0 6px; }
+      .nextsteps { margin:16px 0 18px; }
+      .nextsteps h2 { font-size:1.08rem; margin:0 0 8px; }
+      .nextsteps-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+      .nextstep-card { display:block; background:#eef6f3; border:1px solid #b9d8ca; border-radius:12px; padding:13px 14px; color:var(--ink); text-decoration:none; min-height:92px; }
+      .nextstep-card:hover, .nextstep-card:focus-visible { background:#e2f1ea; border-color:#2e8b8b; }
+      .nextstep-card strong { display:block; color:var(--navy); font-size:1rem; line-height:1.25; margin-bottom:5px; }
+      .nextstep-card span { display:block; color:var(--muted); font-size:.88rem; line-height:1.35; }
+      .nextstep-card em { display:block; color:#176b6b; font-style:normal; font-weight:800; font-size:.86rem; margin-top:8px; }
+      @media (max-width:700px) { .nextsteps-grid { grid-template-columns:1fr; } .nextstep-card { min-height:0; } }
 </style>
   </head>
   <body>
@@ -363,21 +372,20 @@
         </div>
         <p class="photocredit">Photo: Monroe Lake aerial, Oct 2019 &mdash; Doc Searls, CC BY 2.0, via Wikimedia Commons.</p>
 
+        <nav class="nextsteps" aria-label="Next steps">
+          <h2>What are you trying to do?</h2>
+          <div class="nextsteps-grid">
+            <a class="nextstep-card" href="fishing-report-indiana.html"><strong>Fish this week</strong><span>Start with the latest DNR entries, river readings and first-ice status.</span><em>Read the fishing report &rarr;</em></a>
+            <a class="nextstep-card" href="find-a-spot.html"><strong>Pick a place</strong><span>Match a lake or river to the fish, region and access you want.</span><em>Find your spot &rarr;</em></a>
+            <a class="nextstep-card" href="gear.html"><strong>Get set up</strong><span>Beginner rods, reels, tackle, line and waders without overspending.</span><em>Browse gear guides &rarr;</em></a>
+          </div>
+        </nav>
         <div class="quicklinks" aria-label="Popular searches">
-          <span>Next step:</span>
-          <a href="maxinkuckee-lake.html">Lake Maxinkuckee &amp; January stays</a>
+          <span>Popular:</span>
           <a href="article-ice-fishing-indiana.html">First-ice watch</a>
+          <a href="article-bluegill-indiana.html">Bluegill</a>
           <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka</a>
-          <a href="fishing-report-indiana.html">Fishing report</a>
-          <a href="lakes.html">Lakes</a>
           <a href="best-fishing-lakes-indiana.html">Best lakes</a>
-          <a href="find-a-spot.html">Find a spot</a>
-          <a href="rivers.html">Rivers</a>
-          <a href="canoe-kayak-rentals.html">Rentals</a>
-          <a href="species.html">Walleye</a>
-          <a href="best-rod.html">Best rod</a>
-          <a href="first-trip.html">First trip</a>
-          <a href="fish-finders.html">Fish finders</a>
         </div>
         <div id="searchresults"></div>
 

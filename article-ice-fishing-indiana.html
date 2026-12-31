@@ -336,6 +336,15 @@
       .staycard { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; background:var(--surface); }
       .staycard h4 { margin:0 0 4px; font-size:1rem; }
       .staycard p { font-size:.92rem; margin:0 0 6px; }
+      .nextsteps { margin:16px 0 18px; }
+      .nextsteps h2 { font-size:1.08rem; margin:0 0 8px; }
+      .nextsteps-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+      .nextstep-card { display:block; background:#eef6f3; border:1px solid #b9d8ca; border-radius:12px; padding:13px 14px; color:var(--ink); text-decoration:none; min-height:92px; }
+      .nextstep-card:hover, .nextstep-card:focus-visible { background:#e2f1ea; border-color:#2e8b8b; }
+      .nextstep-card strong { display:block; color:var(--navy); font-size:1rem; line-height:1.25; margin-bottom:5px; }
+      .nextstep-card span { display:block; color:var(--muted); font-size:.88rem; line-height:1.35; }
+      .nextstep-card em { display:block; color:#176b6b; font-style:normal; font-weight:800; font-size:.86rem; margin-top:8px; }
+      @media (max-width:700px) { .nextsteps-grid { grid-template-columns:1fr; } .nextstep-card { min-height:0; } }
 </style>
   </head>
   <body>
@@ -355,14 +364,7 @@
         <div class="crumb"><a href="articles.html">Articles</a></div>
         <h1 class="pagetitle">Ice Fishing in Indiana: Lakes, First Ice & Safety</h1>
         <p class="lede">Indiana ice fishing: first-ice watch checked December 26, 2026 (not established yet), northern lakes that freeze first, panfish and pike, and DNR safety rules — 4 inches of clear ice minimum.</p>
-        <div class="quicklinks" aria-label="Also useful">
-          <span>Also useful:</span>
-          <a href="fishing-report-indiana.html">Fishing report</a>
-          <a href="winter-fishing-indiana-2026-27.html">Winter fishing</a>
-          <a href="monroe-vs-patoka-lake.html">Monroe vs Patoka</a>
-          <a href="best-fishing-lakes-indiana.html">Best lakes</a>
-        </div>
-        <p style="background:#eef6f3;border:1px solid #cfe3da;border-radius:10px;padding:10px 14px;margin:14px 0"><strong>Next step:</strong> <a href="gear.html">Indiana gear guides</a> &middot; <a href="best-rod.html">Beginner rod &amp; combo picks</a> &middot; <a href="lakes.html">Northern lake guides</a> &middot; <a href="winter-fishing-indiana-2026-27.html">Winter fishing hub</a></p>
+        <nav class="nextsteps" aria-label="Next steps"><h2>Planning a first-ice trip? Pick your next step</h2><div class="nextsteps-grid"><a class="nextstep-card" href="wawasee-lake.html"><strong>Pick the lake</strong><span>Start with Lake Wawasee, then compare the other northern waters that freeze first.</span><em>Open the Wawasee guide &rarr;</em></a><a class="nextstep-card" href="fishing-report-indiana.html"><strong>Check conditions first</strong><span>See the latest DNR entries and river readings before you plan around ice.</span><em>Read this week's report &rarr;</em></a><a class="nextstep-card" href="gear.html"><strong>Get the right gear</strong><span>Rods, reels, line, tackle and waders for a safe, simple first trip.</span><em>Browse gear guides &rarr;</em></a></div></nav>
         <a class="buybtn" href="https://www.amazon.com/dp/B0FLDRZZH8?tag=hoosierdiamon-20" target="_blank" rel="noopener sponsored">First-ice ready: tungsten jig kit, check price on Amazon &rarr;</a><p class="meta">Amazon affiliate link &mdash; a purchase through it earns the site a small commission at no extra cost to you. Full quick picks below.</p><a class="buybtn" href="https://expedia.com/affiliate/qPAacta" target="_blank" rel="noopener sponsored">First-ice weekend base: check Syracuse / Lake Wawasee stays on Expedia &rarr;</a><p class="meta">Expedia affiliate link &mdash; a booking through it earns the site a small commission at no extra cost to you. Rates change by date; no walkable ice is reported yet, so check conditions before you book around a trip.</p>
         
         <p class="meta">December 26, 2026</p>
