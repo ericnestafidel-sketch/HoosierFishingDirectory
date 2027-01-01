@@ -249,6 +249,34 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
                 [("lakes.html", "Find a bluegill lake", "Compare Indiana lakes by species, ramps and shore access.", "Compare lake guides &rarr;"),
                  ("article-crappie-indiana.html", "Fish the same schools", "Crappie often hold near winter bluegill — here is the 25-fish rule and where to look.", "Read the crappie guide &rarr;"),
                  ("best-rod.html", "Use lighter tackle", "A light panfish setup makes small jigs and hand-size fish much more fun.", "See rod picks &rarr;")]),
+            # Jan 1 extension: Dec 31 bounce fell 89% -> 62% after intent
+            # cards on ice/bluegill/home, so the species rotation pages get
+            # the same place / conditions / gear choices.
+            "article-crappie-indiana.html": (
+                "Want a limit of crappie? Pick your next step",
+                [("monroe-lake.html", "Pick a crappie lake", "Start with Monroe Lake, then compare the other brush-pile lakes in the guide below.", "Open the Monroe guide &rarr;"),
+                 ("article-bluegill-indiana.html", "Fish the same schools", "Bluegill often hold near winter crappie — and Indiana has no daily bluegill limit on most waters.", "Read the bluegill guide &rarr;"),
+                 ("best-rod.html", "Use lighter tackle", "A light panfish setup casts small jigs farther and telegraphs soft bites.", "See rod picks &rarr;")]),
+            "article-catfish-indiana.html": (
+                "Chasing Indiana catfish? Pick your next step",
+                [("wabash-river.html", "Pick catfish water", "The Wabash is Indiana's big catfish river, from channel cats to trophy flatheads.", "Open the Wabash guide &rarr;"),
+                 ("fishing-report-indiana.html", "Check river conditions", "See the latest DNR entries and river readings before a night on the bank.", "Read this week's report &rarr;"),
+                 ("best-rod.html", "Gear up heavier", "Medium-heavy rod picks that can handle current, cut bait and a big flathead.", "See rod picks &rarr;")]),
+            "article-largemouth-bass-indiana.html": (
+                "Want bigger largemouth? Pick your next step",
+                [("patoka-lake.html", "Pick a bass lake", "Start with Patoka Lake, then compare the other Indiana bass waters below.", "Open the Patoka guide &rarr;"),
+                 ("article-best-bass-lures-indiana.html", "Choose what to throw", "The lures that earn their keep in Indiana lakes, season by season.", "Read the lure guide &rarr;"),
+                 ("fishing-report-indiana.html", "Check what's biting", "See the latest DNR entries before you pick a ramp this week.", "Read this week's report &rarr;")]),
+            "article-smallmouth-bass-indiana.html": (
+                "Want river smallmouth? Pick your next step",
+                [("tippecanoe-river.html", "Fish the riffles", "The Tippecanoe is Indiana's premier smallmouth river — riffles, access and seasons.", "Open the Tippecanoe guide &rarr;"),
+                 ("fishing-report-indiana.html", "Check river conditions", "River levels decide smallmouth trips. See the latest readings first.", "Read this week's report &rarr;"),
+                 ("article-best-bass-lures-indiana.html", "Choose what to throw", "Tube jigs, ned rigs and the other lures Indiana smallmouth actually eat.", "Read the lure guide &rarr;")]),
+            "trout-stocking-indiana.html": (
+                "Planning a trout trip? Pick your next step",
+                [("lakes.html", "Pick a stocked lake", "Inland lakes stay open to keep trout year-round — compare waters and access.", "Compare lake guides &rarr;"),
+                 ("waders.html", "Wade the streams", "Streams are catch-and-release through Apr 14. Good waders make winter water fishable.", "See wader picks &rarr;"),
+                 ("best-rod.html", "Go light", "A light setup protects light line and makes stocked rainbows a fair fight.", "See rod picks &rarr;")]),
         }
         if filename in landing_cards:
             heading, cards = landing_cards[filename]
@@ -3052,8 +3080,12 @@ def add_top_next(filename, links):
     import re as _re
     p = os.path.join(OUT, filename)
     html = read(p)
-    if filename in {"article-ice-fishing-indiana.html", "article-bluegill-indiana.html"}:
-        return  # Dec 31 landing cards replace this generic strip
+    if filename in {"article-ice-fishing-indiana.html", "article-bluegill-indiana.html",
+                    "article-crappie-indiana.html", "article-catfish-indiana.html",
+                    "article-largemouth-bass-indiana.html",
+                    "article-smallmouth-bass-indiana.html",
+                    "trout-stocking-indiana.html"}:
+        return  # Dec 31 / Jan 1 landing cards replace this generic strip
     if "quicklinks" in html and "Also useful" in html:
         return
     m = _re.search(r'<p class="lede">.*?</p>', html, _re.S)
