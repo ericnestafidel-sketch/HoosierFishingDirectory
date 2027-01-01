@@ -204,7 +204,21 @@ HERO_PHOTOS = {
  "maumee-river.html": ("maumee-river-hero.jpg", 1200, 780, "The Maumee River at Fort Wayne, Indiana, tree-lined banks under a clear sky", "Three Rivers, Fort Wayne &mdash; Momoneymoproblemz, CC BY-SA 3.0, via Wikimedia Commons."),
 }
 
+def add_subids(filename, body):
+    # Jan 1 attribution audit: per-page subIDs so clicks are attributable
+    # to fishing + page (Awin clickref, CJ sid). Amazon/Expedia short
+    # links have no subID param; their tag/affiliate code is the tracker.
+    slug = "fishing-" + filename[:-5][:40]
+    body = re.sub(r'(https://www\.awin1\.com/cread\.php\?[^"]*?)(?=")',
+                  lambda m: m.group(1) if "clickref=" in m.group(1)
+                  else m.group(1) + "&clickref=" + slug, body)
+    body = re.sub(r'(https://www\.kqzyfj\.com/click-[^"]*?)(?=")',
+                  lambda m: m.group(1) if "sid=" in m.group(1)
+                  else m.group(1) + "&sid=" + slug, body)
+    return body
+
 def page(filename, title, description, body, extra_head="", faq=None, og_image="monroe-lake-hero.jpg"):
+    body = add_subids(filename, body)
     title = TITLE_OVERRIDES.get(filename, title)
     description = META_OVERRIDES.get(filename, description)
     # Dec 16 bounce fix: visible next-step strip right under lede
