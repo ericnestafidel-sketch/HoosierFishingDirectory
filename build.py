@@ -46,6 +46,10 @@ STYLE = STYLE.replace("</style>", """
       .photocredit { font-size:.72rem; color:var(--muted); margin-top:4px; }
       .spotimg { width:100%; height:auto; border-radius:10px; display:block; margin:10px 0 4px; }
       .gearhero img { width:100%; height:auto; border-radius:10px; display:block; margin:10px 0 4px; }
+      .cardimg { width:100%; height:150px; object-fit:cover; border-radius:8px; display:block; margin:0 0 10px; }
+      .nextstep-card .cardimg { height:110px; }
+      .staycard .cardimg { height:120px; }
+      .pickthumb { width:72px; height:54px; object-fit:cover; border-radius:6px; display:block; margin-bottom:6px; }
       .staycard { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; background:var(--surface); }
       .staycard h4 { margin:0 0 4px; font-size:1rem; }
       .staycard p { font-size:.92rem; margin:0 0 6px; }
@@ -217,6 +221,164 @@ def add_subids(filename, body):
                   else m.group(1) + "&sid=" + slug, body)
     return body
 
+# Jan 2 Eric direction: click items need pictures. Every clickable card
+# (intent/next-step, gear picks, hub/article/lake/river/species cards,
+# stay/rental/eat cards) and Quick Picks row carries a real, eye-checked
+# photo already on the site (PHOTO-CREDITS.md; contact-sheet verified
+# Jan 2). Alt text names what the photo actually shows, never a product
+# or property it is not.
+CARD_PHOTOS = {
+ "index.html": ("monroe-lake-hero.jpg", "Aerial view of Monroe Lake in fall"),
+ "lakes.html": ("best-lakes-hero.jpg", "Aerial view of Salamonie Lake and dam in Indiana"),
+ "best-fishing-lakes-indiana.html": ("best-lakes-hero.jpg", "Aerial view of Salamonie Lake and dam in Indiana"),
+ "rivers.html": ("wabash-river.jpg", "The Wabash River in Indiana"),
+ "find-a-spot.html": ("fishing-tipsaw-lake.jpg", "Bank fishing at sunrise on Tipsaw Lake"),
+ "species.html": ("crappie.jpg", "A black crappie swimming"),
+ "gear.html": ("tackle-box-hero.jpg", "An open tackle box full of lures on a dock"),
+ "best-rod.html": ("fishing-rod-hero.jpg", "An angler holding a spinning rod over a lake at dusk"),
+ "best-reel.html": ("fishing-reel-closeup.jpg", "A spinning reel on a rod over the water"),
+ "best-fishing-line.html": ("fishing-line-hero.jpg", "Two spools of multicolour braided fishing line"),
+ "best-tackle-box.html": ("tackle-box-hero.jpg", "An open tackle box full of lures on a dock"),
+ "tackle.html": ("tackle-box-hero.jpg", "An open tackle box full of lures on a dock"),
+ "fish-finders.html": ("best-lakes-hero.jpg", "Aerial view of Salamonie Lake and dam in Indiana"),
+ "waders.html": ("waders-hero.jpg", "An angler in chest waders fly fishing mid-river"),
+ "fishing-report-indiana.html": ("fishing-report-hero.jpg", "An angler in waders fly fishing a river"),
+ "article-ice-fishing-indiana.html": ("ice-fishing.jpg", "An angler kneeling on ice reeling a fish through a hole"),
+ "winter-fishing-indiana-2026-27.html": ("winter-hub-hero.jpg", "An angler kneeling on ice reeling a fish through a hole"),
+ "article-winter-fishing-indiana.html": ("winter-fishing-hero.jpg", "Anglers winter steelhead fishing from a drift boat"),
+ "article-fall-fishing-indiana.html": ("fall-fishing-hero.jpg", "Two anglers wading in misty golden fall light"),
+ "article-spring-crappie-indiana.html": ("spring-crappie-hero.jpg", "An angler holding up a large black crappie"),
+ "article-bluegill-indiana.html": ("bluegill.jpg", "A bluegill swimming"),
+ "article-crappie-indiana.html": ("crappie.jpg", "A black crappie swimming"),
+ "article-catfish-indiana.html": ("catfish.jpg", "A channel catfish swimming underwater"),
+ "article-largemouth-bass-indiana.html": ("largemouth-bass.jpg", "A largemouth bass swimming underwater"),
+ "article-smallmouth-bass-indiana.html": ("smallmouth-bass.jpg", "A smallmouth bass swimming underwater"),
+ "article-walleye-indiana.html": ("walleye.jpg", "A walleye swimming"),
+ "article-sauger-indiana.html": ("sauger.jpg", "An angler holding a sauger over a net"),
+ "article-steelhead-indiana.html": ("winter-fishing-hero.jpg", "Anglers winter steelhead fishing from a drift boat"),
+ "article-best-bass-lures-indiana.html": ("tackle-box-hero.jpg", "An open tackle box full of lures on a dock"),
+ "article-biggest-fishing-tournaments-indiana-2027.html": ("tournament-weighin.jpg", "Anglers at a tournament weigh-in"),
+ "fishing-tournaments-indiana.html": ("tournament-weighin.jpg", "Anglers at a tournament weigh-in"),
+ "trout-stocking-indiana.html": ("rainbow-trout.jpg", "A rainbow trout swimming underwater"),
+ "free-fishing-days-indiana.html": ("family-fishing.jpg", "Adults and children fishing from a wooden pier"),
+ "first-trip.html": ("family-fishing.jpg", "Adults and children fishing from a wooden pier"),
+ "canoe-kayak-rentals.html": ("sugar-creek-turkey-run.jpg", "Sugar Creek in Turkey Run State Park"),
+ "monroe-lake.html": ("monroe-lake-hero.jpg", "Aerial view of Monroe Lake in fall"),
+ "patoka-lake.html": ("patoka-lake.jpg", "Patoka Lake in Indiana"),
+ "monroe-vs-patoka-lake.html": ("patoka-lake.jpg", "Patoka Lake in Indiana"),
+ "brookville-lake.html": ("brookville-lake-dam.jpg", "Brookville Lake Dam from the overlook"),
+ "wawasee-lake.html": ("lake-wawasee.jpg", "Lake Wawasee public access area"),
+ "maxinkuckee-lake.html": ("lake-maxinkuckee.jpg", "Lake Maxinkuckee public access site at Culver"),
+ "geist-reservoir.html": ("geist-reservoir.jpg", "Aerial view of Geist Reservoir near Fishers"),
+ "eagle-creek-reservoir.html": ("eagle-creek-reservoir.jpg", "Aerial view of Eagle Creek Reservoir"),
+ "morse-reservoir.html": ("morse-reservoir.jpg", "Morse Reservoir in Indiana"),
+ "wabash-river.html": ("wabash-river.jpg", "The Wabash River in Indiana"),
+ "tippecanoe-river.html": ("tippecanoe-river.jpg", "The Tippecanoe River through Norway, Indiana"),
+ "white-river.html": ("white-river.jpg", "The White River in Indianapolis"),
+ "st-joseph-river.html": ("st-joseph-river.jpg", "The St. Joseph River at Mishawaka, Indiana"),
+ "maumee-river.html": ("maumee-river-hero.jpg", "The Maumee River at Fort Wayne, Indiana"),
+ "lake-michigan-pier-fishing-indiana.html": ("lake-michigan-pier-hero.jpg", "A Lake Michigan pier and lighthouse in winter waves"),
+ "seasonal-species-calendar.html": ("fall-fishing-hero.jpg", "Two anglers wading in misty golden fall light"),
+ "articles.html": ("fishing-rod-hero.jpg", "An angler holding a spinning rod over a lake at dusk"),
+}
+HEADING_PHOTOS = [
+ ("largemouth", CARD_PHOTOS["article-largemouth-bass-indiana.html"]),
+ ("smallmouth", CARD_PHOTOS["article-smallmouth-bass-indiana.html"]),
+ ("crappie", CARD_PHOTOS["article-crappie-indiana.html"]),
+ ("bluegill", CARD_PHOTOS["article-bluegill-indiana.html"]),
+ ("catfish", CARD_PHOTOS["article-catfish-indiana.html"]),
+ ("walleye", CARD_PHOTOS["article-walleye-indiana.html"]),
+ ("sauger", CARD_PHOTOS["article-sauger-indiana.html"]),
+ ("muskie", CARD_PHOTOS["brookville-lake.html"]),
+ ("trout", CARD_PHOTOS["trout-stocking-indiana.html"]),
+ ("steelhead", CARD_PHOTOS["article-steelhead-indiana.html"]),
+ ("salamonie", CARD_PHOTOS["best-fishing-lakes-indiana.html"]),
+ ("mississinewa", CARD_PHOTOS["article-spring-crappie-indiana.html"]),
+ ("lemon", CARD_PHOTOS["article-bluegill-indiana.html"]),
+ ("hardy", CARD_PHOTOS["free-fishing-days-indiana.html"]),
+ ("monroe", CARD_PHOTOS["monroe-lake.html"]),
+ ("patoka", CARD_PHOTOS["patoka-lake.html"]),
+ ("brookville", CARD_PHOTOS["brookville-lake.html"]),
+ ("wawasee", CARD_PHOTOS["wawasee-lake.html"]),
+ ("maxinkuckee", CARD_PHOTOS["maxinkuckee-lake.html"]),
+ ("geist", CARD_PHOTOS["geist-reservoir.html"]),
+ ("eagle creek", CARD_PHOTOS["eagle-creek-reservoir.html"]),
+ ("morse", CARD_PHOTOS["morse-reservoir.html"]),
+ ("wabash", CARD_PHOTOS["wabash-river.html"]),
+ ("tippecanoe", CARD_PHOTOS["tippecanoe-river.html"]),
+ ("white river", CARD_PHOTOS["white-river.html"]),
+ ("st. joseph", CARD_PHOTOS["st-joseph-river.html"]),
+ ("maumee", CARD_PHOTOS["maumee-river.html"]),
+ ("sugar creek", CARD_PHOTOS["canoe-kayak-rentals.html"]),
+ ("canoe", CARD_PHOTOS["canoe-kayak-rentals.html"]),
+ ("kayak", CARD_PHOTOS["canoe-kayak-rentals.html"]),
+ ("wader", CARD_PHOTOS["waders.html"]),
+ ("reel", CARD_PHOTOS["best-reel.html"]),
+ ("rod", CARD_PHOTOS["best-rod.html"]),
+ ("line", CARD_PHOTOS["best-fishing-line.html"]),
+ ("tackle", CARD_PHOTOS["tackle.html"]),
+ ("finder", CARD_PHOTOS["fish-finders.html"]),
+ ("ice", CARD_PHOTOS["article-ice-fishing-indiana.html"]),
+]
+def _card_img(photo, eager=False):
+    src, alt = photo
+    load = "" if eager else ' loading="lazy"'
+    return f'<img class="cardimg" src="{src}" alt="{alt}"{load} />'
+def _photo_for(block, filename):
+    m = re.search(r'href="([a-z0-9-]+\.html)(?:#[^"]*)?"', block)
+    if m and m.group(1) in CARD_PHOTOS:
+        return CARD_PHOTOS[m.group(1)]
+    head = re.sub(r"<[^>]+>", " ", block[:600]).lower()
+    for key, photo in HEADING_PHOTOS:
+        if key in head:
+            return photo
+    return CARD_PHOTOS.get(filename, CARD_PHOTOS["find-a-spot.html"])
+def add_card_photos(filename, body):
+    # Intent / next-step cards: picture first, then the ask.
+    def nextstep(m):
+        block = m.group(0)
+        if "<img" in block:
+            return block
+        photo = _photo_for(block, filename)
+        return re.sub(r'(<a class="nextstep-card"[^>]*>)', r"\1" + _card_img(photo, eager=True), block, count=1)
+    body = re.sub(r'<a class="nextstep-card".*?</a>', nextstep, body, flags=re.S)
+    # Article/hub/gear-pick cards (skip any already carrying a photo at
+    # card level; nested eat staycards are handled below).
+    def article_card(m):
+        block = m.group(0)
+        head = block.split('<div class="staycard">')[0]
+        if 'class="cardimg"' in head or 'class="spotimg"' in head:
+            return block
+        photo = _photo_for(block, filename)
+        return re.sub(r'(<article class="card[^"]*">)', r"\1\n  " + _card_img(photo), block, count=1)
+    body = re.sub(r'<article class="card[^"]*">.*?</article>', article_card, body, flags=re.S)
+    # Stay / rental / eat cards: area photo for the water on this page.
+    def stay_card(m):
+        block = m.group(0)
+        if "<img" in block:
+            return block
+        photo = _photo_for(block, filename)
+        return re.sub(r'(<div class="staycard">)', r"\1" + _card_img(photo), block, count=1)
+    body = re.sub(r'<div class="staycard">.*?</div>', stay_card, body, flags=re.S)
+    # Quick Picks rows are money clicks too: category thumb in product cell.
+    if filename in {"best-rod.html","best-reel.html","best-fishing-line.html","best-tackle-box.html","tackle.html","fish-finders.html","waders.html"} and 'class="costs"' in body:
+        src, alt = CARD_PHOTOS[filename]
+        thumb = f'<img class="pickthumb" src="{src}" alt="{alt}" loading="lazy" />'
+        body = re.sub(r'(<table class="costs">.*?<tbody>)(.*?)(</tbody>)',
+                      lambda m: m.group(1) + re.sub(r'(<tr><td>[^<]*</td><td>)', r"\1" + thumb, m.group(2)) + m.group(3),
+                      body, flags=re.S)
+    # Early buy buttons on species landings get a pictured lead-in.
+    early_photo = {
+        "article-bluegill-indiana.html": CARD_PHOTOS["tackle.html"],
+        "article-crappie-indiana.html": CARD_PHOTOS["tackle.html"],
+        "article-catfish-indiana.html": CARD_PHOTOS["best-rod.html"],
+        "article-ice-fishing-indiana.html": CARD_PHOTOS["article-ice-fishing-indiana.html"],
+    }.get(filename)
+    if early_photo and '<a class="buybtn"' in body:
+        body = body.replace('<a class="buybtn"', _card_img(early_photo) + '<a class="buybtn"', 1)
+    return body
+
+
 def page(filename, title, description, body, extra_head="", faq=None, og_image="monroe-lake-hero.jpg"):
     body = add_subids(filename, body)
     title = TITLE_OVERRIDES.get(filename, title)
@@ -305,6 +467,7 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
         if f'src="{img}"' not in body:
             tag = f'<img class="spotimg" src="{img}" width="{w}" height="{h}" alt="{alt}" /><p class="photocredit">Photo: {credit}</p>\n        '
             body = re.sub(r'(<p class="lede">.*?</p>)', r'\1\n        ' + tag, body, count=1, flags=re.S)
+    body = add_card_photos(filename, body)
     schema = json_ld(filename, title, description, faq, og_image)
     page_url = DOMAIN + ("/" if filename == "index.html" else "/" + filename)
     html = f"""<!doctype html>
