@@ -434,13 +434,30 @@ def page(filename, title, description, body, extra_head="", faq=None, og_image="
                 [("tippecanoe-river.html", "Fish the riffles", "The Tippecanoe is Indiana's premier smallmouth river — riffles, access and seasons.", "Open the Tippecanoe guide &rarr;"),
                  ("fishing-report-indiana.html", "Check river conditions", "River levels decide smallmouth trips. See the latest readings first.", "Read this week's report &rarr;"),
                  ("article-best-bass-lures-indiana.html", "Choose what to throw", "Tube jigs, ned rigs and the other lures Indiana smallmouth actually eat.", "Read the lure guide &rarr;")]),
+            "article-walleye-indiana.html": (
+                "Chasing Indiana walleye? Pick your next step",
+                [("brookville-lake.html", "Pick walleye water", "Brookville is Indiana's premier deep, clear walleye reservoir — ramps and shore access in the guide.", "Open the Brookville guide &rarr;"),
+                 ("maumee-river.html", "Fish the spring run", "The Maumee from Fort Wayne to the Ohio line is Indiana's best spring walleye run.", "Read the Maumee guide &rarr;"),
+                 ("best-reel.html", "Gear up for jigging", "A smooth-drag reel matters when a walleye surges at the boat.", "See reel picks &rarr;")]),
             "trout-stocking-indiana.html": (
                 "Planning a trout trip? Pick your next step",
                 [("lakes.html", "Pick a stocked lake", "Inland lakes stay open to keep trout year-round — compare waters and access.", "Compare lake guides &rarr;"),
                  ("waders.html", "Wade the streams", "Streams are catch-and-release through Apr 14. Good waders make winter water fishable.", "See wader picks &rarr;"),
                  ("best-rod.html", "Go light", "A light setup protects light line and makes stocked rainbows a fair fight.", "See rod picks &rarr;")]),
         }
-        if filename in landing_cards:
+        if filename == "article-bluegill-indiana.html":
+            # Jan 2 hierarchy test (judge Jan 7): one primary card to the
+            # money path, lake/crappie demoted to a secondary text line.
+            strip = ('<nav class="nextsteps" aria-label="Next steps">'
+                     '<h2>Want to catch more bluegill? Pick your next step</h2>'
+                     '<a class="nextstep-card" style="background:#dff0e8;border:2px solid #2e8b8b" href="best-rod.html">'
+                     '<strong>Use lighter tackle</strong>'
+                     '<span>A light panfish setup makes small jigs and hand-size fish much more fun.</span>'
+                     '<em>See rod picks &rarr;</em></a>'
+                     '<p style="margin:10px 2px 0;font-size:.95rem"><a href="lakes.html">Find a bluegill lake &rarr;</a>'
+                     ' &middot; <a href="article-crappie-indiana.html">Fish the same schools: crappie &rarr;</a></p>'
+                     '</nav>\n        ')
+        elif filename in landing_cards:
             heading, cards = landing_cards[filename]
             strip = (f'<nav class="nextsteps" aria-label="Next steps"><h2>{heading}</h2>'
                      '<div class="nextsteps-grid">'
@@ -2068,7 +2085,7 @@ ARTICLES = [
          body="""<img class="spotimg" src="ice-fishing.jpg" alt="An angler kneeling on a frozen lake, reeling a fish up through a hole in the ice" width="1200" height="800" /><p class="photocredit">Photo: Ice fishing &mdash; Government of New Brunswick, public domain, via Wikimedia Commons.</p>
 <p>Indiana is not Minnesota, but the northern third of the state fishes hard water every winter. When the glacial lakes of Kosciusko, Steuben, Noble, LaGrange, Elkhart, and Marshall counties freeze over — usually late December through February — thousands of anglers head out for bluegill, crappie, yellow perch, and northern pike through the ice. It is the cheapest fishing of the year: a short rod, a handful of tiny jigs, and a hole in the ice. It is also the only fishing where a mistake can kill you, so the safety rules come first in this guide, before the lakes and the lures.</p>
 <h2>First-ice watch — checked December 26, 2026</h2>
-<p><strong>First ice is not established yet.</strong> Checked again December 24, 2026: the DNR fishing report table's latest entries are still dated December 11, 2026, with no ice entry for any lake, so no Indiana lake should be treated as walkable yet. The northern glacial lakes were still open water in early December (Lake Wawasee was reported at about 42&deg;F), and the DNR does not publish a statewide "ice is safe" date — it never will. In a normal year the season starts in late December, and the small, shallow northern lakes and sheltered bays freeze first, weeks ahead of the big main-lake basins. That makes Christmas week planning season, not fishing season: the lakes to watch first are <a href="wawasee-lake.html">Lake Wawasee</a> and Tippecanoe Lake in Kosciusko County, <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> near Culver, Lake James in Steuben County, and Sylvan Lake in Noble County. When the cold settles in, the <a href="winter-fishing-indiana-2026-27.html">winter fishing hub</a> and <a href="fishing-report-indiana.html">this week's fishing report</a> carry the dated conditions.</p>
+<p><strong>First ice is not established yet.</strong> Checked again December 24, 2026: the DNR fishing report table's latest entries are still dated December 11, 2026, with no ice entry for any lake, so no Indiana lake should be treated as walkable yet. The northern glacial lakes were still open water in early December (Lake Wawasee was reported at about 42&deg;F), and the DNR does not publish a statewide "ice is safe" date — it never will. In a normal year the season starts in late December, and the small, shallow northern lakes and sheltered bays freeze first, weeks ahead of the big main-lake basins. That makes early January planning season, not fishing season: the lakes to watch first are <a href="wawasee-lake.html">Lake Wawasee</a> and Tippecanoe Lake in Kosciusko County, <a href="maxinkuckee-lake.html">Lake Maxinkuckee</a> near Culver, Lake James in Steuben County, and Sylvan Lake in Noble County. When the cold settles in, the <a href="winter-fishing-indiana-2026-27.html">winter fishing hub</a> and <a href="fishing-report-indiana.html">this week's fishing report</a> carry the dated conditions.</p>
 <p><strong>Planning this weekend instead?</strong> With no walkable ice reported, the DNR's December 11 table points to open water: steelhead in the St. Joseph River below Twin Branch Dam (346 through the South Bend ladder so far in December) and the Lake Michigan tributaries, whitefish and lake trout from the piers, and Monroe Lake crappie and largemouth up shallow (DNR, December 6). The dated details are in <a href="fishing-report-indiana.html">this week's fishing report</a>, with the <a href="lake-michigan-pier-fishing-indiana.html">Lake Michigan pier guide</a> and <a href="monroe-lake.html">Monroe Lake guide</a> for access. That is a plan for Saturday — not a reason to test a skim of ice.</p>
 <p><strong>The DNR rules, verified December 12, 2026</strong> from the Indiana DNR's <a href="https://www.in.gov/dnr/fish-and-wildlife/fishing/ice-fishing-safely/" target="_blank" rel="noopener">ice fishing safety page</a>: no ice is safe ice — when in doubt, don't go out. Drill your own test hole near shore; it should show at least 4 inches of clear ice, the kind that looks like what comes out of your freezer. Ice thickness varies within a few feet and rots after rain, so test as you go. Indiana law limits ice fishing holes to 12 inches across, and fishing shanties must have reflectors on each side so snowmobiles don't hit them at dusk. The DNR also recommends a life jacket for warmth and safety.</p>
 <p><strong>Pre-season checklist</strong> — get this ready now so the first cold snap is a fishing day, not a shopping day: a hand auger or spud bar for cutting and testing, ice picks worn around your neck, a flotation coat or life jacket, insulated boots and layers for standing still in the wind, a short ice rod with 2- to 4-pound line, and a small box of tungsten jigs to tip with maggots or wax worms from the bait shop the morning you fish. The gear section below has the site's checked picks. Never go alone, and tell someone where you are and when you expect to be back.</p>
@@ -2767,7 +2784,7 @@ def seasonal_calendar_body():
 <tr><td><strong>September</strong></td><td>Peak smallmouth on the Tippecanoe (Sept&ndash;Oct); fall walleye feed begins (Sept&ndash;Oct); muskie fall window opens; fall feed-up on the smallmouth streams</td><td>Tippecanoe River; Brookville, Mississinewa; Sugar Creek, White River</td></tr>
 <tr><td><strong>October</strong></td><td>Tippecanoe smallmouth peak continues; walleye fall feed; muskie best trophy window; winter-run steelhead season opens Oct 15; fall walleye on the Maumee &mdash; a second, less-crowded season</td><td>Tippecanoe River; Brookville; Lake Michigan tributaries; Maumee River</td></tr>
 <tr><td><strong>November</strong></td><td>Muskie fall window; walleye; steelhead &mdash; both runs in the tributaries; crappie moving deep</td><td>Brookville, Patoka; Lake Michigan tributaries; Monroe, Salamonie</td></tr>
-<tr><td><strong>December</strong></td><td>Ice fishing starts late in the month at Salamonie; steelhead; inland trout season runs through Dec 31</td><td>Salamonie Lake; St. Joseph River and Lake Michigan tributaries; Brookville tailwater</td></tr>
+<tr><td><strong>December</strong></td><td>Ice fishing starts late in the month at Salamonie; steelhead; stream trout catch-and-release starts Jan 1 (through Apr 14); inland lakes stay open</td><td>Salamonie Lake; St. Joseph River and Lake Michigan tributaries; Brookville tailwater</td></tr>
 </tbody>
 </table>
 <h2>The rules that don't change with the season</h2>
